@@ -163,14 +163,9 @@ pdflatex informe && bibtex informe && pdflatex informe && pdflatex informe
 Necesita el español de babel (`texlive-lang-spanish` en Debian o Ubuntu); en
 Overleaf funciona sin instalar nada.
 
-**Falta un archivo.** El informe cita `referencias,referencias_nuevas`, y aquí
-sólo está `referencias.bib`. Sin `referencias_nuevas.bib`, bibtex avisa que no
-puede abrir la base y tres citas salen como `[?]`: `katzburge2003`,
-`kudla2009` y `regulondb2024`. El PDF se genera igual, con esas tres marcas.
-
 ## La presentación
 
-`presentacion/presentacion_final.tex` son las láminas de la defensa. Se compila
+`presentacion/presentacion_final.tex` son las láminas de la última presentación. Se compila
 con dos pasadas de pdfLaTeX. Nueve de sus doce figuras no están versionadas
 porque las dibuja `analisis/figuras_espejos.py`; el detalle está en
 `presentacion/LEEME.md`, que además explica por qué hay dos versiones de la
