@@ -1,0 +1,37 @@
+Índice gen por gen en E. coli: 3636 genes. z medio +0.02; |z| > 2 en 0.18 (z > 2: 0.09; z < -2: 0.09); con 5 controles, por azar 0.18.
+
+  proteínas ribosomales                      n=  42 | z medio +0.16 | |z|>2 0.12 | resto: z medio +0.02
+  transposasas, fagos, profagos              n=  72 | z medio -0.55 | |z|>2 0.12 | resto: z medio +0.03
+  proteínas hipotéticas / sin caracterizar   n= 213 | z medio +0.18 | |z|>2 0.15 | resto: z medio +0.01
+  superpuestos con otro gen                  n=  87 | z medio +0.02 | |z|>2 0.10 | resto: z medio +0.02
+  correlación de z con largo: +0.01
+  correlación de z con gc: -0.02
+  correlación de z con gc3: -0.03
+
+Los 12 genes con z más alto:
+  +16.49  b3964  yijD    DUF1422 domain-containing inner membrane protein YijD
+   +9.39  b1631  rsxG    SoxR [2Fe-2S] reducing system flavoprotein RsxG
+   +8.65  b2846  yqeH    putative LuxR family transcriptional regulator YqeH
+   +8.30  b0324  yahJ    amidohydrolase family protein YahJ
+   +7.83  b4252  tabA    DUF386 domain-containing toxin-antitoxin biofilm protein Tab
+   +7.73  b1629  rsxC    SoxR [2Fe-2S] reducing system protein RsxC
+   +7.61  b1905  ftnA    ferritin iron storage protein
+   +7.23  b2322  yfcJ    putative transporter YfcJ
+   +7.01  b3622  waaL    O-antigen ligase
+   +6.98  b2710  norV    anaerobic nitric oxide reductase flavorubredoxin
+   +6.79  b1268  yciQ    DUF2207 domain-containing protein YciQ
+   +6.64  b3876  yihO    putative sulfoquinovose transporter
+
+Los 12 genes con z más bajo:
+  -10.05  b2726  hypA    hydrogenase 3 Ni(2(+)) incorporation protein HypA
+  -10.03  b3084  rlmG    23S rRNA m(2)G1835 methyltransferase
+   -9.30  b1489  dosP    oxygen-sensing c-di-GMP phosphodiesterase DosP
+   -8.23  b0613  citG    triphosphoribosyl-dephospho-CoA synthase
+   -7.66  b1847  yebF    secreted protein YebF
+   -7.59  b1538  dcp     peptidyl-dipeptidase Dcp
+   -7.50  b0931  pncB    nicotinate phosphoribosyltransferase
+   -6.80  b3495  uspA    universal stress protein A
+   -6.63  b0639  nadD    nicotinate-nucleotide adenylyltransferase
+   -6.20  b2995  hybB    hydrogenase 2 membrane subunit
+   -6.15  b1361  ydaW    putative uncharacterized protein YdaW
+   -5.99  b1329  mppA    murein tripeptide ABC transporter periplasmic binding protei

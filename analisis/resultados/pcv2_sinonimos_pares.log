@@ -1,0 +1,18 @@
+[14:44:17] 60 genomas
+[14:46:17] 10/60
+[14:48:08] 20/60
+[14:50:02] 30/60
+[14:51:55] 40/60
+[14:53:52] 50/60
+[14:55:42] 60/60
+analisis/pcv2_sinonimos_pares.py:171: RuntimeWarning: Mean of empty slice
+  igual = np.nanmean([i for *_, i in vals])
+Exceso de U^3 (purina-pirimidina, cubos no degenerados) sobre 5 controles con los mismos módulos de Fourier.
+Fracción que supera a sus 5 controles (azar 0.17) | distancia media en desviaciones | exceso medio (x10^5) | codones que quedan en su lugar
+
+  original                                 n= 60 | 0.73 | +2.16 | +0.261 | 1.00
+  sinónimos barajados (misma proteína)     n=120 | 0.16 | +0.23 | +0.025 | 0.44
+  pares de codones conservados             n=120 | 0.14 | -0.29 | -0.033 | 0.04
+  codones en orden al azar                 n= 60 | 0.13 | -0.50 | -0.058 | nan
+[14:55:42] listo en 11.4 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.7 GB

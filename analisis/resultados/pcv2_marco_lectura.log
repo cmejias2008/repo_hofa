@@ -1,0 +1,21 @@
+[14:16:38] 60 genomas alineados; codones de término dentro de Rep y Cap (debería ser ~0 si el marco es correcto): media 0.00
+[14:18:29] 10/60
+[14:20:07] 20/60
+[14:21:39] 30/60
+[14:23:15] 40/60
+[14:24:47] 50/60
+[14:26:21] 60/60
+Exceso de U^3 (purina-pirimidina, cubos no degenerados) sobre 5 controles con los mismos módulos de Fourier.
+Fracción que supera a sus 5 controles (azar 0.17) | distancia media en desviaciones de los controles | exceso medio (x10^5)
+
+  genomas reales                                 PCV2b  n= 30 | 0.83 | +2.17 | +0.274
+  genomas reales                                 PCV2d  n= 30 | 0.87 | +2.99 | +0.285
+  genomas reales                                 todos  n= 60 | 0.85 | +2.58 | +0.279
+  sintéticos: codones al azar en su marco        PCV2b  n= 60 | 0.23 | +0.14 | +0.016
+  sintéticos: codones al azar en su marco        PCV2d  n= 60 | 0.17 | +0.62 | +0.013
+  sintéticos: codones al azar en su marco        todos  n=120 | 0.20 | +0.38 | +0.015
+  sintéticos: letras según posición del codón    PCV2b  n= 60 | 0.20 | +0.28 | +0.042
+  sintéticos: letras según posición del codón    PCV2d  n= 60 | 0.20 | +0.37 | +0.006
+  sintéticos: letras según posición del codón    todos  n=120 | 0.20 | +0.33 | +0.024
+[14:26:21] listo en 9.7 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.7 GB

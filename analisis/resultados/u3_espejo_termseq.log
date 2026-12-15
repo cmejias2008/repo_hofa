@@ -1,0 +1,28 @@
+=== u3_espejo termseq · 2026-12-14 14:39 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+Term-seq: 1794 finales distintos (857 en +); máscara 122177 letras, 61932 fuera de CDS
+
+=== zonas normales === TS fuera de C3: 104706 letras (47112 fuera de CDS); TS que ya estaba en C3: 17471
+  C3 z +5.01 (exceso +363.6); C5 = C3 + Term-seq z +4.28 (exceso +310.4)  (fin_gen +5.03, intergénico +6.15)
+  fracción explicada por Term-seq +0.065 [+0.015, +0.115]  (de lo que quedaba en C3: 15%)
+  placebo (mismas longitudes al azar entre genes, 112689 letras nuevas en la última réplica): fracción +0.091 (sd 0.044)
+
+=== zonas ±20 === TS fuera de C3: 91151 letras (38195 fuera de CDS); TS que ya estaba en C3: 31026
+  C3 z +4.70 (exceso +341.0); C5 = C3 + Term-seq z +3.81 (exceso +276.4)  (fin_gen +4.55, intergénico +5.46)
+  fracción explicada por Term-seq +0.079 [+0.031, +0.127]  (de lo que quedaba en C3: 19%)
+  placebo (mismas longitudes al azar entre genes, 110935 letras nuevas en la última réplica): fracción +0.091 (sd 0.022)
+
+CRITERIO TERMSEQ: normales: fracción +0.065 vs placebo+2sd +0.180, C5 +4.28 -> no se ve que esté en finales medidos con esta potencia; ±20: fracción +0.079 vs placebo+2sd +0.134, C5 +3.81 -> no se ve que esté en finales medidos con esta potencia
+
+Tallos de 4 pares (d 6-50), sin elementos conocidos ±20, contra el nulo local: DENTRO / FUERA de ventanas Term-seq
+  antes de inicio 0-60       dentro   8837 letras: razón 0.970 (z -0.8), G-C 1.219, exceso    -56 | fuera 107957 letras: razón 1.020 (z +1.9), G-C 0.937, exceso   +489
+  antes de inicio 60-150     dentro   4719 letras: razón 0.950 (z -1.2), G-C 1.225, exceso    -54 | fuera  60827 letras: razón 1.059 (z +5.1), G-C 1.033, exceso   +885
+  antes de inicio 150-400    dentro   1373 letras: razón 1.023 (z +0.3), G-C 1.323, exceso     +6 | fuera  33638 letras: razón 1.035 (z +1.6), G-C 1.120, exceso   +293
+  después de final 0-60      dentro   8633 letras: razón 1.281 (z +7.9), G-C 1.667, exceso   +517 | fuera  55858 letras: razón 1.125 (z +11.3), G-C 1.210, exceso  +1543
+  después de final 60-150    dentro   2282 letras: razón 1.068 (z +1.0), G-C 1.358, exceso    +34 | fuera  34176 letras: razón 1.077 (z +5.4), G-C 1.108, exceso   +634
+  después de final 150-400   dentro    502 letras: razón 1.115 (z +0.7), G-C 0.744, exceso    +13 | fuera  27214 letras: razón 1.071 (z +3.1), G-C 1.157, exceso   +454
+  más lejos                  dentro   1219 letras: razón 1.076 (z +1.1), G-C 0.805, exceso    +17 | fuera  53354 letras: razón 1.019 (z +1.0), G-C 1.078, exceso   +216
+  TOTAL exceso dentro +477 en 27565 letras (+17.3 por 1.000); fuera +4514 en 373024 letras (+12.1 por 1.000)
+
+Tiempo 688 s

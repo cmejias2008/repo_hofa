@@ -1,0 +1,10 @@
+=== u3_espejo gt · 2026-12-14 12:57 ===
+letras por zona: tándem+ 113178, tándem- 114538, genes+ 1511448, genes- 1603539, conv/div 172766
+conteos: 270 s
+V1: 0 de 30 con |z| > 3
+  I tándem (sentido)     GT/AC en tallo 76418/76755, sin aparear 299355/296231; L real -0.015, fabricados +0.012 (sd 0.008); z -3.32
+  P genes (sentido)      GT/AC en tallo 1102888/973926, sin aparear 4415312/3992854; L real +0.024, fabricados +0.019 (sd 0.002); z +2.77
+  S conv/div (hebra +)   GT/AC en tallo 57988/58471, sin aparear 223388/225743; L real +0.002, fabricados +0.003 (sd 0.006); z -0.10
+
+CRITERIO GT: control positivo z +2.77; zona entre genes z -3.32 -> la prueba no tiene potencia (el control positivo no pasa); no se concluye nada de la zona entre genes. Tiempo 270 s
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.6 GB

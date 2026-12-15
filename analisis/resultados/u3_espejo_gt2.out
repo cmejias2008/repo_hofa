@@ -1,0 +1,18 @@
+=== u3_espejo gt2 · 2026-12-14 13:07 ===
+orden 7: 309 s
+barajados: 601 s
+
+=== DOS pares por lado ===
+  I tándem, sentido                  GT/AC en tallo 5479/5329 (sin aparear 299355/296231); L real +0.017, nulo +0.028 (sd 0.018); z -0.58  [V1: 0/10 con |z|>3]
+  P genes, sentido                   GT/AC en tallo 73937/66164 (sin aparear 4415312/3992854); L real +0.011, nulo +0.021 (sd 0.005); z -1.90  [V1: 0/10 con |z|>3]
+  S conv/div, hebra +                GT/AC en tallo 4097/4251 (sin aparear 223388/225743); L real -0.026, nulo +0.007 (sd 0.021); z -1.58  [V1: 0/10 con |z|>3]
+  P genes contra orden 7 (como GT)   GT/AC en tallo 73937/66164 (sin aparear 4415312/3992854); L real +0.011, nulo +0.012 (sd 0.006); z -0.25  [V1: 0/10 con |z|>3]
+
+=== un par por lado ===
+  I tándem, sentido                  GT/AC en tallo 76418/76755 (sin aparear 299355/296231); L real -0.015, nulo +0.012 (sd 0.008); z -3.32  [V1: 0/10 con |z|>3]
+  P genes, sentido                   GT/AC en tallo 1102888/973926 (sin aparear 4415312/3992854); L real +0.024, nulo +0.023 (sd 0.001); z +0.54  [V1: 0/10 con |z|>3]
+  S conv/div, hebra +                GT/AC en tallo 57988/58471 (sin aparear 223388/225743); L real +0.002, nulo +0.003 (sd 0.006); z -0.10  [V1: 0/10 con |z|>3]
+  P genes contra orden 7 (como GT)   GT/AC en tallo 1102888/973926 (sin aparear 4415312/3992854); L real +0.024, nulo +0.019 (sd 0.002); z +2.77  [V1: 0/10 con |z|>3]
+
+CRITERIO GT2: control positivo z -1.90; zona entre genes z -0.58 -> sin potencia (el control positivo no pasa). Tiempo 614 s
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.6 GB

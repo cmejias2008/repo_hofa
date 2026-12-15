@@ -1,0 +1,33 @@
+# resultados que generan los notebooks (caché; se rehacen corriéndolos)
+resultados/
+**/resultados/
+# excepción: las salidas de analisis/ sí se publican, el informe cita sus números
+!analisis/resultados/
+!analisis/resultados/**
+
+# carpeta vacía que crea hofa_funciones.py al importarse (no la de informe/)
+/figuras/
+
+# LaTeX. Acotado a informe/ a propósito: *.log y *.out son también las
+# salidas de los scripts de analisis/, que sí se publican.
+informe/*.aux
+informe/*.bbl
+informe/*.blg
+informe/*.fdb_latexmk
+informe/*.fls
+informe/*.log
+informe/*.out
+informe/*.synctex.gz
+informe/*.toc
+informe/informe.pdf
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db

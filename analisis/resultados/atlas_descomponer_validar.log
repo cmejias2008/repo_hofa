@@ -1,0 +1,56 @@
+=== atlas_descomponer validar · 2026-12-14 09:14 ===
+=== atlas_descomponer validar · 2026-12-14 09:15 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (2 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+V1: 4409 zonas, 163409 letras (las de C1a + C1b + C2 en el real), puestas al azar fuera de CDS
+  (fabricada fresca 1: 7 s)
+  0: dz +0.98
+  (fabricada fresca 2: 6 s)
+  1: dz -0.54
+  (fabricada fresca 3: 6 s)
+  2: dz -0.37
+  3: dz -0.21
+  4: dz +0.28
+  5: dz -0.02
+  6: dz -0.16
+  7: dz +0.55
+  8: dz -0.18
+  9: dz -0.05
+V1: 10/10 con |dz| <= 1,5 -> PASA
+
+V2: 300 horquillas con cola de T al final de genes + 200 sin cola en lo intergénico (en fab_00)
+  plantadas: con cola 300, sin cola 200; ANTES de borrar: z con cola +5.94, sin cola +2.06
+  DESPUÉS de borrar con la regla (B) (125814 letras borradas): z con cola -0.13 (pide |z| <= 1,5), sin cola +0.68 (pide >= 2,5) -> FALLA
+
+VEREDICTO validación: V1 pasa, V2 FALLA. Tiempo 458 s
+=== atlas_descomponer validar · 2026-12-14 09:27 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+V1: 2573 zonas, 98136 letras (las de C1a + C1b + C2 en el real), puestas al azar fuera de CDS
+  0: dz +0.11
+  1: dz -0.32
+  2: dz -0.76
+  3: dz +0.37
+  4: dz +0.28
+  5: dz +0.42
+=== atlas_descomponer validar · 2026-12-14 09:36 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (4 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+V1: 2573 zonas, 98136 letras (las de C1a + C1b + C2 en el real), puestas al azar fuera de CDS
+  0: dz +0.11
+  1: dz -0.32
+  2: dz -0.76
+  3: dz +0.37
+  4: dz +0.28
+  5: dz +0.42
+  6: dz +0.44
+  7: dz +0.15
+  8: dz -0.39
+  9: dz +0.34
+V1: 10/10 con |dz| <= 1,5 -> PASA
+
+V2: 300 horquillas con cola de T al final de genes + 400 sin cola en lo intergénico (en fab_00)
+  plantadas: con cola 300, sin cola 400; ANTES de borrar: z con cola +5.94, sin cola +3.70
+  DESPUÉS de borrar con la regla (B) (62820 letras borradas): z con cola -0.12 (pide |z| <= 1,5), sin cola +2.73 (pide >= 2,5) -> PASA
+
+VEREDICTO validación: V1 pasa, V2 pasa. Tiempo 237 s

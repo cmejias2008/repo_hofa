@@ -1,0 +1,72 @@
+=== u3_espejo local · 2026-12-14 14:06 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (4 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+tablas por clase: 9 s
+  primer fabricado local: 10 s
+(a) G+C real vs fabricado local vs Modelo (orden 5), por posición:
+  antes de inicio 0-60       real 0.419  local 0.420  Modelo 0.442
+  antes de inicio 60-150     real 0.405  local 0.407  Modelo 0.442
+  antes de inicio 150-400    real 0.417  local 0.418  Modelo 0.437
+  después de final 0-60      real 0.470  local 0.470  Modelo 0.442
+  después de final 60-150    real 0.438  local 0.438  Modelo 0.439
+  después de final 150-400   real 0.449  local 0.449  Modelo 0.442
+  más lejos                  real 0.493  local 0.493  Modelo 0.442
+Zmax de los fabricados locales: 753 s
+(b) V1:
+  0: z sumado +0.37; falsas alarmas 0.0093
+  1: z sumado +0.81; falsas alarmas 0.0098
+  2: z sumado +0.36; falsas alarmas 0.0104
+  3: z sumado -1.74; falsas alarmas 0.0097
+  4: z sumado -0.22; falsas alarmas 0.0096
+  5: z sumado +1.34; falsas alarmas 0.0098
+  6: z sumado +0.87; falsas alarmas 0.0098
+  7: z sumado -1.23; falsas alarmas 0.0094
+  8: z sumado -1.46; falsas alarmas 0.0080
+  9: z sumado +1.90; falsas alarmas 0.0102
+  V1: 10/10; falsas alarmas 0.0096 -> PASA
+
+Por categoría contra el nulo local (descriptivo):
+  fin_gen_100        z +12.87
+  intergenico_100    z +13.38
+  inicio_gen_150     z +7.88
+  baja_complejidad   z +9.60
+  repeticion_20      z +8.19
+  sin categoría      z +0.38
+
+=== cascada contra el nulo local, zonas normales ===
+  C0 nada            exceso   +822.2  z sumado +11.33  (fin_gen +12.87, intergénico +13.38)
+  C1a RegulonDB      exceso   +718.6  z sumado +9.90  (fin_gen +11.25, intergénico +12.06)
+  C1b + regla (B)    exceso   +448.6  z sumado +6.18  (fin_gen +6.92, intergénico +8.35)
+  C2 + REP = C3      exceso   +363.6  z sumado +5.01  (fin_gen +5.66, intergénico +6.79)
+  C4 + sitios de TF  exceso   +321.3  z sumado +4.43  (fin_gen +5.41, intergénico +5.76)
+  fracción explicada por C1a RegulonDB      +0.13 [+0.09, +0.17]
+  fracción explicada por C1b + regla (B)    +0.33 [+0.26, +0.39]
+  fracción explicada por C2 + REP = C3      +0.10 [+0.07, +0.14]
+  fracción explicada por C4 + sitios de TF  +0.06 [+0.01, +0.10]
+  placebo en lugar de C4: fracción +0.099 (sd 0.024)
+
+=== cascada contra el nulo local, zonas ±20 ===
+  C0 nada            exceso   +822.2  z sumado +11.33  (fin_gen +12.87, intergénico +13.38)
+  C1a RegulonDB      exceso   +712.5  z sumado +9.82  (fin_gen +11.26, intergénico +11.77)
+  C1b + regla (B)    exceso   +439.7  z sumado +6.06  (fin_gen +6.94, intergénico +8.04)
+  C2 + REP = C3      exceso   +341.0  z sumado +4.70  (fin_gen +5.36, intergénico +6.20)
+  C4 + sitios de TF  exceso   +267.5  z sumado +3.69  (fin_gen +4.64, intergénico +4.56)
+  fracción explicada por C1a RegulonDB      +0.13 [+0.09, +0.18]
+  fracción explicada por C1b + regla (B)    +0.33 [+0.26, +0.41]
+  fracción explicada por C2 + REP = C3      +0.12 [+0.08, +0.16]
+  fracción explicada por C4 + sitios de TF  +0.09 [+0.03, +0.15]
+  placebo en lugar de C4: fracción +0.116 (sd 0.031)
+
+CRITERIO (nulo local): C3 +5.01 (normales), +4.70 (±20) -> QUEDA ORDEN DE ESPEJOS SIN NOMBRE; C4 +4.43 / +3.69  [con el Modelo: C3 +7,79 / +7,08; C4 +6,63 / +5,47]
+
+Tallos de 4 pares (d 6-50) sin elementos conocidos ±20, contra el nulo local: razón real/fabricado (z)
+  antes de inicio 0-60       todos 1.017 (+1.6)  A-T 1.040 (+3.1)  G-C 0.963 (-1.7)  [116794 letras]
+  antes de inicio 60-150     todos 1.051 (+4.6)  A-T 1.058 (+3.7)  G-C 1.054 (+1.3)  [65546 letras]
+  antes de inicio 150-400    todos 1.035 (+1.6)  A-T 1.012 (+0.4)  G-C 1.131 (+3.3)  [35011 letras]
+  después de final 0-60      todos 1.145 (+15.2)  A-T 1.057 (+3.5)  G-C 1.281 (+10.0)  [64491 letras]
+  después de final 60-150    todos 1.076 (+5.6)  A-T 1.037 (+1.5)  G-C 1.127 (+2.8)  [36458 letras]
+  después de final 150-400   todos 1.072 (+3.0)  A-T 1.026 (+0.8)  G-C 1.149 (+4.3)  [27716 letras]
+  más lejos                  todos 1.020 (+1.1)  A-T 1.012 (+0.4)  G-C 1.072 (+2.4)  [54573 letras]
+  total: razón 1.054, z +8.15  [contra orden 7 global: z +35]
+
+Tiempo 1475 s

@@ -1,0 +1,18 @@
+=== u3_espejo c4 · 2026-12-14 11:58 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+
+=== zonas normales === sitios de TF: 3412 tramos distintos, 50951 letras (49785 nuevas fuera de C3; 0% de ellas dentro de CDS)
+  C0 z +14.66; C3 z +7.79; C4 = C3 + sitios de TF z +6.63
+  fracción del exceso original explicada por los sitios de TF: +0.079 [+0.039, +0.119]
+  PLACEBO (mismos tramos al azar fuera de CDS): fracción +0.111 (sd 0.023; +0.114, +0.145, +0.114, +0.085, +0.095)
+  sitios de TF sobre placebo: no
+  de las 20 ventanas top de C3, con sitio de TF: 6; z medio de esas 20: C3 +7.6 -> C4 +6.4
+
+=== zonas ±20 === sitios de TF: 3412 tramos distintos, 129966 letras (122163 nuevas fuera de C3; 1% de ellas dentro de CDS)
+  C0 z +14.66; C3 z +7.08; C4 = C3 + sitios de TF z +5.47
+  fracción del exceso original explicada por los sitios de TF: +0.110 [+0.057, +0.161]
+  PLACEBO (mismos tramos al azar fuera de CDS): fracción +0.122 (sd 0.019; +0.104, +0.149, +0.133, +0.114, +0.107)
+  sitios de TF sobre placebo: no
+
+CRITERIO C4: no se distingue del placebo con esta potencia; C4 z +6.63 -> queda orden de espejos sin nombre incluso tras los sitios de reguladores. Tiempo 190 s

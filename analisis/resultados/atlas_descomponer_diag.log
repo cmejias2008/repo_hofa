@@ -1,0 +1,41 @@
+=== atlas_descomponer diag · 2026-12-14 09:11 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (2 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+V0: tallo de 50 ventanas aquí vs real2: diferencia relativa máx 1.04e-14 -> OK (4 ms por ventana)
+  (fabricada fresca 0: 7 s)
+fresca 0 lista (7 s); difiere de fab_00 en 27.7% de las letras
+(A) RegulonDB: 366 terminadores; 90% con la mayoría de sus letras fuera de CDS; cubren 11970 letras (1.58% de las letras fuera de CDS); largo mediano 28
+horquillas (k >= 4): fab 1068079, real 1084548 (39 s)
+regla (B): kmin gcmin tmin | cobertura fuera de CDS en fab_00 | en real (descriptivo) | RegulonDB independientes de Rho tocados
+  4 2 3 | 52.82% (332179) | 55.83% (346460) | 96%
+  4 2 4 | 32.01% (131536) | 33.63% (138983) | 84%
+  4 3 3 | 23.08% (142662) | 29.91% (154117) | 90%
+  4 3 4 | 12.69% (56093) | 16.43% (62111) | 75%
+  4 4 3 |  5.94% (38883) | 14.24% (45087) | 78%
+  4 4 4 |  3.14% (15411) |  8.26% (19253) | 66%
+  5 2 3 | 33.94% (156771) | 39.47% (168093) | 89%
+  5 2 4 | 19.23% (62194) | 22.85% (68331) | 77%
+  5 3 3 | 15.94% (82787) | 23.13% (91952) | 84%
+  5 3 4 |  8.54% (32647) | 12.89% (37684) | 71%
+  5 4 3 |  4.94% (30361) | 12.63% (36155) | 75%
+  5 4 4 |  2.63% (12073) |  7.64% (15775) | 64%
+  5 5 3 |  1.09% (7467) |  7.23% (10722) | 62%
+  5 5 4 |  0.59% (2997) |  4.88% (5295) | 53%
+  6 2 3 | 19.16% (69827) | 26.25% (78486) | 82%
+  6 2 4 | 10.34% (27767) | 15.10% (32668) | 68%
+  6 3 3 |  9.49% (42616) | 17.03% (50044) | 79%
+  6 3 4 |  4.92% (16904) |  9.74% (21141) | 65%
+  6 4 3 |  3.50% (19342) | 11.10% (24907) | 72%
+  6 4 4 |  1.88% (7780) |  6.92% (11245) | 61%
+  6 5 3 |  0.92% (6193) |  7.03% (9570) | 61%
+  6 5 4 |  0.50% (2506) |  4.79% (4798) | 52%
+  7 2 3 |  9.55% (29794) | 16.94% (36655) | 73%
+  7 2 4 |  5.23% (11927) |  9.98% (15848) | 60%
+  7 3 3 |  5.10% (20228) | 12.22% (26381) | 71%
+  7 3 4 |  2.70% (8083) |  7.35% (11617) | 59%
+  7 4 3 |  2.11% (10824) |  9.05% (15670) | 66%
+  7 4 4 |  1.15% (4411) |  5.88% (7429) | 56%
+  7 5 3 |  0.66% (4311) |  6.54% (7639) | 58%
+  7 5 4 |  0.37% (1774) |  4.51% (3938) | 49%
+REP operativos: real 415 zonas, 502 tramos repetidos, 64878 letras (10.07% fuera de CDS); en fab_00 0 zonas (56 s)
+Tiempo total 124 s

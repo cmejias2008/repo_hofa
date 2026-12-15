@@ -1,0 +1,342 @@
+% Presentación final: Carlos Mejías (contexto y su trabajo, láminas 1 a 7, ~7 min) y Christian Pulgar (espejos, láminas 8 a 15,
+% ~7 min). Mismo diseño que la presentación conjunta del 6/11 (informes/presentacion_conjunta).
+% Compilar con pdfLaTeX, dos pasadas. OJO: cada sección ocupa una línea de la barra superior; no usar más de 3 secciones.
+% Números: informe2.tex (secciones de resultados) y analisis/resultados/u3_espejo_*.out. Figuras nuevas: analisis/figuras_espejos.py;
+% formula_u3, tsne y genotipos vienen de analisis/figuras_presentacion_conjunta.py.
+\documentclass[]{beamer}
+
+% Diseño del beamer
+\usetheme{Copenhagen}
+
+% Paquetes
+\usepackage{amsmath,amsfonts,amssymb,amsthm}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[spanish]{babel}
+\usepackage{booktabs}
+\usetikzlibrary{arrows.meta,positioning,babel}
+
+\uselanguage{Spanish}
+\languagepath{Spanish}
+\setbeamertemplate{page number in head/foot}[framenumber]
+
+% Comandos auxiliares
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+
+% Colores
+\definecolor{deepblue}{RGB}{10, 45, 90}
+\definecolor{azul}{HTML}{1F5FA8}
+\definecolor{naranjo}{HTML}{D2691E}
+\definecolor{gris}{HTML}{6B7278}
+
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamercolor{block title}{fg=white,bg=deepblue}
+\setbeamercolor{block body}{bg=white, fg=black}
+\setbeamercolor*{structure}{fg=deepblue}
+\setbeamercolor*{palette primary}{fg=white,bg=deepblue}
+\setbeamercolor*{palette secondary}{fg=white,bg=deepblue}
+\setbeamercolor*{palette tertiary}{fg=white,bg=deepblue}
+\setbeamercolor*{palette quaternary}{fg=white,bg=deepblue}
+\setbeamercolor{section in toc}{fg=white,bg=deepblue}
+\setbeamercolor{alerted text}{use=structure,fg=structure.fg}
+\setbeamercolor{title}{bg=deepblue,fg=white}
+\setbeamercolor{subtitle}{fg=white}
+\setbeamercolor{titlelike}{parent=palette primary,fg=structure.fg}
+\setbeamercolor{frametitle}{bg=deepblue,fg=white}
+
+% Cajas para diagramas
+\tikzset{paso/.style={draw=deepblue, fill=deepblue!6, rounded corners=3pt, align=center, font=\footnotesize, minimum height=0.8cm, text width=2.15cm},
+         capa/.style={draw=deepblue, rounded corners=2pt, align=center, font=\footnotesize, text width=3.5cm},
+         flecha/.style={-{Stealth[length=2mm]}, thick, deepblue}}
+
+% Portada
+\title[Proyecto HoFa]{\Large Aplicaciones de normas de regularidad de Gowers para la detección de patrones en series temporales}
+\subtitle{\normalsize Composición y orden en genomas de \textit{Circoviridae}, y simetría de espejo en \textit{E. coli}}
+\author[Carlos Mejías, Christian Pulgar]{Carlos Mejías \and Christian Pulgar}
+\institute[UCH, FCFM]{MA5500 · Supervisor: Alejandro Maass (CMM)}
+\date{Diciembre de 2026}
+
+\begin{document}
+\decimalpoint
+
+\frame{\titlepage}
+\addtocounter{framenumber}{-1}
+
+% ═══════════════════════════════════════════════════════════════ CARLOS (~7 min)
+\section{Contexto}
+
+% (~1 min)
+\begin{frame}{Normas de Gowers para buscar orden en una secuencia}
+\begin{block}{Pregunta del proyecto}
+¿Pueden las normas de Gowers detectar patrones en series reales? Las aplicamos a genomas: secuencias de letras A, C, G, T.
+\end{block}
+\medskip
+\begin{itemize}\itemsep1.5mm
+  \item Las normas $U^k$ miden cuánta \textbf{estructura} tiene una función: $U^2$ ve periodicidades, $U^3$ ve patrones de segundo orden.
+  \item \textbf{Etapa anterior:} en una rotación irracional, $U^2$ cae de $0.2802$ a $0.1216$ en promedio al desordenar: ahí la norma sí mide orden.
+  \item \textbf{Esta etapa:} genomas de virus (\textit{Circoviridae}) con especies conocidas, para saber si lo que miden las normas es orden o algo más simple.
+\end{itemize}
+\end{frame}
+
+% (~1 min)
+\begin{frame}{De un genoma a una señal}
+Genoma circular sobre $\Z/N\Z$, con $N\approx2000$: las normas no dependen de dónde se corte el círculo.
+\begin{block}{Señales}
+\[
+ f_b(n)=\ind_{\{s_n=b\}}-p_b,\qquad b\in\{A,C,G,T\},
+\]
+y tres señales complejas que agrupan las bases por propiedades químicas (fuerte/débil, purina/pirimidina, amino/ceto).
+\end{block}
+\[
+ \norm{f}_{U^2}^4=\sum_k|\widehat f(k)|^4,\qquad
+ \norm{f}_{U^3}^8=\E_h\norm{\Delta_h f}_{U^2}^4,\qquad \Delta_h f(x)=f(x+h)\overline{f(x)}.
+\]
+\textbf{Control central:} desordenar las letras conserva el largo y la composición, y destruye el orden.
+\end{frame}
+
+\section{Largo, composición y orden}
+
+% (~1.2 min)
+\begin{frame}{$U^3$ mide sobre todo largo y composición}
+\footnotesize
+Separamos $U^3$ de forma \textbf{exacta} en dos partes:
+\[
+ \norm{f}_{U^3}^8 = \underbrace{D}_{\text{largo y composición}} + \underbrace{R}_{\text{orden}}.
+\]
+\vspace{-3mm}
+\begin{columns}[c]
+\begin{column}{0.48\textwidth}
+\begin{itemize}\itemsep1mm
+  \item Con sólo $N$ y $p_b$: $\norm{f_b}_{U^3}\approx(3/N)^{1/8}\sqrt{p_b(1-p_b)}$, con error mediano $0.012$\,\%.
+  \item $D$ es unas \textbf{mil veces} mayor que $R$.
+  \item Desordenar no cambia $U^3$: correlación $1.000$.
+  \item Limpio en las señales complejas; en las de una base, $D$ arrastra algo de orden.
+\end{itemize}
+\end{column}
+\begin{column}{0.5\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figuras/formula_u3.pdf}
+\end{column}
+\end{columns}
+\medskip
+\textbf{Consecuencia:} para estudiar el orden hay que mirar $R$, no la norma.
+\end{frame}
+
+% (~1.2 min)
+\begin{frame}{La parte de orden reconoce especies}
+\footnotesize
+300 genomas, 10 especies. Acierto por grupos de semejanza (azar $0.10$).
+\begin{columns}[c]
+\begin{column}{0.46\textwidth}
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+Representación & Acierto\\
+\midrule
+Longitud & $0.798$\\
+Composición & $0.987$\\
+Ocho normas & $0.976$\\
+\quad letras desordenadas & $0.983$\\
+\midrule
+\textbf{Parte de orden $R$} & $\mathbf{0.584}$\\
+\quad letras desordenadas & $0.105$\\
+\quad versiones Markov-2 & $0.155$\\
+\bottomrule
+\end{tabular}
+\end{column}
+\begin{column}{0.52\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figuras/tsne.pdf}
+\end{column}
+\end{columns}
+\medskip
+Las normas aciertan por el largo y la composición. Sin ellos, \textbf{el orden por sí solo también distingue especies}, y en los controles desaparece.
+\end{frame}
+
+% (~1 min)
+\begin{frame}{¿El orden es ruido? No: se hereda}
+\small
+Genoma por genoma, $R$ no supera a sus versiones artificiales: en 88 especies queda primero el $6$--$18$\,\% de las veces, y el azar da $10$\,\%. Pero si fuera ruido, no dependería del parentesco.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mantel: distancia de orden vs.\ genética & Real & Markov-2 & Desordenado\\
+\midrule
+PCV2, 466 genomas & $+0.68$ & $-0.01$ & $+0.00$\\
+PCV2, dentro de cada genotipo & $+0.61$ & $-0.02$ & $-0.00$\\
+300 genomas, dentro de cada especie & $+0.63$ & $-0.16$ & $-0.10$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{block}{Interpretación}
+$R$ es una \textbf{huella} de la disposición de las letras, compartida entre parientes ($p=0.001$, el mínimo con 999 permutaciones).
+\end{block}
+\end{frame}
+
+% (~0.8 min)
+\begin{frame}{Un termómetro para variantes cercanas}
+\small
+Tres genotipos de PCV2, casi del mismo largo y la misma composición.
+\centering
+\includegraphics[width=0.7\textwidth]{figuras/genotipos_v2.pdf}
+
+\raggedright
+Con sólo tres números, la parte de orden separa los genotipos (Rand $0.48$). El largo solo da $0.27$ y la composición, $0.01$.
+\end{frame}
+
+% (~1 min) — puente hacia la parte de Christian
+\begin{frame}{¿Qué orden ve $U^3$ de cerca?}
+\small
+Quitamos capa por capa lo que ya sabemos explicar:
+\begin{center}
+\begin{tikzpicture}[node distance=2.5mm]
+  \node[paso] (a) {Tripletes\\ \scriptsize 7--19\,\%};
+  \node[paso, right=of a] (b) {Zonas\\ \scriptsize $\approx 25$\,\%};
+  \node[paso, right=of b, fill=naranjo!25] (c) {Lo que queda\\ \scriptsize 56--68\,\%};
+  \draw[flecha] (a) -- (b); \draw[flecha] (b) -- (c);
+\end{tikzpicture}
+\end{center}
+\begin{itemize}\itemsep1.5mm
+  \item Lo que queda vive en la zona entre genes, y lo llevan tramos repetidos simples, como \texttt{AAAAAA} o \texttt{ATATAT}: \textbf{orden simple}.
+  \item El tallo-bucle del origen de replicación, la estructura más llamativa de la zona, \textbf{no aporta nada} ($-5$\,\%).
+\end{itemize}
+\begin{block}{La pregunta que queda}
+¿El tallo-bucle no tiene orden, o $U^3$ \textbf{no puede verlo}?
+\end{block}
+\end{frame}
+
+% ═══════════════════════════════════════════════════════════════ CHRISTIAN (~7 min)
+\section{Espejos}
+
+% (~1 min)
+\begin{frame}{El tallo-bucle es un espejo}
+\small
+\centering
+\includegraphics[height=2.45cm]{figuras/adn_hebras.pdf}
+
+\includegraphics[height=2.85cm]{figuras/horquilla.pdf}
+
+\raggedright
+En una sola hebra, un espejo se pliega en una \textbf{horquilla}: así terminan los genes, así se regulan y así se unen muchas proteínas al ADN.
+\end{frame}
+
+% (~1.2 min)
+\begin{frame}{$U^3$ es ciega a los espejos: la $U^3$-espejo}
+\footnotesize
+\centering
+\includegraphics[height=1.9cm]{figuras/copia_espejo.pdf}
+
+\raggedright
+\begin{block}{Lema}
+Si la codificación cumple $f(\text{complemento de }b)=\overline{f(b)}$, en un espejo de centro $\sigma$: \ $\Delta_h f(\sigma-h-n)=\Delta_h f(n)$.
+\end{block}
+\begin{itemize}\itemsep1mm
+  \item Con las señales de la primera parte, cada espejo aporta $\pm1$ y \textbf{se cancela}: $U^3$ no puede verlos.
+  \item Codificación nueva: A $=e^{i\pi/4}$, T $=e^{-i\pi/4}$, C $=e^{3i\pi/4}$, G $=e^{-3i\pi/4}$, y sumar por reflexiones:
+\end{itemize}
+\[
+ \norm{f}_E^8=\E_h\,\E_\sigma\Big|\E_x\,\Delta_h f(x)\,\overline{\Delta_h f(\sigma-x)}\Big|^2 .
+\]
+\end{frame}
+
+% (~0.7 min)
+\begin{frame}{Primero: ¿funciona?}
+\small
+Plantamos horquillas en un genoma artificial de \textit{E. coli} y medimos.
+\centering
+\includegraphics[height=3.5cm]{figuras/validacion_espejo.pdf}
+
+\raggedright
+Ve las horquillas \textbf{siete veces} mejor que la extensión previa, no inventa espejos (falsas alarmas $0.98$\,\%) e ignora las copias. Sirve para contar espejos por zonas, no uno por uno.
+\end{frame}
+
+% (~1 min)
+\begin{frame}{En \textit{E. coli}, sin decirle dónde buscar}
+\small
+\centering
+\includegraphics[height=2.0cm]{figuras/genes_esquema.pdf}
+
+\includegraphics[height=2.9cm]{figuras/ecoli_categorias.pdf}
+
+\raggedright
+Comparado con 20 genomas fabricados con las mismas proteínas: el exceso aparece \textbf{al final de los genes y entre genes}, donde están los terminadores, y no dentro de los genes.
+\end{frame}
+
+% (~1 min)
+\begin{frame}{Redescubre un resultado de 2003}
+\small
+¿Eligen los genes sus codones sinónimos para formar o para evitar horquillas?
+\centering
+\includegraphics[height=3.2cm]{figuras/genes_espejos.pdf}
+
+\raggedright
+\begin{block}{Interpretación}
+Los genes \textbf{favorecen} los espejos más allá de lo que fijan su proteína y su uso de codones. Katz y Burge (2003) lo encontraron con energía de plegado del ARN; aquí sale \textbf{sólo de una norma de Gowers}.
+\end{block}
+\end{frame}
+
+% (~1 min)
+\begin{frame}{Queda orden que nadie ha nombrado}
+\small
+Borramos lo conocido, capa por capa, y medimos lo que queda.
+\centering
+\includegraphics[height=3.9cm]{figuras/cascada_espejos.pdf}
+
+\raggedright
+Terminadores y repeticiones explican la mitad. Los sitios de reguladores y los finales de ARN medidos no explican más que tramos al azar. \textbf{Queda un exceso} ($z\approx+4.4$), aun con un control que conserva la composición de cada lugar.
+\end{frame}
+
+% (~1 min)
+\begin{frame}{¿Dónde está lo que queda?}
+\small
+\centering
+\includegraphics[height=3.4cm]{figuras/donde_espejos.pdf}
+
+\raggedright
+\begin{itemize}\itemsep1mm
+  \item Tallos ricos en G--C \textbf{justo después del final de los genes}: la forma de un terminador.
+  \item Pero el $90$\,\% \textbf{no está} en finales de ARN medidos (Term-seq, Adams et al.\ 2021).
+\end{itemize}
+¿Terminadores de genes apagados en esos experimentos, u horquillas que protegen al ARN sin terminarlo?
+\end{frame}
+
+% ═══════════════════════════════════════════════════════════════ CIERRE (~1 min, cualquiera de los dos)
+\begin{frame}{Proyecciones y preguntas abiertas}
+\footnotesize
+\begin{columns}[t]
+\begin{column}{0.49\textwidth}
+\textbf{Matemáticas}
+\begin{itemize}\itemsep1mm
+  \item ¿Es la $U^3$-espejo una norma? ¿Tiene un teorema inverso, como $U^3$?
+  \item Cada simetría, una variante: emparejar cruzado (pseudonudos del ARN), $U^4$ con cuatro pares apilados, sumar sólo sobre sinónimos.
+  \item ¿Qué señales tienen $R$ grande? La rotación irracional sí; un genoma corto, no. ¿Dónde está la frontera?
+\end{itemize}
+\end{column}
+\begin{column}{0.49\textwidth}
+\textbf{Biología}
+\begin{itemize}\itemsep1mm
+  \item ¿El exceso sin nombre está después de genes poco expresados? Eso apuntaría a terminadores ocultos.
+  \item Repetir en otras bacterias y ver si se conserva en \textit{Salmonella}: lo conservado tiene función.
+  \item Secuencias largas: mitocondrias, cromosomas por ventanas.
+\end{itemize}
+\end{column}
+\end{columns}
+\vfill
+\begin{block}{En una frase}
+La parte de orden de una norma de Gowers depende de la \textbf{codificación} y del \textbf{grupo de movimientos}: elegirlos según la simetría del objeto revela orden que $U^3$ no registra.
+\end{block}
+\end{frame}
+
+\begin{frame}[noframenumbering]{Fin}
+\centering
+\vfill
+{\Huge \textbf{¡Muchas gracias!}}
+\vfill
+\end{frame}
+
+\end{document}

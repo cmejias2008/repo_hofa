@@ -1,0 +1,54 @@
+[14:12:43] 225 genomas de virus y 1255 genes mitocondriales; ya calculados 0, faltan 1480
+[15:14:17] 100/1480
+[15:27:30] 200/1480
+[15:32:32] 300/1480
+[15:35:52] 400/1480
+[15:38:37] 500/1480
+[15:40:25] 600/1480
+[15:41:52] 700/1480
+[15:43:05] 800/1480
+[15:43:51] 900/1480
+[15:44:27] 1000/1480
+[15:45:02] 1100/1480
+[15:45:23] 1200/1480
+[15:45:33] 1300/1480
+[15:45:39] 1400/1480
+Índice (z de U^3 frente a 6 controles con los mismos módulos de Fourier; por azar |z| > 2 en 0.123).
+
+A. Genomas completos de virus pequeños (más los circovirus del índice de especies, para comparar):
+  Circoviridae (índice)    n= 389 | z medio +0.35 (0.08) | |z|>2 0.22 (z>2 0.15, z<-2 0.08)
+  Anelloviridae            n=  29 | z medio +0.09 (0.25) | |z|>2 0.14 (z>2 0.07, z<-2 0.07)
+  Genomoviridae            n=  29 | z medio +0.03 (0.29) | |z|>2 0.28 (z>2 0.14, z<-2 0.14)
+  Smacoviridae             n=  27 | z medio +0.53 (0.26) | |z|>2 0.19 (z>2 0.15, z<-2 0.04)
+  Geminiviridae            n=  30 | z medio +0.09 (0.27) | |z|>2 0.23 (z>2 0.13, z<-2 0.10)
+  Microviridae             n=  30 | z medio -0.22 (0.30) | |z|>2 0.13 (z>2 0.10, z<-2 0.03)
+  Polyomaviridae           n=  29 | z medio -0.19 (0.31) | |z|>2 0.21 (z>2 0.07, z<-2 0.14)
+  Parvoviridae             n=  24 | z medio +0.15 (0.27) | |z|>2 0.17 (z>2 0.08, z<-2 0.08)
+  Papillomaviridae         n=  27 | z medio +0.48 (0.27) | |z|>2 0.11 (z>2 0.11, z<-2 0.00)
+  todos los virus pequeños n= 225 | z medio +0.11 (0.10) | |z|>2 0.18 (z>2 0.11, z<-2 0.08)
+  con gen superpuesto anotado: |z|>2 0.67 (n=3) | sin: 0.18 (n=222)
+  correlación de z con el largo +0.01, con el GC -0.03
+
+B. Genes de proteína mitocondriales:
+  Mammalia                 n= 245 | z medio -0.03 (0.10) | |z|>2 0.16 (z>2 0.07, z<-2 0.09)
+  Aves                     n= 245 | z medio +0.43 (0.10) | |z|>2 0.15 (z>2 0.13, z<-2 0.01)
+  Actinopterygii           n= 259 | z medio -0.01 (0.09) | |z|>2 0.16 (z>2 0.08, z<-2 0.08)
+  Insecta                  n= 260 | z medio +0.40 (0.10) | |z|>2 0.16 (z>2 0.12, z<-2 0.04)
+  Mollusca                 n= 246 | z medio -0.22 (0.10) | |z|>2 0.14 (z>2 0.06, z<-2 0.08)
+  todos los genes mito     n=1255 | z medio +0.12 (0.04) | |z|>2 0.15 (z>2 0.09, z<-2 0.06)
+  por gen (los que aparecen en al menos 30 genomas):
+    COX3                     n=  95 | z medio +0.50 (0.18) | |z|>2 0.18 (z>2 0.13, z<-2 0.05)
+    COX2                     n=  94 | z medio +0.42 (0.17) | |z|>2 0.17 (z>2 0.13, z<-2 0.04)
+    ATP8                     n=  87 | z medio +0.29 (0.17) | |z|>2 0.18 (z>2 0.13, z<-2 0.06)
+    ND6                      n=  94 | z medio +0.28 (0.18) | |z|>2 0.20 (z>2 0.15, z<-2 0.05)
+    COX1                     n=  92 | z medio +0.26 (0.17) | |z|>2 0.13 (z>2 0.09, z<-2 0.04)
+    ND2                      n=  90 | z medio +0.10 (0.15) | |z|>2 0.14 (z>2 0.08, z<-2 0.07)
+    ND4L                     n=  94 | z medio +0.08 (0.17) | |z|>2 0.20 (z>2 0.12, z<-2 0.09)
+    ND3                      n=  83 | z medio +0.08 (0.17) | |z|>2 0.16 (z>2 0.11, z<-2 0.05)
+    ATP6                     n=  95 | z medio +0.06 (0.16) | |z|>2 0.12 (z>2 0.05, z<-2 0.06)
+    CYTB                     n=  93 | z medio +0.03 (0.17) | |z|>2 0.17 (z>2 0.10, z<-2 0.08)
+    ND5                      n=  92 | z medio -0.08 (0.13) | |z|>2 0.08 (z>2 0.03, z<-2 0.04)
+    ND4                      n=  91 | z medio -0.11 (0.13) | |z|>2 0.13 (z>2 0.08, z<-2 0.05)
+    ND1                      n=  94 | z medio -0.13 (0.15) | |z|>2 0.13 (z>2 0.05, z<-2 0.07)
+[15:45:41] listo en 93.0 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.8 GB

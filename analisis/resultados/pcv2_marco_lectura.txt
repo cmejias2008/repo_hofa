@@ -1,0 +1,12 @@
+Exceso de U^3 (purina-pirimidina, cubos no degenerados) sobre 5 controles con los mismos módulos de Fourier.
+Fracción que supera a sus 5 controles (azar 0.17) | distancia media en desviaciones de los controles | exceso medio (x10^5)
+
+  genomas reales                                 PCV2b  n= 30 | 0.83 | +2.17 | +0.274
+  genomas reales                                 PCV2d  n= 30 | 0.87 | +2.99 | +0.285
+  genomas reales                                 todos  n= 60 | 0.85 | +2.58 | +0.279
+  sintéticos: codones al azar en su marco        PCV2b  n= 60 | 0.23 | +0.14 | +0.016
+  sintéticos: codones al azar en su marco        PCV2d  n= 60 | 0.17 | +0.62 | +0.013
+  sintéticos: codones al azar en su marco        todos  n=120 | 0.20 | +0.38 | +0.015
+  sintéticos: letras según posición del codón    PCV2b  n= 60 | 0.20 | +0.28 | +0.042
+  sintéticos: letras según posición del codón    PCV2d  n= 60 | 0.20 | +0.37 | +0.006
+  sintéticos: letras según posición del codón    todos  n=120 | 0.20 | +0.33 | +0.024

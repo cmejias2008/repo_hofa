@@ -1,0 +1,22 @@
+=== atlas_resto prueba · 2026-12-13 19:40 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (4 s)
+modelo ajustado: 4728 tramos libres fuera de los genes, 626806 letras libres, baja complejidad copiada 10946 (1.7 s)
+fabricar: 8.2 s por genoma (3 juntos)
+V0 rápida contra directa (6 ventanas de 200): error relativo máximo 1.83e-15 -> pasa
+V0 proteínas idénticas en las 3 fabricadas: pasa
+V0 palabras de 6 fuera de genes: DVT real-fab 0.0345, fab-fab 0.0444, cociente 0.78 -> pasa
+V0 uso de codones: DVT real-fab 0.00595, fab-fab 0.00266, cociente 2.23 -> FALLA
+medida: 52 s por genoma completo (extrapolado de 100 ventanas)
+extrapolación: validar ~20 min (20 fabricadas + V2); real ~11 min (real + 5 B + 10 de la escalera + mapas)
+tiempo total 35 s
+=== atlas_resto prueba · 2026-12-13 19:42 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (4 s)
+modelo ajustado: 4728 tramos libres fuera de los genes, 626806 letras libres, baja complejidad copiada 10946 (1.9 s)
+fabricar: 8.4 s por genoma (3 juntos)
+V0 rápida contra directa (6 ventanas de 200): error relativo máximo 2.51e-15 -> pasa
+V0 proteínas idénticas en las 3 fabricadas: pasa
+V0 palabras de 6 fuera de genes: DVT real-fab 0.0345, fab-fab 0.0444, cociente 0.78 -> pasa
+V0 uso de codones: DVT real-fab 0.00278, fab-fab 0.00277, cociente 1.00 -> pasa
+medida: 52 s por genoma completo (extrapolado de 100 ventanas)
+extrapolación: validar ~20 min (20 fabricadas + V2); real ~11 min (real + 5 B + 10 de la escalera + mapas)
+tiempo total 36 s

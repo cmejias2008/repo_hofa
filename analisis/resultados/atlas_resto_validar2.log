@@ -1,0 +1,27 @@
+=== atlas_resto validar2 · 2026-12-13 21:25 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (4 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+medida tallo: 109 s por genoma
+
+V1 (seudo-real = fabricada i contra las otras 19):
+  0: z0 -0.51; calientes 0; categorías con |z| > 3: ninguna
+  1: z0 +1.00; calientes 1; categorías con |z| > 3: ninguna
+  2: z0 +0.28; calientes 0; categorías con |z| > 3: ninguna
+  3: z0 +0.35; calientes 0; categorías con |z| > 3: ninguna
+  4: z0 +1.12; calientes 0; categorías con |z| > 3: ninguna
+  5: z0 +0.33; calientes 0; categorías con |z| > 3: ninguna
+  6: z0 -0.01; calientes 0; categorías con |z| > 3: ninguna
+  7: z0 +1.08; calientes 0; categorías con |z| > 3: ninguna
+  8: z0 +1.20; calientes 0; categorías con |z| > 3: ninguna
+  9: z0 -3.66; calientes 0; categorías con |z| > 3: fin_gen_100 -3.7
+V1: 9/10 con |z0| <= 3; calientes en promedio 0.1; categorías con |z| > 3: 1 de 130 -> PASA
+
+V2 (seudo-real = fabricada 0):
+  (a) 1 horquilla(s) por ventana: detectadas 0/30 (0%); calientes fuera 0; z sumado de las plantadas +1.2; z0 sin rep -0.4
+  (a) 2 horquilla(s) por ventana: detectadas 0/30 (0%); calientes fuera 0; z sumado de las plantadas +2.7; z0 sin rep -0.4
+  (b) eps 0.5 (769 codones): detectadas 0/30 (0%); calientes fuera 0; z sumado de las plantadas -1.6; z0 sin rep -0.6
+  (b) eps 1.0 (1467 codones): detectadas 0/30 (0%); calientes fuera 0; z sumado de las plantadas -0.6; z0 sin rep -0.5
+  (c) 1 horquilla en 200 ventanas: detectadas 0/200 (0%); calientes fuera 0; z sumado de las plantadas +3.2; z0 sin rep -0.2
+V2: mejor fracción por ventana 0%; z sumado (c) +3.2 -> PASA
+
+VEREDICTO validación 2: V1 pasa, V2 pasa. Tiempo total 5721 s

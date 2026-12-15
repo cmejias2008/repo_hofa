@@ -1,0 +1,7 @@
+Exceso de U^3 (purina-pirimidina, cubos no degenerados) sobre 5 controles con los mismos módulos de Fourier.
+Fracción que supera a sus 5 controles (azar 0.17) | distancia media en desviaciones | exceso medio (x10^5) | codones que quedan en su lugar
+
+  original                                 n= 60 | 0.73 | +2.16 | +0.261 | 1.00
+  sinónimos barajados (misma proteína)     n=120 | 0.16 | +0.23 | +0.025 | 0.44
+  pares de codones conservados             n=120 | 0.14 | -0.29 | -0.033 | 0.04
+  codones en orden al azar                 n= 60 | 0.13 | -0.50 | -0.058 | nan

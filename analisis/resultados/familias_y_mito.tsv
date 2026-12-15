@@ -1,0 +1,1481 @@
+clave	grupo	nombre	largo	gc	superpuesto	z
+virus|Papillomaviridae|NC_033740.1	Papillomaviridae	Eidolon helvum papillomavirus 2	7958	0.5088	0	1.0629
+virus|Papillomaviridae|NC_004104.1	Papillomaviridae	Human papillomavirus type 90	8033	0.4667	0	-0.1707
+virus|Papillomaviridae|NC_040787.1	Papillomaviridae	Molossus molossus papillomavirus 1	7869	0.3998	0	-0.2638
+virus|Papillomaviridae|NC_001541.1	Papillomaviridae	Kappapapillomavirus 2	7868	0.4644	0	-0.0245
+virus|Papillomaviridae|NC_010226.1	Papillomaviridae	Canis familiaris papillomavirus 4	7742	0.5332	0	1.0848
+virus|Papillomaviridae|NC_026640.1	Papillomaviridae	Canis familiaris papillomavirus 16	7796	0.5059	0	0.6362
+virus|Papillomaviridae|NC_039039.1	Papillomaviridae	Peromyscus papillomavirus 1	7704	0.5070	0	0.9813
+virus|Papillomaviridae|NC_035201.1	Papillomaviridae	Ailuropoda melanoleuca papillomavirus 1	7676	0.4351	0	-0.2214
+virus|Papillomaviridae|NC_018075.1	Papillomaviridae	Phocoena phocoena papillomavirus 2	7635	0.4403	0	-0.3123
+virus|Papillomaviridae|NC_022647.1	Papillomaviridae	Mesocricetus auratus papillomavirus 1	7647	0.4709	0	-0.7546
+virus|Papillomaviridae|NC_020085.1	Papillomaviridae	Equus caballus papillomavirus 4	7554	0.5487	0	0.1912
+virus|Papillomaviridae|NC_038517.1	Papillomaviridae	Eptesicus serotinus papillomavirus 2	7574	0.4876	0	4.7126
+virus|Papillomaviridae|NC_001457.1	Papillomaviridae	Human papillomavirus 4	7353	0.3853	0	0.1137
+virus|Papillomaviridae|NC_008032.1	Papillomaviridae	Capra hircus papillomavirus 1	7542	0.4460	0	-1.9775
+virus|Papillomaviridae|NC_018076.1	Papillomaviridae	Phocoena phocoena papillomavirus 4	7348	0.4386	0	3.3445
+virus|Papillomaviridae|NC_040785.1	Papillomaviridae	Rusa timorensis papillomavirus type 2	7342	0.4294	0	-0.3146
+virus|Papillomaviridae|NC_038914.1	Papillomaviridae	Human papillomavirus 184	7324	0.3689	0	-0.3930
+virus|Papillomaviridae|NC_003973.1	Papillomaviridae	Psittacus erithacus papillomavirus 1	7304	0.4933	0	0.3481
+virus|Papillomaviridae|NC_017993.1	Papillomaviridae	Human papillomavirus 135	7293	0.3684	0	0.3714
+virus|Papillomaviridae|NC_030798.1	Papillomaviridae	Bos taurus papillomavirus 18	7282	0.4139	0	-0.6030
+virus|Papillomaviridae|NC_004197.1	Papillomaviridae	Xipapillomavirus 1	7276	0.4311	0	0.9568
+virus|Papillomaviridae|NC_017997.1	Papillomaviridae	Human papillomavirus 144	7271	0.3823	0	-0.4582
+virus|Papillomaviridae|NC_008188.1	Papillomaviridae	human papillomavirus 103	7263	0.4157	0	3.1854
+virus|Papillomaviridae|NC_038525.1	Papillomaviridae	Human papillomavirus 204	7227	0.3784	0	0.3340
+virus|Papillomaviridae|NC_012213.1	Papillomaviridae	human papillomavirus 108	7149	0.4262	0	-0.2921
+virus|Papillomaviridae|NC_040583.1	Papillomaviridae	Boa constrictor papillomavirus 1	7126	0.4026	0	-0.2068
+virus|Papillomaviridae|NC_014955.1	Papillomaviridae	Human papillomavirus 132	7125	0.3794	0	1.5668
+virus|Parvoviridae|NC_011545.2	Parvoviridae	Penaeus monodon hepandensovirus 4	6310	0.4181	0	-0.6225
+virus|Microviridae|NC_012868.1	Microviridae	Escherichia phage St-1	6094	0.4521	0	-0.3513
+virus|Microviridae|NC_001730.1	Microviridae	Escherichia phage phiK	6089	0.4492	0	2.2791
+virus|Microviridae|NC_001330.1	Microviridae	Escherichia phage alpha3	6087	0.4518	0	-1.2385
+virus|Microviridae|NC_007819.1	Microviridae	Escherichia phage ID32	6071	0.4503	0	-0.0822
+virus|Microviridae|NC_007822.1	Microviridae	Escherichia phage WA45	6068	0.4494	0	-0.2200
+virus|Microviridae|NC_007821.1	Microviridae	Enterobacteria phage WA13	6068	0.4483	0	-1.1623
+virus|Microviridae|NC_007818.1	Microviridae	Escherichia phage ID21	6068	0.4527	0	-0.7538
+virus|Parvoviridae|NC_005341.1	Parvoviridae	Mythimna loreyi densovirus	6034	0.3792	0	-2.0988
+virus|Microviridae|NC_007824.1	Microviridae	Escherichia phage ID62	6051	0.4493	0	0.9822
+virus|Parvoviridae|NC_075120.1	Parvoviridae	Bocaparvovirus primate1	5543	0.4231	0	0.5907
+virus|Parvoviridae|NC_038895.1	Parvoviridae	Bovine parvovirus 1	5515	0.4854	0	-0.9505
+virus|Microviridae|NC_040350.1	Microviridae	Alces alces faeces associated microvirus MP10 5560	5497	0.3804	0	-0.4461
+virus|Parvoviridae|NC_040672.1	Parvoviridae	Red-crowned crane parvovirus	5456	0.5381	0	-2.1076
+virus|Polyomaviridae|NC_017085.1	Polyomaviridae	Canary polyomavirus	5421	0.4911	0	-0.1154
+virus|Parvoviridae|NC_039044.1	Parvoviridae	Feline bocaparvovirus 3	5407	0.4398	0	-0.1390
+virus|Microviridae|NC_040342.1	Microviridae	Alces alces faeces associated microvirus MP11 5517	5398	0.3229	0	1.1793
+virus|Polyomaviridae|NC_001663.2	Polyomaviridae	Alphapolyomavirus mauratus	5372	0.4155	0	1.5734
+virus|Microviridae|NC_001422.1	Microviridae	Escherichia phage phiX174	5386	0.4476	0	1.2097
+virus|Microviridae|NC_040328.1	Microviridae	Alces alces faeces associated microvirus MP12 5423	5360	0.3791	0	-0.5439
+virus|Parvoviridae|NC_001539.1	Parvoviridae	Canine parvovirus	5323	0.3556	0	1.8454
+virus|Polyomaviridae|NC_027531.1	Polyomaviridae	Rattus norvegicus polyomavirus 1	5318	0.4530	0	-2.3813
+virus|Polyomaviridae|NC_039053.1	Polyomaviridae	Gammapolyomavirus lonmaja	5284	0.5112	0	-0.3062
+virus|Polyomaviridae|NC_025370.1	Polyomaviridae	Alphapolyomavirus tertipanos	5309	0.4095	0	3.2956
+virus|Polyomaviridae|NC_007923.1	Polyomaviridae	Finch polyomavirus	5278	0.5123	0	-1.9137
+virus|Parvoviridae|NC_023673.1	Parvoviridae	Porcine bocavirus	5275	0.5115	0	0.2240
+virus|Polyomaviridae|NC_034253.1	Polyomaviridae	LI polyomavirus	5269	0.3986	0	-4.1738
+virus|Polyomaviridae|NC_019853.1	Polyomaviridae	Alphapolyomavirus apaniscus	5273	0.4436	0	0.9887
+virus|Parvoviridae|NC_040533.1	Parvoviridae	Lupine bocavirus	5228	0.5293	0	2.6494
+virus|Polyomaviridae|NC_055559.1	Polyomaviridae	Deltapolyomavirus canis	5215	0.4571	0	2.4553
+virus|Parvoviridae|NC_029133.1	Parvoviridae	Rat bocavirus	5212	0.4392	0	-0.2971
+virus|Polyomaviridae|NC_038556.1	Polyomaviridae	Alphapolyomavirus tertarplanisrostris	5187	0.4423	0	0.7132
+virus|Polyomaviridae|NC_039052.1	Polyomaviridae	Erythrura gouldiae polyomavirus 1	5172	0.4459	0	1.3579
+virus|Polyomaviridae|NC_019844.1	Polyomaviridae	Alphapolyomavirus chlopygerythrus	5157	0.3964	0	-2.6653
+virus|Parvoviridae|NC_076293.1	Parvoviridae	Vicugna pacos bocaparvovirus	5155	0.4813	0	0.0247
+virus|Polyomaviridae|NC_039051.1	Polyomaviridae	Piliocolobus badius polyomavirus 2	5148	0.4003	0	-1.2097
+virus|Polyomaviridae|NC_001538.1	Polyomaviridae	Betapolyomavirus hominis	5153	0.3953	0	0.3948
+virus|Polyomaviridae|NC_025259.1	Polyomaviridae	Sea otter polyomavirus 1	5145	0.4653	0	-0.8292
+virus|Polyomaviridae|NC_026942.1	Polyomaviridae	Sheep polyomavirus 1	5132	0.4622	0	-0.8464
+virus|Polyomaviridae|NC_013796.1	Polyomaviridae	California sea lion polyomavirus 1	5112	0.4268	0	-0.6338
+virus|Parvoviridae|NC_028136.1	Parvoviridae	Tetraparvovirus ungulate1	5111	0.4870	0	0.0727
+virus|Parvoviridae|NC_001701.1	Parvoviridae	Goose parvovirus	5106	0.4691	0	0.9486
+virus|Polyomaviridae|NC_009951.1	Polyomaviridae	Squirrel monkey polyomavirus	5075	0.3787	0	-0.7384
+virus|Polyomaviridae|NC_038559.1	Polyomaviridae	Saimiri sciureus polyomavirus 1	5067	0.3764	0	1.9919
+virus|Parvoviridae|NC_031670.1	Parvoviridae	Tetraparvovirus sp.	5050	0.4824	0	-0.3226
+virus|Polyomaviridae|NC_026767.1	Polyomaviridae	bat polyomavirus 5b1	5047	0.4179	0	-2.0401
+virus|Polyomaviridae|NC_023845.1	Polyomaviridae	Raccoon polyomavirus	5016	0.4220	0	-1.6276
+virus|Polyomaviridae|NC_026770.1	Polyomaviridae	Bat polyomavirus 6b	5039	0.3969	0	0.5280
+virus|Microviridae|NC_029014.1	Microviridae	Parabacteroides phage YZ-2015b	5001	0.4015	0	-0.1506
+virus|Polyomaviridae|NC_019858.1	Polyomaviridae	Alphapolyomavirus septipanos	4970	0.3911	0	1.3069
+virus|Parvoviridae|NC_077083.1	Parvoviridae	Bat associated densovirus	4887	0.4148	0	-0.7785
+virus|Parvoviridae|NC_040623.1	Parvoviridae	Rhinolophus pusillus bocaparvovirus 1	4880	0.5912	0	-0.2195
+virus|Microviridae|NC_001741.1	Microviridae	Chlamydiaunovirus Chp1	4877	0.3650	0	-0.1910
+virus|Polyomaviridae|NC_025800.1	Polyomaviridae	Bovine polyomavirus 3	4861	0.4606	0	0.4838
+virus|Microviridae|NC_030472.1	Microviridae	Chimpanzee faeces associated microphage 1	4851	0.4545	0	-0.7387
+virus|Polyomaviridae|NC_040634.1	Polyomaviridae	Potamochoerus porcus polyomavirus 1	4825	0.5086	0	-0.4498
+virus|Parvoviridae|NC_077148.1	Parvoviridae	Newlavirus	4772	0.4290	0	3.1703
+virus|Polyomaviridae|NC_001505.2	Polyomaviridae	Betapolyomavirus secumuris	4754	0.4087	0	-1.6630
+virus|Parvoviridae|NC_001729.1	Parvoviridae	Adeno-associated virus - 3	4726	0.5387	0	-1.1493
+virus|Polyomaviridae|NC_055557.1	Polyomaviridae	Capra aegagrus polyomavirus 1	4700	0.4100	0	0.0779
+virus|Microviridae|NC_027644.1	Microviridae	Microviridae Fen7786_21	4686	0.4306	0	-0.5258
+virus|Microviridae|NC_027638.1	Microviridae	Microviridae Bog9017_22	4671	0.4194	0	1.0506
+virus|Microviridae|NC_040349.1	Microviridae	Alces alces faeces associated microvirus MP21 4718	4662	0.4826	0	-6.0443
+virus|Microviridae|NC_027637.1	Microviridae	Gokushovirinae Bog8989_22	4656	0.3980	0	0.3308
+virus|Microviridae|NC_027643.1	Microviridae	Microviridae Fen685_11	4654	0.4598	0	-1.6131
+virus|Parvoviridae|NC_016752.1	Parvoviridae	Artibeus jamaicensis parvovirus 1	4595	0.4910	0	1.8650
+virus|Microviridae|NC_002643.1	Microviridae	Bdellovibrio phage phiMH2K	4594	0.4610	0	0.8277
+virus|Polyomaviridae|NC_031757.1	Polyomaviridae	Polyomavirus sp.	4564	0.3863	0	0.8906
+virus|Microviridae|NC_002194.1	Microviridae	Chlamydia phage 2	4563	0.4094	0	2.6973
+virus|Microviridae|NC_001998.1	Microviridae	Chlamydia phage CPG1	4529	0.4098	0	-1.2667
+virus|Microviridae|NC_048874.1	Microviridae	Escherichia phage EC6098	4526	0.4839	0	2.7322
+virus|Microviridae|NC_027636.1	Microviridae	Gokushovirinae Bog5712_52	4501	0.5174	0	-0.1206
+virus|Microviridae|NC_018862.1	Microviridae	Dragonfly-associated microphage 1	4472	0.5863	0	-1.9544
+virus|Parvoviridae|NC_006148.1	Parvoviridae	Snake adeno-associated virus	4432	0.4506	0	-0.8766
+virus|Microviridae|NC_027646.1	Microviridae	Microviridae Fen7895_21	4424	0.4372	0	-1.9077
+virus|Microviridae|NC_003438.1	Microviridae	Spiroplasma phage 4	4421	0.3205	0	0.3001
+virus|Parvoviridae|NC_077018.1	Parvoviridae	Penaeus monodon metallodensovirus	4373	0.4558	0	0.4758
+virus|Microviridae|NC_027639.1	Microviridae	Microviridae Fen2266_11	4366	0.4061	0	-0.5757
+virus|Parvoviridae|NC_075278.1	Parvoviridae	Parvoviridae sp.	4274	0.3949	0	0.3174
+virus|Microviridae|NC_027647.1	Microviridae	Microviridae Fen7918_21	4199	0.4453	0	-0.2915
+virus|Parvoviridae|NC_040562.1	Parvoviridae	Porcine parvovirus 7	3999	0.5486	0	-0.3299
+virus|Polyomaviridae|NC_026244.1	Polyomaviridae	Rhynchobatus djiddensis polyomavirus 1	3962	0.4298	0	0.0074
+virus|Parvoviridae|NC_015115.1	Parvoviridae	Mosquito densovirus BR/07	3893	0.3709	0	1.2746
+virus|Anelloviridae|NC_002076.2	Anelloviridae	Torque teno virus 1	3852	0.4909	0	-0.3003
+virus|Anelloviridae|NC_026664.1	Anelloviridae	Simian torque teno virus 32	3812	0.5711	0	-0.5401
+virus|Anelloviridae|NC_014079.1	Anelloviridae	Torque teno virus 26	3798	0.5687	0	0.6443
+virus|Anelloviridae|NC_014081.1	Anelloviridae	Torque teno virus 3	3748	0.5139	0	0.7048
+virus|Anelloviridae|NC_014087.1	Anelloviridae	Torque teno douroucouli virus	3718	0.6027	0	-0.2637
+virus|Anelloviridae|NC_014073.1	Anelloviridae	Torque teno virus 28	3629	0.5169	0	0.9925
+virus|Anelloviridae|NC_038355.1	Anelloviridae	Torque teno midi virus 8	3223	0.4294	0	-0.7857
+virus|Anelloviridae|NC_038358.1	Anelloviridae	Torque teno midi virus 11	3198	0.4328	0	1.2144
+virus|Smacoviridae|NC_040359.1	Smacoviridae	Alces alces faeces associated smacovirus MP78	3028	0.4148	0	-0.5510
+virus|Geminiviridae|NC_037063.1	Geminiviridae	Limeum africanum associated virus	2963	0.3881	0	2.1821
+virus|Anelloviridae|NC_076166.1	Anelloviridae	TTV-like mini virus	2943	0.3785	0	0.6783
+virus|Anelloviridae|NC_025726.1	Anelloviridae	Torque teno mini virus ALA22	2914	0.3837	0	-1.2018
+virus|Anelloviridae|NC_076339.1	Anelloviridae	TTV-like mini virus	2907	0.3846	0	-0.5194
+virus|Anelloviridae|NC_014068.1	Anelloviridae	Torque teno mini virus 8	2910	0.3780	0	1.3873
+virus|Geminiviridae|NC_034630.1	Geminiviridae	Sweet potato symptomless virus 1	2886	0.4335	0	1.1981
+virus|Geminiviridae|NC_017917.1	Geminiviridae	Maize streak Reunion virus	2882	0.5246	0	-0.3785
+virus|Anelloviridae|NC_014097.1	Anelloviridae	Torque teno mini virus 1	2856	0.3817	0	0.3840
+virus|Geminiviridae|NC_015324.1	Geminiviridae	Sweet potato golden vein associated virus	2824	0.4479	0	-0.8188
+virus|Geminiviridae|NC_018576.1	Geminiviridae	Paspalum dilatatum striate mosaic virus	2806	0.5196	0	-0.9344
+virus|Geminiviridae|NC_055498.1	Geminiviridae	Tomato leaf curl Mahe virus	2790	0.4376	0	-0.0940
+virus|Geminiviridae|NC_005807.1	Geminiviridae	Honeysuckle yellow vein virus	2784	0.4436	0	-0.8481
+virus|Anelloviridae|NC_076184.1	Anelloviridae	Tick associated torque teno virus	2782	0.5011	0	-0.5523
+virus|Geminiviridae|NC_011052.2	Geminiviridae	Sweet potato leaf curl Spain virus	2780	0.4385	0	0.0203
+virus|Geminiviridae|NC_028114.1	Geminiviridae	Tomato leaf curl Comoros virus	2765	0.4456	0	1.7331
+virus|Geminiviridae|NC_043418.1	Geminiviridae	Eupatorium yellow vein virus-[MNS2]	2765	0.4383	0	0.7987
+virus|Geminiviridae|NC_004654.1	Geminiviridae	Tobacco leaf curl Japan virus	2761	0.4277	0	2.2658
+virus|Geminiviridae|NC_038962.1	Geminiviridae	Jatropha leaf curl Gujarat virus	2758	0.4888	0	-2.4000
+virus|Geminiviridae|NC_004647.1	Geminiviridae	Tomato leaf curl Sri Lanka virus	2756	0.4198	0	0.0789
+virus|Geminiviridae|NC_028262.1	Geminiviridae	Begomovirus andrographis	2754	0.4368	0	0.4379
+virus|Geminiviridae|NC_060093.1	Geminiviridae	Ocimum yellow vein virus	2752	0.4106	0	-0.1999
+virus|Geminiviridae|NC_008283.1	Geminiviridae	Pepper yellow leaf curl Indonesia virus	2750	0.4302	0	0.8447
+virus|Geminiviridae|NC_038884.1	Geminiviridae	Hollyhock leaf curl virus	2748	0.4432	0	2.1636
+virus|Geminiviridae|NC_027714.1	Geminiviridae	Capulavirus medicagonis	2745	0.4149	0	0.7425
+virus|Geminiviridae|NC_014473.1	Geminiviridae	Croton yellow vein virus	2744	0.4216	0	-1.6101
+virus|Geminiviridae|NC_003722.1	Geminiviridae	Tobacco curly shoot virus	2743	0.4149	0	0.1232
+virus|Geminiviridae|NC_038885.1	Geminiviridae	Rhynchosia yellow mosaic virus	2740	0.4540	1	3.2417
+virus|Geminiviridae|NC_011347.1	Geminiviridae	Clerodendrum golden mosaic China virus	2739	0.4283	0	-2.4764
+virus|Genomoviridae|NC_040351.1	Genomoviridae	Cattle blood-associated gemycircularvirus	2734	0.3394	0	0.7046
+virus|Geminiviridae|NC_013414.1	Geminiviridae	Velvet bean severe mosaic virus	2733	0.4230	1	-2.9060
+virus|Geminiviridae|NC_012120.1	Geminiviridae	Gossypium punctatum mild leaf curl virus	2725	0.4283	0	-0.6281
+virus|Smacoviridae|NC_076169.1	Smacoviridae	Chlorocebus cynosuros associated smacovirus	2691	0.4924	0	4.0888
+virus|Geminiviridae|NC_001346.2	Geminiviridae	Maize streak virus - A[Ama]	2689	0.4946	0	-1.2558
+virus|Anelloviridae|NC_075378.1	Anelloviridae	Anelloviridae sp.	2679	0.3628	0	0.5905
+virus|Geminiviridae|NC_004637.1	Geminiviridae	Sida mottle virus	2668	0.4681	1	0.9215
+virus|Geminiviridae|NC_010837.1	Geminiviridae	Blainvillea yellow spot virus	2666	0.4426	0	-0.1956
+virus|Smacoviridae|NC_076171.1	Smacoviridae	Chlorocebus cynosuros associated smacovirus	2656	0.4499	0	1.4122
+virus|Geminiviridae|NC_015487.1	Geminiviridae	Bean yellow mosaic Mexico virus	2641	0.4699	0	0.4214
+virus|Smacoviridae|NC_076172.1	Smacoviridae	Chlorocebus cynosuros associated smacovirus	2617	0.4276	0	0.4068
+virus|Smacoviridae|NC_076251.1	Smacoviridae	Human associated porprismacovirus	2607	0.4772	0	0.4201
+virus|Anelloviridae|NC_076206.1	Anelloviridae	Torque teno didelphis albiventris virus	2605	0.4791	0	1.4385
+virus|Smacoviridae|NC_024776.1	Smacoviridae	Porcine associated porprismacovirus 6	2603	0.5209	0	0.5587
+virus|Smacoviridae|NC_039054.1	Smacoviridae	Circoviridae bovine stool/BK/KOR/2011	2600	0.4462	0	0.8377
+virus|Smacoviridae|NC_076402.1	Smacoviridae	Lynx rufus smacovirus 2	2595	0.4748	0	-0.3474
+virus|Anelloviridae|NC_076139.1	Anelloviridae	Rodent Torque teno virus 2	2591	0.4863	0	-2.1141
+virus|Smacoviridae|NC_018617.1	Smacoviridae	Porcine associated porprismacovirus 1	2589	0.5014	0	-0.7930
+virus|Geminiviridae|NC_011058.1	Geminiviridae	Chickpea chlorotic dwarf virus	2584	0.4516	0	0.9605
+virus|Anelloviridae|NC_076141.1	Anelloviridae	Rodent Torque teno virus 2	2572	0.4701	0	-1.4926
+virus|Anelloviridae|NC_025966.1	Anelloviridae	Rodent Torque teno virus 2	2572	0.4693	0	-0.6172
+virus|Smacoviridae|NC_024774.1	Smacoviridae	Porcine associated porprismacovirus 9	2564	0.4438	0	0.7979
+virus|Smacoviridae|NC_131212.1	Smacoviridae	Felismacovirus babas1	2544	0.4725	0	-0.2817
+virus|Geminiviridae|NC_014799.1	Geminiviridae	Sida golden yellow vein virus-[Jamaica:Liguanea2:2008]	2542	0.4209	0	-0.6618
+virus|Smacoviridae|NC_021203.1	Smacoviridae	Porcine stool-associated circular virus 2	2539	0.4399	0	-0.1867
+virus|Smacoviridae|NC_076439.1	Smacoviridae	Chicken smacovirus mg4_881	2534	0.4886	0	2.5855
+virus|Smacoviridae|NC_076440.1	Smacoviridae	Chicken smacovirus mg4_885	2532	0.4897	0	-0.3752
+virus|Smacoviridae|NC_027777.1	Smacoviridae	Rat associated porprismacovirus 1	2530	0.4941	0	2.2696
+virus|Smacoviridae|NC_075291.1	Smacoviridae	Macaca mulatta feces associated virus 10	2526	0.4747	0	-0.4506
+virus|Smacoviridae|NC_039065.1	Smacoviridae	Camel associated porprismacovirus 2	2516	0.4746	0	2.3352
+virus|Anelloviridae|NC_076174.1	Anelloviridae	Paguma larvata torque teno virus	2483	0.4636	0	0.5900
+virus|Smacoviridae|NC_023887.1	Smacoviridae	Turkey associated porprismacovirus 1	2479	0.5196	0	1.8926
+virus|Smacoviridae|NC_039062.1	Smacoviridae	Human associated huchismacovirus 2	2471	0.4395	0	-2.0740
+virus|Smacoviridae|NC_017916.1	Smacoviridae	Pig stool associated circular ssDNA virus GER2011	2459	0.4673	0	-1.2939
+virus|Smacoviridae|NC_076257.1	Smacoviridae	Porcine associated porprismacovirus	2459	0.4473	0	-0.1009
+virus|Smacoviridae|NC_115889.1	Smacoviridae	Chicken virus mg6_1197	2455	0.5047	0	-0.8346
+virus|Smacoviridae|NC_076256.1	Smacoviridae	Porcine associated porprismacovirus	2427	0.4425	0	1.6439
+virus|Smacoviridae|NC_076482.1	Smacoviridae	Smacoviridae sp.	2423	0.4891	0	0.9216
+virus|Anelloviridae|NC_076153.1	Anelloviridae	Feline anellovirus	2409	0.5666	0	2.0073
+virus|Smacoviridae|NC_076235.1	Smacoviridae	Human associated porprismacovirus 3	2388	0.4879	0	0.4737
+virus|Anelloviridae|NC_017091.1	Anelloviridae	Gyrovirus GyV3	2359	0.5278	0	1.4543
+virus|Smacoviridae|NC_075342.1	Smacoviridae	Chicken associated smacovirus	2343	0.4020	0	0.9705
+virus|Smacoviridae|NC_076374.1	Smacoviridae	Capybara associated smacovirus 1_cap1_104	2338	0.4042	0	-0.1175
+virus|Genomoviridae|NC_040372.1	Genomoviridae	Lynx canadensis faeces associated genomovirus CL1 48	2309	0.5310	0	1.0482
+virus|Genomoviridae|NC_076356.1	Genomoviridae	Blackfly genomovirus 1	2290	0.5144	0	0.2855
+virus|Genomoviridae|NC_076377.1	Genomoviridae	Tortoise genomovirus 13	2280	0.5241	0	-3.4870
+virus|Genomoviridae|NC_076281.1	Genomoviridae	Plant associated genomovirus 20	2257	0.5410	0	0.3080
+virus|Genomoviridae|NC_076280.1	Genomoviridae	Plant associated genomovirus 13	2250	0.5236	0	2.1848
+virus|Genomoviridae|NC_075339.1	Genomoviridae	Canine feces-associated gemycircularvirus	2240	0.5031	0	1.1108
+virus|Genomoviridae|NC_033747.1	Genomoviridae	Thrips-associated genomovirus 4	2243	0.5243	0	0.5642
+virus|Genomoviridae|NC_076342.1	Genomoviridae	Finch associated genomovirus 2	2236	0.5295	0	-0.7479
+virus|Anelloviridae|NC_076140.1	Anelloviridae	Rodent Torque teno virus 1	2235	0.4832	0	-2.0068
+virus|Genomoviridae|NC_038495.1	Genomoviridae	Pacific flying fox faeces associated gemycircularvirus-1	2233	0.5526	0	-0.6709
+virus|Genomoviridae|NC_075335.1	Genomoviridae	Giant panda associated gemycircularvirus	2223	0.5290	0	0.4717
+virus|Genomoviridae|NC_076432.1	Genomoviridae	Chicken genomovirus mg4_1165	2222	0.5221	0	-0.0086
+virus|Genomoviridae|NC_075333.1	Genomoviridae	Giant panda associated gemycircularvirus	2216	0.5199	0	-0.4839
+virus|Genomoviridae|NC_035138.1	Genomoviridae	Bemisia-associated genomovirus AdO	2211	0.5405	0	0.2758
+virus|Genomoviridae|NC_076330.1	Genomoviridae	Genomoviridae sp.	2209	0.5396	0	0.2215
+virus|Anelloviridae|NC_076195.1	Anelloviridae	Giant panda anellovirus	2208	0.4321	0	4.1798
+virus|Genomoviridae|NC_023870.1	Genomoviridae	Dragonfly-associated circular virus 3	2208	0.4928	0	2.0443
+virus|Genomoviridae|NC_076353.1	Genomoviridae	Blackfly genomovirus 7	2195	0.5107	0	0.1936
+virus|Genomoviridae|NC_075310.1	Genomoviridae	Momordica charantia associated gemycircularvirus	2195	0.5335	0	-2.4548
+virus|Genomoviridae|NC_076334.1	Genomoviridae	Genomoviridae sp.	2189	0.4491	0	1.7783
+virus|Genomoviridae|NC_076327.1	Genomoviridae	Genomoviridae sp.	2194	0.5346	0	1.1740
+virus|Genomoviridae|NC_038491.1	Genomoviridae	Pteropus associated gemycircularvirus 8	2185	0.5350	0	0.7551
+virus|Genomoviridae|NC_076438.1	Genomoviridae	Chicken genomovirus mg8_401	2183	0.5254	0	-3.5945
+virus|Genomoviridae|NC_076329.1	Genomoviridae	Genomoviridae sp.	2181	0.5057	0	2.5566
+virus|Genomoviridae|NC_076319.1	Genomoviridae	Genomoviridae sp.	2179	0.4915	0	-0.5067
+virus|Genomoviridae|NC_076278.1	Genomoviridae	Plant associated genomovirus 17	2160	0.5412	0	-0.7643
+virus|Genomoviridae|NC_076496.1	Genomoviridae	Gemycircularvirus sp.	2174	0.4788	0	-1.0275
+virus|Anelloviridae|NC_076225.1	Anelloviridae	Torque teno Arctocephalus gazella virus 2	2127	0.4720	0	-0.2783
+virus|Anelloviridae|NC_012126.1	Anelloviridae	Torque teno zalophus virus 1	2140	0.4407	0	-1.1824
+virus|Genomoviridae|NC_076283.1	Genomoviridae	Plant associated genomovirus 21	2107	0.5088	0	2.1005
+virus|Genomoviridae|NC_025728.1	Genomoviridae	Faeces associated gemycircularvirus 12	2122	0.4868	0	-0.8163
+virus|Genomoviridae|NC_038500.1	Genomoviridae	Rhinolophus associated gemykibivirus 2	1998	0.4860	0	-2.2616
+virus|Anelloviridae|NC_075388.1	Anelloviridae	Anelloviridae sp.	1996	0.3993	0	-1.2611
+mito|Actinopterygii|NC_063495.1|ND5|11965	Actinopterygii	ND5	1899	0.4302	0	1.8228
+virus|Anelloviridae|NC_076264.1	Anelloviridae	Gyrovirus 11	1873	0.5440	0	0.1548
+mito|Actinopterygii|NC_077595.1|ND5|2783	Actinopterygii	ND5	1839	0.4459	0	-0.3211
+mito|Actinopterygii|NC_083267.1|ND5|11948	Actinopterygii	ND5	1839	0.4089	0	-1.2819
+mito|Actinopterygii|NC_057241.1|ND5|11950	Actinopterygii	ND5	1839	0.4698	0	0.1516
+mito|Actinopterygii|NC_086572.1|ND5|11958	Actinopterygii	ND5	1839	0.4541	0	-1.4002
+mito|Actinopterygii|NC_063818.1|ND5|12386	Actinopterygii	ND5	1839	0.4481	0	-1.3543
+mito|Actinopterygii|NC_082283.1|ND5|11947	Actinopterygii	ND5	1839	0.4763	0	0.3660
+mito|Actinopterygii|NC_042260.1|ND5|11938	Actinopterygii	ND5	1839	0.4796	0	1.1084
+mito|Actinopterygii|NC_083071.1|ND5|11962	Actinopterygii	ND5	1839	0.4296	0	-0.4897
+mito|Actinopterygii|NC_037715.1|ND5|11947	Actinopterygii	ND5	1839	0.4415	0	-0.1913
+mito|Actinopterygii|NC_086948.1|ND5|11979	Actinopterygii	ND5	1839	0.4470	0	1.8140
+mito|Actinopterygii|NC_064387.1|ND5|11940	Actinopterygii	ND5	1839	0.4111	0	-0.0428
+mito|Actinopterygii|NC_086960.1|ND5|12278	Actinopterygii	ND5	1839	0.4421	0	-0.3274
+mito|Actinopterygii|NC_072541.1|ND5|11984	Actinopterygii	ND5	1839	0.4497	0	-0.0402
+mito|Actinopterygii|NC_038196.1|ND5|11936	Actinopterygii	ND5	1836	0.4499	0	0.2203
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 5|11939	Actinopterygii	NADHDEHYDROGENASESUBUNIT5	1835	0.4262	0	0.9555
+virus|Anelloviridae|NC_075385.1	Anelloviridae	Anelloviridae sp.	1833	0.4457	0	-0.6935
+mito|Mammalia|NC_040919.1|ND5|11717	Mammalia	ND5	1830	0.3798	0	-0.3126
+mito|Actinopterygii|NC_063891.1|ND5|11935	Actinopterygii	ND5	1830	0.3765	0	1.0892
+mito|Aves|NC_080983.1|ND5|11805	Aves	ND5	1824	0.4490	0	-0.1056
+mito|Actinopterygii|NC_063103.1|ND5|11956	Actinopterygii	ND5	1824	0.4134	0	-1.8055
+mito|Actinopterygii|NC_036383.1|ND5|11953	Actinopterygii	ND5	1824	0.4254	0	0.4815
+mito|Actinopterygii|NC_031591.1|ND5|11953	Actinopterygii	ND5	1824	0.3723	0	0.5183
+mito|Mammalia|NC_039686.1|ND5|11748	Mammalia	ND5	1821	0.3833	0	0.0140
+mito|Mammalia|NC_002503.2|ND5|11793	Mammalia	ND5	1821	0.4454	0	-0.4725
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 5|11789	Mammalia	NADHDEHYDROGENASESUBUNIT5	1821	0.3828	0	0.1733
+mito|Mammalia|NC_020687.1|ND5|11749	Mammalia	ND5	1821	0.4009	0	-2.1961
+mito|Mammalia|NC_037174.1|ND5|11770	Mammalia	ND5	1821	0.3751	0	1.3271
+mito|Mammalia|NC_002504.1|ND5|11745	Mammalia	ND5	1821	0.4009	0	-0.7504
+mito|Mammalia|NC_016871.1|ND5|11758	Mammalia	ND5	1821	0.3641	0	0.7963
+mito|Mammalia|NC_020749.1|ND5|11751	Mammalia	ND5	1821	0.3899	0	-0.8050
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 5|11758	Mammalia	NADHDEHYDROGENASESUBUNIT5	1821	0.3795	0	-0.3231
+mito|Aves|NC_037154.1|ND5|11898	Aves	ND5	1821	0.4108	0	-0.5612
+mito|Mammalia|NC_029346.1|ND5|11778	Mammalia	ND5	1820	0.3396	0	-0.6818
+mito|Mammalia|NC_046904.1|ND5|11773	Mammalia	ND5	1818	0.4164	0	-1.3037
+mito|Mammalia|NC_046931.1|ND5|11754	Mammalia	ND5	1818	0.3927	0	-0.8537
+mito|Mammalia|NC_046919.1|ND5|11760	Mammalia	ND5	1818	0.3922	0	0.4790
+mito|Aves|NC_025613.1|ND5|13079	Aves	ND5	1818	0.4444	0	-0.8747
+mito|Aves|NC_029142.1|ND5|11861	Aves	ND5	1818	0.4604	0	0.4888
+mito|Aves|NC_015613.1|ND5|11851	Aves	ND5	1818	0.4741	0	-0.5604
+mito|Aves|NC_025318.1|ND5|12956	Aves	ND5	1818	0.4428	0	0.3362
+mito|Aves|NC_036408.1|ND5|11864	Aves	ND5	1818	0.4576	0	0.0974
+mito|Aves|NC_024048.1|ND5|11847	Aves	ND5	1818	0.4593	0	0.0141
+mito|Aves|NC_028036.1|ND5|11859	Aves	ND5	1818	0.4549	0	0.1118
+mito|Mammalia|NC_003321.1|ND5|11794	Mammalia	ND5	1815	0.4044	0	0.1121
+mito|Aves|NC_053078.1|ND5|11868	Aves	ND5	1815	0.4793	0	-0.3663
+mito|Aves|NC_045371.1|ND5|11809	Aves	ND5	1815	0.4567	0	0.0631
+mito|Aves|NC_007007.1|ND5|11858	Aves	ND5	1815	0.4700	0	-0.1050
+mito|Aves|NC_034741.1|ND5|11826	Aves	ND5	1815	0.4022	0	-1.2137
+mito|Aves|NC_028545.1|ND5|11841	Aves	ND5	1815	0.4650	0	0.2349
+mito|Aves|NC_041121.1|ND5|11841	Aves	ND5	1815	0.4678	0	-0.5857
+mito|Aves|NC_040154.1|ND5|11813	Aves	ND5	1815	0.4540	0	-0.1919
+mito|Aves|NC_024069.1|ND5|11814	Aves	ND5	1815	0.4452	0	-0.5098
+mito|Aves|NC_068903.1|ND5|11808	Aves	ND5	1815	0.4678	0	0.9418
+mito|Mammalia|NC_039444.1|ND5|11758	Mammalia	ND5	1812	0.3488	0	-1.5930
+mito|Mammalia|NC_020007.2|ND5|11753	Mammalia	ND5	1812	0.4310	0	-1.9159
+mito|Mammalia|NC_002083.1|ND5|11796	Mammalia	ND5	1806	0.4668	0	-0.3987
+mito|Mammalia|NC_033885.1|ND5|11768	Mammalia	ND5	1806	0.4513	0	0.3391
+mito|Mollusca|NC_016665.1|ND5|5821	Mollusca	ND5	1806	0.3671	0	3.9230
+mito|Mollusca|NC_039571.1|ND5|8321	Mollusca	ND5	1761	0.3504	0	-0.0947
+mito|Insecta|NC_072646.1|ND5|6990	Insecta	ND5	1737	0.2153	0	0.8423
+mito|Insecta|NC_072681.1|ND5|6829	Insecta	ND5	1737	0.1664	0	0.0760
+mito|Insecta|NC_086600.1|ND5|6285	Insecta	ND5	1735	0.2409	0	-0.1397
+mito|Insecta|NC_085276.1|nad5|6289	Insecta	NAD5	1734	0.2036	0	-0.8656
+mito|Insecta|NC_072285.1|ND5|6589	Insecta	ND5	1732	0.2315	0	-2.0560
+mito|Insecta|NC_061245.1|ND5|6346	Insecta	ND5	1732	0.1657	0	-1.0911
+mito|Insecta|NC_088084.1|ND5|6298	Insecta	ND5	1730	0.2023	0	-0.2637
+mito|Insecta|NC_065263.1|ND5|6363	Insecta	ND5	1729	0.1787	0	-0.2493
+mito|Mollusca|NC_060766.1|ND5|7034	Mollusca	ND5	1728	0.3530	0	0.6148
+mito|Insecta|NC_082454.1|ND5|6348	Insecta	ND5	1727	0.2438	0	-0.2508
+mito|Mollusca|NC_080527.1|ND5|11434	Mollusca	ND5	1725	0.2945	0	-0.8591
+mito|Mollusca|NC_056377.1|ND5|7254	Mollusca	ND5	1725	0.3206	0	-0.3274
+mito|Insecta|NC_061216.1|ND5|7288	Insecta	ND5	1723	0.2351	0	1.1950
+mito|Mollusca|NC_045906.1|ND5|14028	Mollusca	ND5	1722	0.2938	0	-3.6437
+mito|Insecta|NC_069810.1|ND5|6377	Insecta	ND5	1720	0.2192	0	-0.8138
+mito|Mollusca|NC_024173.1|ND5|11593	Mollusca	ND5	1719	0.2612	0	1.7027
+mito|Mollusca|NC_070577.1|ND5|10674	Mollusca	ND5	1719	0.3473	0	-1.3715
+mito|Insecta|NC_081082.1|ND5|6370	Insecta	ND5	1718	0.2049	0	-0.7376
+mito|Insecta|NC_070257.1|ND5|6271	Insecta	ND5	1717	0.1846	0	-3.0522
+mito|Insecta|NC_065262.1|ND5|6241	Insecta	ND5	1716	0.2214	0	0.8509
+mito|Mollusca|NC_080964.1|ND5|10955	Mollusca	ND5	1716	0.3269	0	0.5862
+mito|Mollusca|NC_080963.1|ND5|10930	Mollusca	ND5	1716	0.3281	0	1.3325
+mito|Insecta|NC_061538.1|ND5|6254	Insecta	ND5	1713	0.2148	0	-0.0794
+mito|Mollusca|NC_058306.1|ND5|15588	Mollusca	ND5	1713	0.4729	0	-0.9399
+mito|Insecta|NC_066803.1|ND5|6960	Insecta	ND5	1707	0.2226	0	2.2028
+mito|Mollusca|NC_047421.1|ND5|4189	Mollusca	ND5	1707	0.3175	0	4.4495
+mito|Mollusca|NC_065646.1|ND5|12254	Mollusca	ND5	1698	0.2232	0	-0.7300
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 5|12433	Mollusca	NADHDEHYDROGENASESUBUNIT5	1695	0.3475	0	-0.3895
+mito|Insecta|NC_062327.1|ND5|6338	Insecta	ND5	1680	0.1405	0	1.8024
+mito|Insecta|NC_066172.1|ND5|6711	Insecta	ND5	1678	0.3057	0	-1.5568
+mito|Mollusca|NC_048494.1|ND5|3230	Mollusca	ND5	1671	0.3471	0	0.8115
+mito|Mollusca|NC_072244.1|ND5|6694	Mollusca	ND5	1665	0.2955	0	-0.9891
+mito|Mollusca|NC_005840.1|ND5|4968	Mollusca	ND5	1662	0.3002	0	-0.3391
+mito|Mollusca|NC_026558.1|ND5|3775	Mollusca	ND5	1656	0.3575	0	0.7426
+mito|Mollusca|NC_065027.1|COX1|0	Mollusca	COX1	1656	0.3816	0	-3.4971
+mito|Mollusca|NC_026558.1|COX1|0	Mollusca	COX1	1653	0.3835	0	-0.5867
+mito|Insecta|NC_071830.1|ND5|8977	Insecta	ND5	1650	0.2739	0	0.5114
+mito|Mollusca|NC_065027.1|ND5|10436	Mollusca	ND5	1650	0.4036	0	1.2402
+mito|Insecta|NC_038140.1|ND5|6178	Insecta	ND5	1621	0.2998	0	-0.1610
+mito|Mollusca|NC_039571.1|COX1|0	Mollusca	COX1	1614	0.3668	0	2.1865
+mito|Mollusca|NC_028706.1|ND5|5756	Mollusca	ND5	1599	0.3358	0	0.3796
+mito|Actinopterygii|NC_086948.1|COX1|5466	Actinopterygii	COX1	1596	0.4693	0	-0.0799
+mito|Actinopterygii|NC_072541.1|COX1|5471	Actinopterygii	COX1	1596	0.4599	0	-1.1587
+mito|Mammalia|NC_020007.2|COX1|5328	Mammalia	COX1	1569	0.4525	0	-0.4757
+mito|Mollusca|NC_016665.1|COX1|0	Mollusca	COX1	1566	0.3576	0	1.9723
+mito|Actinopterygii|NC_086960.1|COX1|5795	Actinopterygii	COX1	1557	0.4534	0	0.9080
+mito|Actinopterygii|NC_083267.1|COX1|5478	Actinopterygii	COX1	1554	0.4208	0	2.0364
+mito|Actinopterygii|NC_042260.1|COX1|5459	Actinopterygii	COX1	1554	0.4710	0	-0.9754
+mito|Mammalia|NC_002083.1|COX1|5341	Mammalia	COX1	1551	0.4732	0	0.2957
+mito|Mammalia|NC_002503.2|COX1|5368	Mammalia	COX1	1551	0.4378	0	0.4230
+mito|Mammalia|NC_037848.1|cytochrome c oxidase subunit I|5362	Mammalia	CYTOCHROMECOXIDASESUBUNITI	1551	0.3914	0	-0.1421
+mito|Aves|NC_053078.1|COX1|5417	Aves	COX1	1551	0.4881	0	4.3024
+mito|Aves|NC_025613.1|COX1|6625	Aves	COX1	1551	0.4662	0	-0.3749
+mito|Aves|NC_011818.1|COX1|9993	Aves	COX1	1551	0.4616	0	0.3843
+mito|Aves|NC_029142.1|COX1|5415	Aves	COX1	1551	0.4848	0	-0.4451
+mito|Aves|NC_015613.1|COX1|5402	Aves	COX1	1551	0.4913	0	1.4345
+mito|Aves|NC_007007.1|COX1|5412	Aves	COX1	1551	0.4816	0	0.3150
+mito|Aves|NC_034741.1|COX1|5388	Aves	COX1	1551	0.4281	0	-0.1698
+mito|Aves|NC_028545.1|COX1|5402	Aves	COX1	1551	0.4778	0	1.4735
+mito|Aves|NC_025318.1|COX1|6523	Aves	COX1	1551	0.4545	0	0.0458
+mito|Aves|NC_041121.1|COX1|5407	Aves	COX1	1551	0.4810	0	1.9414
+mito|Aves|NC_024069.1|COX1|5376	Aves	COX1	1551	0.4616	0	0.7809
+mito|Aves|NC_036408.1|COX1|5400	Aves	COX1	1551	0.4674	0	1.0149
+mito|Aves|NC_037154.1|COX1|5429	Aves	COX1	1551	0.4423	0	-0.3415
+mito|Aves|NC_024048.1|COX1|5399	Aves	COX1	1551	0.4732	0	0.8073
+mito|Aves|NC_028036.1|COX1|5399	Aves	COX1	1551	0.4571	0	4.0596
+mito|Actinopterygii|NC_077595.1|COX1|9548	Actinopterygii	COX1	1551	0.4655	0	-0.6427
+mito|Actinopterygii|NC_057241.1|COX1|5472	Actinopterygii	COX1	1551	0.4610	0	-1.1384
+mito|Actinopterygii|NC_086572.1|COX1|5479	Actinopterygii	COX1	1551	0.4629	0	0.5499
+mito|Actinopterygii|NC_063818.1|COX1|5479	Actinopterygii	COX1	1551	0.4526	0	-0.1405
+mito|Actinopterygii|NC_082283.1|COX1|5474	Actinopterygii	COX1	1551	0.4894	0	-1.3986
+mito|Actinopterygii|NC_063103.1|COX1|5472	Actinopterygii	COX1	1551	0.4371	0	0.7500
+mito|Actinopterygii|NC_083071.1|COX1|5495	Actinopterygii	COX1	1551	0.4094	0	0.3945
+mito|Actinopterygii|NC_064387.1|COX1|5461	Actinopterygii	COX1	1551	0.4339	0	-1.4917
+mito|Actinopterygii|NC_063891.1|COX1|5473	Actinopterygii	COX1	1551	0.4152	0	-0.4778
+mito|Actinopterygii|NC_036383.1|COX1|5475	Actinopterygii	COX1	1551	0.4307	0	0.5400
+mito|Actinopterygii|NC_031591.1|COX1|5479	Actinopterygii	COX1	1551	0.3888	0	1.3885
+mito|Mollusca|NC_058306.1|COX1|10351	Mollusca	COX1	1551	0.4275	0	-0.7003
+mito|Mollusca|NC_056377.1|COX1|14736	Mollusca	COX1	1551	0.3546	0	0.1750
+mito|Mollusca|NC_033537.1|cytochrome c oxidase subunit I|0	Mollusca	CYTOCHROMECOXIDASESUBUNITI	1551	0.3894	0	-0.3021
+mito|Aves|NC_045371.1|COX1|5360	Aves	COX1	1548	0.4774	0	-0.4826
+mito|Aves|NC_080983.1|COX1|5360	Aves	COX1	1548	0.4800	0	1.4128
+mito|Aves|NC_040154.1|COX1|5365	Aves	COX1	1548	0.4599	0	-0.0799
+mito|Aves|NC_068903.1|COX1|5358	Aves	COX1	1548	0.4929	0	2.4069
+mito|Actinopterygii|NC_037715.1|COX1|5470	Actinopterygii	COX1	1548	0.4548	0	0.1793
+mito|Mollusca|NC_080964.1|COX1|0	Mollusca	COX1	1548	0.3592	0	-0.2959
+mito|Mollusca|NC_080963.1|COX1|0	Mollusca	COX1	1548	0.3798	0	0.5046
+mito|Mammalia|NC_039686.1|COX1|5327	Mammalia	COX1	1545	0.4091	0	0.5212
+mito|Mammalia|NC_040919.1|COX1|5306	Mammalia	COX1	1545	0.4207	0	3.8120
+mito|Mammalia|NC_046904.1|COX1|5352	Mammalia	COX1	1545	0.4239	0	-0.2737
+mito|Mammalia|NC_020687.1|COX1|5328	Mammalia	COX1	1545	0.4129	0	-0.4833
+mito|Mammalia|NC_037174.1|cytochrome c oxidase subunit I|5346	Mammalia	CYTOCHROMECOXIDASESUBUNITI	1545	0.4006	0	0.2063
+mito|Mammalia|NC_029346.1|COX1|5344	Mammalia	COX1	1545	0.3851	0	0.8351
+mito|Mammalia|NC_002504.1|COX1|5325	Mammalia	COX1	1545	0.4356	0	-0.7153
+mito|Mammalia|NC_046931.1|COX1|5336	Mammalia	COX1	1545	0.4168	0	-0.5922
+mito|Mammalia|NC_046919.1|COX1|5338	Mammalia	COX1	1545	0.4498	0	-2.4577
+mito|Mammalia|NC_016871.1|COX1|5340	Mammalia	COX1	1545	0.3741	0	-1.0843
+mito|Mammalia|NC_020749.1|COX1|5330	Mammalia	COX1	1545	0.4084	0	-1.5769
+mito|Mammalia|NC_036421.1|cytochrome c oxidase subunit I|5334	Mammalia	CYTOCHROMECOXIDASESUBUNITI	1545	0.4233	0	-0.8298
+mito|Actinopterygii|NC_036672.1|cytochrome c oxidase subunit I|5476	Actinopterygii	CYTOCHROMECOXIDASESUBUNITI	1545	0.4343	0	0.0542
+mito|Actinopterygii|NC_038196.1|COX1|5471	Actinopterygii	COX1	1545	0.4615	0	0.1497
+mito|Actinopterygii|NC_063495.1|COX1|5489	Actinopterygii	COX1	1545	0.4628	0	0.8945
+mito|Mammalia|NC_039444.1|COX1|5330	Mammalia	COX1	1542	0.3560	0	0.9926
+mito|Mammalia|NC_003321.1|COX1|5383	Mammalia	COX1	1542	0.4196	0	-1.0833
+mito|Insecta|NC_072646.1|COX1|1776	Insecta	COX1	1542	0.3093	0	2.5466
+mito|Insecta|NC_066172.1|COX1|11715	Insecta	COX1	1542	0.3671	0	0.1100
+mito|Mollusca|NC_024173.1|COX1|0	Mollusca	COX1	1542	0.3210	0	-0.1183
+mito|Insecta|NC_070257.1|COX1|1410	Insecta	COX1	1540	0.2779	0	1.2939
+mito|Insecta|NC_065262.1|COX1|1395	Insecta	COX1	1540	0.3344	0	0.8782
+mito|Insecta|NC_065263.1|COX1|1505	Insecta	COX1	1540	0.2955	0	1.5551
+mito|Mollusca|NC_047421.1|COX1|0	Mollusca	COX1	1539	0.3710	0	-8.9256
+mito|Mollusca|NC_060766.1|COX1|10618	Mollusca	COX1	1539	0.3834	0	-0.8611
+mito|Insecta|NC_061538.1|COX1|1372	Insecta	COX1	1537	0.2954	0	0.8583
+mito|Insecta|NC_085276.1|cox1|1445	Insecta	COX1	1536	0.2988	0	4.4088
+mito|Insecta|NC_066803.1|COX1|1695	Insecta	COX1	1536	0.3105	0	1.2594
+mito|Insecta|NC_082454.1|COX1|1501	Insecta	COX1	1536	0.3327	0	0.4155
+mito|Insecta|NC_072681.1|COX1|11884	Insecta	COX1	1536	0.2604	0	1.3356
+mito|Insecta|NC_069810.1|COX1|1433	Insecta	COX1	1536	0.3164	0	0.7373
+mito|Mollusca|NC_070577.1|COX1|0	Mollusca	COX1	1536	0.3711	0	-0.5355
+mito|Mollusca|NC_080527.1|COX1|0	Mollusca	COX1	1536	0.3470	0	0.4807
+mito|Mollusca|NC_045906.1|COX1|3218	Mollusca	COX1	1536	0.3418	0	0.2119
+mito|Insecta|NC_088084.1|COX1|1416	Insecta	COX1	1534	0.2875	0	0.5723
+mito|Insecta|NC_072285.1|COX1|1689	Insecta	COX1	1534	0.3214	0	-1.0189
+mito|Insecta|NC_038140.1|COX1|1408	Insecta	COX1	1533	0.3222	0	-0.9881
+mito|Mollusca|NC_065646.1|COX1|2410	Mollusca	COX1	1533	0.2922	0	1.5969
+mito|Insecta|NC_081082.1|COX1|1433	Insecta	COX1	1531	0.2933	0	0.3891
+mito|Insecta|NC_086600.1|COX1|1401	Insecta	COX1	1531	0.3174	0	-0.5784
+mito|Insecta|NC_061216.1|COX1|2458	Insecta	COX1	1531	0.3233	0	0.0959
+mito|Insecta|NC_061245.1|COX1|1459	Insecta	COX1	1531	0.2704	0	1.3429
+mito|Insecta|NC_062327.1|COX1|1369	Insecta	COX1	1531	0.2391	0	1.0170
+mito|Mollusca|NC_005840.1|COX1|0	Mollusca	COX1	1528	0.3423	0	-2.4114
+mito|Insecta|NC_071830.1|COX1|0	Insecta	COX1	1527	0.3274	0	1.1561
+mito|Mollusca|NC_048494.1|COX1|24	Mollusca	COX1	1527	0.3824	0	-1.2158
+mito|Mollusca|NC_072244.1|COX1|0	Mollusca	COX1	1519	0.3213	0	1.5596
+mito|Mollusca|NC_028706.1|COX1|8710	Mollusca	COX1	1509	0.3506	0	0.3728
+mito|Mollusca|NC_016665.1|ND4|13816	Mollusca	ND4	1395	0.3692	0	-0.0502
+mito|Aves|NC_045371.1|ND4|10211	Aves	ND4	1393	0.4609	0	-1.5946
+mito|Aves|NC_080983.1|ND4|10207	Aves	ND4	1393	0.4587	0	2.3356
+mito|Aves|NC_040154.1|ND4|10215	Aves	ND4	1393	0.4508	0	-1.0356
+mito|Aves|NC_068903.1|ND4|10210	Aves	ND4	1393	0.4896	0	0.4050
+mito|Mollusca|NC_080964.1|ND4|9506	Mollusca	ND4	1383	0.3022	0	-0.2256
+mito|Mollusca|NC_080963.1|ND4|9481	Mollusca	ND4	1383	0.3341	0	-1.3227
+mito|Actinopterygii|NC_077595.1|ND4|4833	Actinopterygii	ND4	1382	0.4645	0	-1.5008
+mito|Actinopterygii|NC_064387.1|ND4|10346	Actinopterygii	ND4	1382	0.4168	0	1.2848
+mito|Actinopterygii|NC_063891.1|ND4|10341	Actinopterygii	ND4	1382	0.3929	0	2.3366
+mito|Actinopterygii|NC_083267.1|ND4|10353	Actinopterygii	ND4	1381	0.4149	0	-0.5287
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 4|10349	Actinopterygii	NADHDEHYDROGENASESUBUNIT4	1381	0.4490	0	3.0372
+mito|Actinopterygii|NC_057241.1|ND4|10352	Actinopterygii	ND4	1381	0.4794	0	1.0701
+mito|Actinopterygii|NC_086572.1|ND4|10365	Actinopterygii	ND4	1381	0.4757	0	0.5181
+mito|Actinopterygii|NC_082283.1|ND4|10352	Actinopterygii	ND4	1381	0.4895	0	0.6711
+mito|Actinopterygii|NC_042260.1|ND4|10342	Actinopterygii	ND4	1381	0.4960	0	-0.1584
+mito|Actinopterygii|NC_063103.1|ND4|10359	Actinopterygii	ND4	1381	0.4308	0	1.2443
+mito|Actinopterygii|NC_038196.1|ND4|10345	Actinopterygii	ND4	1381	0.4504	0	1.5636
+mito|Actinopterygii|NC_063495.1|ND4|10367	Actinopterygii	ND4	1381	0.4584	0	4.2209
+mito|Actinopterygii|NC_083071.1|ND4|10368	Actinopterygii	ND4	1381	0.4316	0	0.1547
+mito|Actinopterygii|NC_037715.1|ND4|10355	Actinopterygii	ND4	1381	0.4388	0	-1.7507
+mito|Actinopterygii|NC_086948.1|ND4|10385	Actinopterygii	ND4	1381	0.4699	0	0.3068
+mito|Actinopterygii|NC_036383.1|ND4|10357	Actinopterygii	ND4	1381	0.4308	0	2.4671
+mito|Actinopterygii|NC_086960.1|ND4|10681	Actinopterygii	ND4	1381	0.4576	0	0.9344
+mito|Actinopterygii|NC_031591.1|ND4|10357	Actinopterygii	ND4	1381	0.3852	0	-0.5415
+mito|Actinopterygii|NC_063818.1|ND4|10785	Actinopterygii	ND4	1380	0.4507	0	0.3005
+mito|Actinopterygii|NC_072541.1|ND4|10390	Actinopterygii	ND4	1381	0.4620	0	-2.4242
+mito|Mammalia|NC_002083.1|ND4|10215	Mammalia	ND4	1378	0.4601	0	-1.2743
+mito|Mammalia|NC_039686.1|ND4|10169	Mammalia	ND4	1378	0.3962	0	0.6436
+mito|Mammalia|NC_033885.1|ND4|10185	Mammalia	ND4	1378	0.4318	0	0.2657
+mito|Mammalia|NC_040919.1|ND4|10142	Mammalia	ND4	1378	0.3955	0	1.6020
+mito|Mammalia|NC_002503.2|ND4|10215	Mammalia	ND4	1378	0.4238	0	0.3154
+mito|Mammalia|NC_039444.1|ND4|10175	Mammalia	ND4	1378	0.3462	0	-0.9520
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 4|10210	Mammalia	NADHDEHYDROGENASESUBUNIT4	1378	0.3853	0	-1.4223
+mito|Mammalia|NC_046904.1|ND4|10197	Mammalia	ND4	1378	0.3984	0	-2.2071
+mito|Mammalia|NC_037174.1|ND4|10193	Mammalia	ND4	1378	0.3788	0	-0.1829
+mito|Mammalia|NC_029346.1|ND4|10202	Mammalia	ND4	1378	0.3411	0	-0.5650
+mito|Mammalia|NC_002504.1|ND4|10168	Mammalia	ND4	1378	0.4136	0	-0.5875
+mito|Mammalia|NC_046931.1|ND4|10180	Mammalia	ND4	1378	0.3839	0	0.0448
+mito|Mammalia|NC_046919.1|ND4|10183	Mammalia	ND4	1378	0.4064	0	-3.2146
+mito|Mammalia|NC_020007.2|ND4|10176	Mammalia	ND4	1378	0.4303	0	0.4795
+mito|Mammalia|NC_016871.1|ND4|10181	Mammalia	ND4	1378	0.3657	0	-2.1141
+mito|Mammalia|NC_020749.1|ND4|10174	Mammalia	ND4	1378	0.3911	0	0.5612
+mito|Mammalia|NC_003321.1|ND4|10224	Mammalia	ND4	1378	0.4042	0	-1.0646
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 4|10182	Mammalia	NADHDEHYDROGENASESUBUNIT4	1378	0.3933	0	0.1070
+mito|Aves|NC_053078.1|ND4|10283	Aves	ND4	1378	0.4710	0	-1.3972
+mito|Aves|NC_025613.1|ND4|11495	Aves	ND4	1378	0.4623	0	0.0193
+mito|Aves|NC_011818.1|ND4|14849	Aves	ND4	1378	0.4594	0	-0.1224
+mito|Aves|NC_029142.1|ND4|10277	Aves	ND4	1378	0.4630	0	0.0849
+mito|Aves|NC_015613.1|ND4|10267	Aves	ND4	1378	0.4993	0	-1.2948
+mito|Aves|NC_007007.1|ND4|10274	Aves	ND4	1378	0.4710	0	0.8044
+mito|Aves|NC_034741.1|ND4|10243	Aves	ND4	1378	0.4093	0	-1.4724
+mito|Aves|NC_025318.1|ND4|11371	Aves	ND4	1378	0.4253	0	-0.7658
+mito|Aves|NC_036408.1|ND4|10280	Aves	ND4	1378	0.4550	0	2.0887
+mito|Aves|NC_037154.1|ND4|10315	Aves	ND4	1378	0.4282	0	0.7712
+mito|Aves|NC_024048.1|ND4|10263	Aves	ND4	1378	0.4695	0	0.4774
+mito|Aves|NC_028036.1|ND4|10275	Aves	ND4	1378	0.4470	0	0.1938
+mito|Mollusca|NC_070577.1|ND4|9232	Mollusca	ND4	1377	0.3326	0	-0.2948
+mito|Aves|NC_024069.1|ND4|10231	Aves	ND4	1375	0.4436	0	-0.2718
+mito|Aves|NC_028545.1|ND4|10252	Aves	ND4	1368	0.4620	0	-1.4118
+mito|Mollusca|NC_060766.1|ND4|5584	Mollusca	ND4	1374	0.3770	0	0.8437
+mito|Aves|NC_024619.1|ND4|11205	Aves	ND4	1368	0.4437	0	-0.6676
+mito|Aves|NC_041121.1|ND4|10260	Aves	ND4	1368	0.4861	0	-0.5041
+mito|Mollusca|NC_080527.1|ND4|9994	Mollusca	ND4	1368	0.2785	0	2.5229
+mito|Mollusca|NC_065646.1|ND4|7899	Mollusca	ND4	1365	0.2007	0	-0.3699
+mito|Mollusca|NC_024173.1|ND4|10183	Mollusca	ND4	1353	0.2631	0	0.2361
+mito|Mollusca|NC_058306.1|ND4|12954	Mollusca	ND4	1362	0.4816	0	0.9433
+mito|Mollusca|NC_065027.1|ND4|12678	Mollusca	ND4	1350	0.3785	0	-0.1150
+mito|Insecta|NC_082454.1|ND4|8149	Insecta	ND4	1344	0.2485	0	0.5567
+mito|Insecta|NC_081082.1|ND4|8168	Insecta	ND4	1341	0.1976	0	-0.4551
+mito|Insecta|NC_086600.1|ND4|8085	Insecta	ND4	1341	0.2371	0	-0.6410
+mito|Insecta|NC_061245.1|ND4|8144	Insecta	ND4	1341	0.1760	0	-0.3519
+mito|Insecta|NC_072681.1|ND4|5428	Insecta	ND4	1341	0.1700	0	0.1010
+mito|Insecta|NC_088084.1|ND4|8096	Insecta	ND4	1340	0.2045	0	-1.0784
+mito|Insecta|NC_072646.1|ND4|8979	Insecta	ND4	1338	0.2055	0	-0.1432
+mito|Insecta|NC_066803.1|ND4|8789	Insecta	ND4	1338	0.2100	0	-0.9135
+mito|Insecta|NC_085276.1|nad4|8090	Insecta	NAD4	1336	0.2103	0	-1.1591
+mito|Insecta|NC_072285.1|ND4|8384	Insecta	ND4	1336	0.2118	0	-0.1633
+mito|Mollusca|NC_045906.1|ND4|12619	Mollusca	ND4	1335	0.2989	0	0.4249
+mito|Mollusca|NC_047421.1|ND4|5958	Mollusca	ND4	1334	0.2916	0	-1.3599
+mito|Insecta|NC_065262.1|ND4|8021	Insecta	ND4	1333	0.2153	0	0.9364
+mito|Insecta|NC_061538.1|ND4|8029	Insecta	ND4	1333	0.2131	0	2.1840
+mito|Insecta|NC_065263.1|ND4|8157	Insecta	ND4	1333	0.1800	0	-0.8763
+mito|Insecta|NC_061216.1|ND4|9074	Insecta	ND4	1333	0.2168	0	-0.4063
+mito|Insecta|NC_070257.1|ND4|8053	Insecta	ND4	1326	0.1704	0	-1.1498
+mito|Mollusca|NC_026558.1|ND4|6852	Mollusca	ND4	1323	0.3878	0	0.4403
+mito|Insecta|NC_071830.1|ND4|6179	Insecta	ND4	1320	0.2788	0	-1.6497
+mito|Insecta|NC_069810.1|ND4|8179	Insecta	ND4	1314	0.2397	0	-0.5199
+mito|Insecta|NC_066172.1|ND4|5337	Insecta	ND4	1311	0.2670	0	-1.5125
+mito|Insecta|NC_062327.1|ND4|8124	Insecta	ND4	1309	0.1505	0	0.9124
+mito|Mollusca|NC_056377.1|ND4|13300	Mollusca	ND4	1308	0.3295	0	-2.0809
+mito|Mollusca|NC_039571.1|ND4|5925	Mollusca	ND4	1305	0.3364	0	-1.3550
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 4|5516	Mollusca	NADHDEHYDROGENASESUBUNIT4	1303	0.3638	0	-0.3088
+mito|Mollusca|NC_072244.1|ND4|12422	Mollusca	ND4	1293	0.2947	0	-1.2046
+mito|Insecta|NC_038140.1|ND4|7859	Insecta	ND4	1248	0.2804	0	-0.4416
+mito|Mollusca|NC_026558.1|CYTB|16796	Mollusca	CYTB	1219	0.3610	0	-0.6095
+mito|Mollusca|NC_048494.1|ND4|10785	Mollusca	ND4	1215	0.3465	0	-0.0851
+mito|Mollusca|NC_058306.1|CYTB|1853	Mollusca	CYTB	1197	0.4511	0	-0.0775
+mito|Mollusca|NC_039571.1|CYTB|10678	Mollusca	CYTB	1158	0.3230	0	0.2300
+mito|Mollusca|NC_056377.1|CYTB|716	Mollusca	CYTB	1155	0.3394	0	0.2126
+mito|Insecta|NC_061245.1|CYTB|10465	Insecta	CYTB	1149	0.2298	0	2.1111
+mito|Insecta|NC_072681.1|CYTB|3311	Insecta	CYTB	1149	0.2167	0	1.9694
+mito|Mollusca|NC_016665.1|CYTB|7657	Mollusca	CYTB	1149	0.3655	0	1.2621
+mito|Mollusca|NC_024173.1|CYTB|8612	Mollusca	CYTB	1146	0.3054	0	0.2263
+mito|Mammalia|NC_040919.1|CYTB|14117	Mammalia	CYTB	1143	0.4243	0	-0.6157
+mito|Aves|NC_053078.1|CYTB|13691	Aves	CYTB	1143	0.4838	0	-0.6769
+mito|Aves|NC_025613.1|CYTB|14905	Aves	CYTB	1143	0.4611	0	1.8256
+mito|Aves|NC_011818.1|CYTB|0	Aves	CYTB	1143	0.4681	0	0.3685
+mito|Aves|NC_029142.1|CYTB|13688	Aves	CYTB	1143	0.4759	0	0.6211
+mito|Aves|NC_015613.1|CYTB|13677	Aves	CYTB	1143	0.4742	0	2.4721
+mito|Aves|NC_007007.1|CYTB|13684	Aves	CYTB	1143	0.4899	0	0.3995
+mito|Aves|NC_034741.1|CYTB|13648	Aves	CYTB	1143	0.4374	0	-1.1775
+mito|Aves|NC_028545.1|CYTB|13681	Aves	CYTB	1143	0.4821	0	0.3426
+mito|Aves|NC_025318.1|CYTB|14778	Aves	CYTB	1143	0.4733	0	1.1758
+mito|Aves|NC_041121.1|CYTB|13670	Aves	CYTB	1143	0.4847	0	2.0941
+mito|Aves|NC_024069.1|CYTB|13639	Aves	CYTB	1143	0.4549	0	0.1385
+mito|Aves|NC_036408.1|CYTB|13690	Aves	CYTB	1143	0.4707	0	0.0398
+mito|Aves|NC_037154.1|CYTB|13730	Aves	CYTB	1143	0.4339	0	0.8593
+mito|Aves|NC_024048.1|CYTB|13673	Aves	CYTB	1143	0.4751	0	1.6450
+mito|Aves|NC_028036.1|CYTB|13685	Aves	CYTB	1143	0.4654	0	0.4538
+mito|Insecta|NC_038140.1|CYTB|9995	Insecta	CYTB	1143	0.3290	0	-3.6866
+mito|Mammalia|NC_002083.1|CYTB|14200	Mammalia	CYTB	1141	0.4584	0	-3.5975
+mito|Mammalia|NC_033885.1|CYTB|14172	Mammalia	CYTB	1141	0.4671	0	0.4482
+mito|Mammalia|NC_020007.2|CYTB|14164	Mammalia	CYTB	1141	0.4610	0	-1.0562
+mito|Actinopterygii|NC_077595.1|CYTB|1051	Actinopterygii	CYTB	1141	0.4514	0	-3.8069
+mito|Actinopterygii|NC_083267.1|CYTB|14376	Actinopterygii	CYTB	1141	0.4137	0	-0.3673
+mito|Actinopterygii|NC_036672.1|cytochrome b|14365	Actinopterygii	CYTOCHROMEB	1141	0.4470	0	-0.2384
+mito|Actinopterygii|NC_057241.1|CYTB|14396	Actinopterygii	CYTB	1141	0.4663	0	-0.2300
+mito|Actinopterygii|NC_086572.1|CYTB|14388	Actinopterygii	CYTB	1141	0.4663	0	0.3322
+mito|Actinopterygii|NC_063818.1|CYTB|14816	Actinopterygii	CYTB	1141	0.4820	0	1.9868
+mito|Actinopterygii|NC_082283.1|CYTB|14378	Actinopterygii	CYTB	1141	0.4882	0	-2.0271
+mito|Actinopterygii|NC_042260.1|CYTB|14367	Actinopterygii	CYTB	1141	0.4777	0	-0.8222
+mito|Actinopterygii|NC_063103.1|CYTB|14372	Actinopterygii	CYTB	1141	0.4400	0	-2.4522
+mito|Actinopterygii|NC_038196.1|CYTB|14363	Actinopterygii	CYTB	1141	0.4592	0	-1.2134
+mito|Actinopterygii|NC_063495.1|CYTB|14461	Actinopterygii	CYTB	1141	0.4549	0	-2.8423
+mito|Actinopterygii|NC_083071.1|CYTB|14392	Actinopterygii	CYTB	1141	0.4443	0	-1.5514
+mito|Actinopterygii|NC_037715.1|CYTB|14375	Actinopterygii	CYTB	1141	0.4566	0	-0.8918
+mito|Actinopterygii|NC_086948.1|CYTB|14409	Actinopterygii	CYTB	1141	0.4899	0	-0.6715
+mito|Actinopterygii|NC_064387.1|CYTB|14372	Actinopterygii	CYTB	1141	0.4093	0	-0.2915
+mito|Actinopterygii|NC_036383.1|CYTB|14368	Actinopterygii	CYTB	1141	0.4259	0	0.6767
+mito|Actinopterygii|NC_086960.1|CYTB|14707	Actinopterygii	CYTB	1141	0.4522	0	0.5113
+mito|Actinopterygii|NC_031591.1|CYTB|14369	Actinopterygii	CYTB	1141	0.3918	0	-0.2968
+mito|Actinopterygii|NC_072541.1|CYTB|14414	Actinopterygii	CYTB	1141	0.4768	0	-1.1765
+mito|Mammalia|NC_039686.1|CYTB|14153	Mammalia	CYTB	1140	0.4167	0	-0.7836
+mito|Mammalia|NC_002503.2|CYTB|14198	Mammalia	CYTB	1140	0.4465	0	-1.8026
+mito|Mammalia|NC_039444.1|CYTB|14175	Mammalia	CYTB	1140	0.3807	0	-0.6589
+mito|Mammalia|NC_037848.1|cytochrome b|14194	Mammalia	CYTOCHROMEB	1140	0.4202	0	0.5262
+mito|Mammalia|NC_046904.1|CYTB|14185	Mammalia	CYTB	1140	0.4465	0	2.6022
+mito|Mammalia|NC_020687.1|CYTB|14154	Mammalia	CYTB	1140	0.4289	0	-1.6366
+mito|Mammalia|NC_037174.1|CYTB|14185	Mammalia	CYTB	1140	0.4298	0	-1.9364
+mito|Mammalia|NC_029346.1|CYTB|14185	Mammalia	CYTB	1140	0.3816	0	-0.3462
+mito|Mammalia|NC_002504.1|CYTB|14153	Mammalia	CYTB	1140	0.4316	0	1.8443
+mito|Mammalia|NC_046931.1|CYTB|14169	Mammalia	CYTB	1140	0.4254	0	-0.2558
+mito|Mammalia|NC_046919.1|CYTB|14175	Mammalia	CYTB	1140	0.4272	0	-0.9320
+mito|Mammalia|NC_016871.1|CYTB|14162	Mammalia	CYTB	1140	0.4096	0	-0.1772
+mito|Mammalia|NC_020749.1|CYTB|14156	Mammalia	CYTB	1140	0.4140	0	0.3293
+mito|Mammalia|NC_003321.1|CYTB|14177	Mammalia	CYTB	1140	0.4395	0	-0.6087
+mito|Mammalia|NC_036421.1|cytochrome b|14166	Mammalia	CYTOCHROMEB	1140	0.4298	0	2.3073
+mito|Aves|NC_045371.1|CYTB|13634	Aves	CYTB	1140	0.4500	0	-1.1659
+mito|Aves|NC_080983.1|CYTB|13628	Aves	CYTB	1140	0.4825	0	0.8409
+mito|Aves|NC_040154.1|CYTB|13640	Aves	CYTB	1140	0.4605	0	-0.2112
+mito|Aves|NC_068903.1|CYTB|13636	Aves	CYTB	1140	0.4877	0	-0.5022
+mito|Insecta|NC_065262.1|CYTB|10271	Insecta	CYTB	1140	0.2947	0	1.8695
+mito|Insecta|NC_085276.1|cob|10360	Insecta	COB	1140	0.2667	0	1.0596
+mito|Insecta|NC_061216.1|CYTB|11329	Insecta	CYTB	1140	0.2982	0	-0.4327
+mito|Mollusca|NC_070577.1|CYTB|7662	Mollusca	CYTB	1140	0.3500	0	-0.4974
+mito|Mollusca|NC_080527.1|CYTB|8404	Mollusca	CYTB	1140	0.3096	0	-0.5591
+mito|Mollusca|NC_080964.1|CYTB|7904	Mollusca	CYTB	1140	0.3518	0	2.0499
+mito|Mollusca|NC_033537.1|cytochrome b|10837	Mollusca	CYTOCHROMEB	1140	0.3640	0	1.0184
+mito|Mollusca|NC_060766.1|CYTB|4075	Mollusca	CYTB	1140	0.3614	0	0.5892
+mito|Mollusca|NC_065646.1|CYTB|4919	Mollusca	CYTB	1140	0.2605	0	-0.6315
+mito|Mollusca|NC_045906.1|CYTB|10988	Mollusca	CYTB	1140	0.3272	0	-0.6498
+mito|Mollusca|NC_080963.1|CYTB|7874	Mollusca	CYTB	1140	0.3482	0	0.4015
+mito|Mollusca|NC_047421.1|CYTB|7744	Mollusca	CYTB	1138	0.3234	0	0.0478
+mito|Actinopterygii|NC_063891.1|CYTB|14361	Actinopterygii	CYTB	1137	0.4090	0	1.1016
+mito|Insecta|NC_081082.1|CYTB|10459	Insecta	CYTB	1137	0.2647	0	0.2311
+mito|Insecta|NC_072646.1|CYTB|11287	Insecta	CYTB	1137	0.2788	0	0.3667
+mito|Insecta|NC_066172.1|CYTB|3301	Insecta	CYTB	1137	0.3518	0	-0.2172
+mito|Insecta|NC_086600.1|CYTB|10368	Insecta	CYTB	1137	0.2973	0	-5.3000
+mito|Insecta|NC_088084.1|CYTB|10381	Insecta	CYTB	1137	0.2621	0	6.2131
+mito|Insecta|NC_066803.1|CYTB|11110	Insecta	CYTB	1137	0.2973	0	1.9525
+mito|Insecta|NC_061538.1|CYTB|10257	Insecta	CYTB	1137	0.2753	0	0.4134
+mito|Insecta|NC_065263.1|CYTB|10434	Insecta	CYTB	1137	0.2357	0	2.5356
+mito|Insecta|NC_072285.1|CYTB|10665	Insecta	CYTB	1137	0.2753	0	0.5925
+mito|Insecta|NC_070257.1|CYTB|10281	Insecta	CYTB	1134	0.2363	0	2.5586
+mito|Insecta|NC_082454.1|CYTB|10431	Insecta	CYTB	1134	0.3016	0	1.9223
+mito|Insecta|NC_069810.1|CYTB|10429	Insecta	CYTB	1134	0.3034	0	-0.6299
+mito|Mollusca|NC_028706.1|CYTB|4050	Mollusca	CYTB	1134	0.3386	0	1.7338
+mito|Insecta|NC_062327.1|CYTB|10358	Insecta	CYTB	1116	0.1953	0	1.0989
+mito|Mollusca|NC_060766.1|ND2|12128	Mollusca	ND2	1113	0.3603	0	0.6163
+mito|Mollusca|NC_065027.1|CYTB|4075	Mollusca	CYTB	1110	0.3991	0	-0.9301
+mito|Mollusca|NC_048494.1|CYTB|6184	Mollusca	CYTB	1108	0.3682	0	-0.7405
+mito|Insecta|NC_071830.1|CYTB|1609	Insecta	CYTB	1086	0.3260	0	2.6332
+mito|Mollusca|NC_026558.1|ATP6|1822	Mollusca	ATP6	1083	0.3657	0	-1.4966
+mito|Mollusca|NC_005840.1|CYTB|9049	Mollusca	CYTB	1078	0.3562	0	-0.3684
+mito|Mollusca|NC_080527.1|ND2|15816	Mollusca	ND2	1068	0.2865	0	0.5684
+mito|Mollusca|NC_016665.1|ND2|15350	Mollusca	ND2	1059	0.3636	0	1.0452
+mito|Mollusca|NC_045906.1|ND2|2162	Mollusca	ND2	1056	0.2794	0	0.1002
+mito|Mollusca|NC_072244.1|CYTB|9538	Mollusca	CYTB	1053	0.3229	0	-1.0012
+mito|Actinopterygii|NC_083267.1|ND2|4042	Actinopterygii	ND2	1047	0.4460	0	-2.4987
+mito|Actinopterygii|NC_063818.1|ND2|4042	Actinopterygii	ND2	1046	0.4857	0	0.5754
+mito|Actinopterygii|NC_082283.1|ND2|4038	Actinopterygii	ND2	1046	0.5163	0	-2.5096
+mito|Actinopterygii|NC_063103.1|ND2|4042	Actinopterygii	ND2	1046	0.4350	0	0.4366
+mito|Actinopterygii|NC_063495.1|ND2|4048	Actinopterygii	ND2	1046	0.4771	0	0.0210
+mito|Actinopterygii|NC_083071.1|ND2|4057	Actinopterygii	ND2	1046	0.4541	0	-0.1703
+mito|Actinopterygii|NC_072541.1|ND2|4038	Actinopterygii	ND2	1046	0.4790	0	-1.0186
+mito|Mammalia|NC_020007.2|ND2|3889	Mammalia	ND2	1045	0.4211	0	-0.1168
+mito|Actinopterygii|NC_077595.1|ND2|11481	Actinopterygii	ND2	1045	0.4689	0	-2.7355
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 2|4045	Actinopterygii	NADHDEHYDROGENASESUBUNIT2	1045	0.4488	0	0.3094
+mito|Actinopterygii|NC_057241.1|ND2|4035	Actinopterygii	ND2	1045	0.4947	0	0.0335
+mito|Actinopterygii|NC_086572.1|ND2|4043	Actinopterygii	ND2	1045	0.4947	0	1.7201
+mito|Actinopterygii|NC_042260.1|ND2|4026	Actinopterygii	ND2	1045	0.5167	0	0.7105
+mito|Actinopterygii|NC_038196.1|ND2|4042	Actinopterygii	ND2	1045	0.4804	0	0.1985
+mito|Actinopterygii|NC_037715.1|ND2|4037	Actinopterygii	ND2	1045	0.4507	0	1.6502
+mito|Actinopterygii|NC_086948.1|ND2|4033	Actinopterygii	ND2	1045	0.4909	0	-1.6333
+mito|Actinopterygii|NC_064387.1|ND2|4036	Actinopterygii	ND2	1045	0.4278	0	0.0942
+mito|Actinopterygii|NC_063891.1|ND2|4037	Actinopterygii	ND2	1045	0.4144	0	-0.3332
+mito|Actinopterygii|NC_036383.1|ND2|4039	Actinopterygii	ND2	1045	0.4344	0	0.5074
+mito|Actinopterygii|NC_031591.1|ND2|4046	Actinopterygii	ND2	1045	0.3943	0	1.3163
+mito|Mammalia|NC_002504.1|ND2|3904	Mammalia	ND2	1044	0.3707	0	0.2234
+mito|Mammalia|NC_003321.1|ND2|3970	Mammalia	ND2	1044	0.3831	0	-0.4550
+mito|Mammalia|NC_033885.1|ND2|3890	Mammalia	ND2	1043	0.4314	0	4.1727
+mito|Mammalia|NC_002083.1|ND2|3894	Mammalia	ND2	1042	0.4559	0	0.1295
+mito|Mammalia|NC_039686.1|ND2|3905	Mammalia	ND2	1042	0.3532	0	-0.4035
+mito|Mammalia|NC_002503.2|ND2|3942	Mammalia	ND2	1042	0.4088	0	0.4479
+mito|Mammalia|NC_039444.1|ND2|3897	Mammalia	ND2	1042	0.3244	0	-0.6128
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 2|3936	Mammalia	NADHDEHYDROGENASESUBUNIT2	1042	0.3752	0	-3.3565
+mito|Mammalia|NC_046904.1|ND2|3922	Mammalia	ND2	1042	0.3762	0	-2.8542
+mito|Mammalia|NC_020687.1|ND2|3905	Mammalia	ND2	1042	0.3762	0	0.5605
+mito|Mammalia|NC_037174.1|ND2|3916	Mammalia	ND2	1042	0.3560	0	-0.9141
+mito|Mammalia|NC_029346.1|ND2|3921	Mammalia	ND2	1042	0.3321	0	-2.4245
+mito|Mammalia|NC_046931.1|ND2|3910	Mammalia	ND2	1042	0.3589	0	-0.7113
+mito|Mammalia|NC_046919.1|ND2|3909	Mammalia	ND2	1042	0.3762	0	1.3796
+mito|Mammalia|NC_016871.1|ND2|3917	Mammalia	ND2	1042	0.3464	0	-1.3224
+mito|Mammalia|NC_020749.1|ND2|3909	Mammalia	ND2	1042	0.3618	0	0.6690
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 2|3905	Mammalia	NADHDEHYDROGENASESUBUNIT2	1042	0.3791	0	0.8331
+mito|Aves|NC_034741.1|ND2|3990	Aves	ND2	1042	0.3810	0	-1.6095
+mito|Aves|NC_037154.1|ND2|4030	Aves	ND2	1042	0.4136	0	-1.5955
+mito|Aves|NC_011818.1|ND2|8595	Aves	ND2	1041	0.4505	0	0.6970
+mito|Aves|NC_053078.1|ND2|4011	Aves	ND2	1040	0.4692	0	-0.1966
+mito|Aves|NC_007007.1|ND2|4016	Aves	ND2	1041	0.4400	0	0.2153
+mito|Aves|NC_045371.1|ND2|3955	Aves	ND2	1040	0.4452	0	-0.8290
+mito|Aves|NC_080983.1|ND2|3957	Aves	ND2	1040	0.4471	0	-0.4507
+mito|Aves|NC_025613.1|ND2|5226	Aves	ND2	1040	0.4337	0	-0.5336
+mito|Aves|NC_029142.1|ND2|4016	Aves	ND2	1040	0.4788	0	2.4786
+mito|Aves|NC_015613.1|ND2|4004	Aves	ND2	1040	0.4760	0	-1.2505
+mito|Aves|NC_040154.1|ND2|3961	Aves	ND2	1040	0.4279	0	-0.3315
+mito|Aves|NC_068903.1|ND2|3953	Aves	ND2	1040	0.4683	0	-3.5108
+mito|Aves|NC_036408.1|ND2|4000	Aves	ND2	1040	0.4500	0	-0.2347
+mito|Aves|NC_024048.1|ND2|4000	Aves	ND2	1040	0.4596	0	1.0869
+mito|Aves|NC_028036.1|ND2|3999	Aves	ND2	1040	0.4433	0	0.7873
+mito|Aves|NC_028545.1|ND2|4003	Aves	ND2	1039	0.4456	0	0.5059
+mito|Aves|NC_025318.1|ND2|5121	Aves	ND2	1039	0.4119	0	1.4785
+mito|Aves|NC_024619.1|ND2|4949	Aves	ND2	1039	0.4331	0	1.2078
+mito|Aves|NC_041121.1|ND2|3996	Aves	ND2	1039	0.4783	0	0.0787
+mito|Aves|NC_024069.1|ND2|3979	Aves	ND2	1039	0.4302	0	-0.4747
+mito|Mollusca|NC_058306.1|ND2|7948	Mollusca	ND2	1038	0.4730	0	-0.6761
+mito|Insecta|NC_072646.1|ND2|321	Insecta	ND2	1029	0.1759	0	1.3396
+mito|Mammalia|NC_040919.1|ND2|3892	Mammalia	ND2	1036	0.3929	0	-1.1351
+mito|Insecta|NC_088084.1|ND2|202	Insecta	ND2	1026	0.2125	0	-0.2510
+mito|Insecta|NC_066803.1|ND2|431	Insecta	ND2	1026	0.1647	0	1.4748
+mito|Insecta|NC_082454.1|ND2|243	Insecta	ND2	1026	0.2632	0	-0.7970
+mito|Insecta|NC_069810.1|ND2|212	Insecta	ND2	1026	0.2593	0	1.6320
+mito|Mollusca|NC_024173.1|ND2|1543	Mollusca	ND2	1026	0.2573	0	-1.4626
+mito|Insecta|NC_081082.1|ND2|204	Insecta	ND2	1023	0.1672	0	-0.8637
+mito|Insecta|NC_070257.1|ND2|204	Insecta	ND2	1023	0.1603	0	0.3663
+mito|Mollusca|NC_047421.1|ND2|14747	Mollusca	ND2	1018	0.3045	0	-0.0374
+mito|Insecta|NC_086600.1|ND2|197	Insecta	ND2	1017	0.2114	0	-1.3384
+mito|Insecta|NC_071830.1|ND2|12045	Insecta	ND2	1017	0.2645	0	1.8619
+mito|Insecta|NC_061216.1|ND2|1247	Insecta	ND2	1017	0.2134	0	1.1174
+mito|Insecta|NC_072681.1|ND2|13620	Insecta	ND2	1014	0.1430	0	1.4499
+mito|Insecta|NC_065262.1|ND2|205	Insecta	ND2	1011	0.2512	0	0.1663
+mito|Insecta|NC_085276.1|nad2|245	Insecta	NAD2	1011	0.1790	0	-0.3596
+mito|Insecta|NC_065263.1|ND2|200	Insecta	ND2	1011	0.1523	0	4.0088
+mito|Insecta|NC_061245.1|ND2|243	Insecta	ND2	1011	0.1454	0	2.3400
+mito|Insecta|NC_072285.1|ND2|483	Insecta	ND2	1008	0.2252	0	-0.4650
+mito|Mollusca|NC_065646.1|ND2|1401	Mollusca	ND2	1009	0.1843	0	0.5044
+mito|Mollusca|NC_065027.1|ND2|15149	Mollusca	ND2	1005	0.3731	0	-0.5920
+mito|Aves|NC_037154.1|ND1|2811	Aves	ND1	990	0.4273	0	-1.4431
+mito|Mollusca|NC_039571.1|ND2|1621	Mollusca	ND2	987	0.3161	0	0.9270
+mito|Insecta|NC_061538.1|ND2|185	Insecta	ND2	984	0.1890	0	2.1441
+mito|Aves|NC_080983.1|ND1|2760	Aves	ND1	981	0.4781	0	-0.0604
+mito|Aves|NC_045371.1|ND1|2759	Aves	ND1	981	0.4801	0	0.0626
+mito|Aves|NC_068903.1|ND1|2758	Aves	ND1	981	0.4873	0	3.8192
+mito|Aves|NC_040154.1|ND1|2764	Aves	ND1	981	0.4638	0	-0.2713
+mito|Aves|NC_053078.1|ND1|2809	Aves	ND1	978	0.4673	0	-0.1219
+mito|Insecta|NC_066172.1|ND2|13486	Insecta	ND2	981	0.2977	0	1.1269
+mito|Aves|NC_025613.1|ND1|4027	Aves	ND1	978	0.4499	0	-0.9240
+mito|Aves|NC_029142.1|ND1|2814	Aves	ND1	978	0.4928	0	0.5175
+mito|Aves|NC_015613.1|ND1|2799	Aves	ND1	978	0.5112	0	-0.4248
+mito|Aves|NC_007007.1|ND1|2819	Aves	ND1	978	0.4775	0	1.2891
+mito|Aves|NC_034741.1|ND1|2794	Aves	ND1	978	0.4141	0	-0.5251
+mito|Aves|NC_028545.1|ND1|2795	Aves	ND1	978	0.4703	0	0.5414
+mito|Aves|NC_041121.1|ND1|2787	Aves	ND1	978	0.4898	0	1.0746
+mito|Aves|NC_024069.1|ND1|2781	Aves	ND1	978	0.4499	0	-1.5975
+mito|Aves|NC_036408.1|ND1|2800	Aves	ND1	978	0.4438	0	0.3355
+mito|Aves|NC_024048.1|ND1|2801	Aves	ND1	978	0.4928	0	1.6062
+mito|Aves|NC_028036.1|ND1|2799	Aves	ND1	978	0.4335	0	1.6104
+mito|Insecta|NC_062327.1|ND2|201	Insecta	ND2	978	0.1309	0	2.1590
+mito|Aves|NC_011818.1|ND1|7392	Aves	ND1	975	0.4441	0	-0.3202
+mito|Aves|NC_025318.1|ND1|3926	Aves	ND1	975	0.4564	0	-0.6366
+mito|Aves|NC_024619.1|ND1|3757	Aves	ND1	975	0.4513	0	0.3318
+mito|Actinopterygii|NC_077595.1|ND1|12743	Actinopterygii	ND1	975	0.4564	0	-1.2960
+mito|Actinopterygii|NC_083267.1|ND1|2856	Actinopterygii	ND1	975	0.4482	0	1.6474
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 1|2859	Actinopterygii	NADHDEHYDROGENASESUBUNIT1	975	0.4564	0	-1.1412
+mito|Actinopterygii|NC_057241.1|ND1|2850	Actinopterygii	ND1	975	0.5097	0	-0.3851
+mito|Actinopterygii|NC_086572.1|ND1|2856	Actinopterygii	ND1	975	0.4985	0	-0.9386
+mito|Actinopterygii|NC_063818.1|ND1|2857	Actinopterygii	ND1	975	0.4554	0	2.5588
+mito|Actinopterygii|NC_082283.1|ND1|2851	Actinopterygii	ND1	975	0.4985	0	-0.7866
+mito|Actinopterygii|NC_042260.1|ND1|2839	Actinopterygii	ND1	975	0.4697	0	-0.3953
+mito|Actinopterygii|NC_063103.1|ND1|2852	Actinopterygii	ND1	975	0.4605	0	-1.6463
+mito|Actinopterygii|NC_038196.1|ND1|2856	Actinopterygii	ND1	975	0.4790	0	-2.2645
+mito|Actinopterygii|NC_063495.1|ND1|2861	Actinopterygii	ND1	975	0.4738	0	-1.4941
+mito|Actinopterygii|NC_083071.1|ND1|2867	Actinopterygii	ND1	975	0.4738	0	0.8729
+mito|Actinopterygii|NC_037715.1|ND1|2845	Actinopterygii	ND1	975	0.4472	0	-0.8274
+mito|Actinopterygii|NC_086948.1|ND1|2847	Actinopterygii	ND1	975	0.4913	0	2.1706
+mito|Actinopterygii|NC_064387.1|ND1|2845	Actinopterygii	ND1	975	0.4144	0	0.5508
+mito|Actinopterygii|NC_063891.1|ND1|2847	Actinopterygii	ND1	975	0.3897	0	1.1432
+mito|Actinopterygii|NC_036383.1|ND1|2849	Actinopterygii	ND1	975	0.4718	0	-0.7242
+mito|Actinopterygii|NC_086960.1|ND1|3090	Actinopterygii	ND1	975	0.4564	0	0.7048
+mito|Actinopterygii|NC_031591.1|ND1|2855	Actinopterygii	ND1	975	0.4072	0	-0.8797
+mito|Actinopterygii|NC_072541.1|ND1|2852	Actinopterygii	ND1	975	0.4718	0	-1.9844
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 2|9658	Mollusca	NADHDEHYDROGENASESUBUNIT2	972	0.3642	0	-1.5260
+mito|Mollusca|NC_028706.1|ND2|15895	Mollusca	ND2	966	0.3354	0	-1.8745
+mito|Insecta|NC_038140.1|ND2|222	Insecta	ND2	966	0.2495	0	3.0494
+mito|Mammalia|NC_002504.1|ND1|2737	Mammalia	ND1	960	0.4167	0	0.5742
+mito|Mollusca|NC_047421.1|ND1|9396	Mollusca	ND1	960	0.3229	0	-0.7180
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 1|2766	Mammalia	NADHDEHYDROGENASESUBUNIT1	957	0.3981	0	0.0322
+mito|Mammalia|NC_039444.1|ND1|2732	Mammalia	ND1	958	0.3685	0	-0.1903
+mito|Mammalia|NC_003321.1|ND1|2807	Mammalia	ND1	957	0.4159	0	-2.9827
+mito|Mammalia|NC_002083.1|ND1|2731	Mammalia	ND1	956	0.4718	0	0.5033
+mito|Mammalia|NC_039686.1|ND1|2740	Mammalia	ND1	956	0.3923	0	1.0965
+mito|Mammalia|NC_033885.1|ND1|2728	Mammalia	ND1	956	0.4425	0	1.4367
+mito|Mammalia|NC_046904.1|ND1|2758	Mammalia	ND1	956	0.4341	0	2.2757
+mito|Mammalia|NC_020687.1|ND1|2740	Mammalia	ND1	956	0.4121	0	0.4963
+mito|Mammalia|NC_037174.1|ND1|2752	Mammalia	ND1	956	0.3923	0	0.3092
+mito|Mammalia|NC_029346.1|ND1|2755	Mammalia	ND1	956	0.3556	0	-0.3994
+mito|Mammalia|NC_046931.1|ND1|2746	Mammalia	ND1	956	0.4017	0	1.0196
+mito|Mammalia|NC_046919.1|ND1|2745	Mammalia	ND1	956	0.4278	0	1.6016
+mito|Mammalia|NC_016871.1|ND1|2753	Mammalia	ND1	956	0.3975	0	1.1002
+mito|Mammalia|NC_020749.1|ND1|2744	Mammalia	ND1	956	0.4174	0	1.7187
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 1|2741	Mammalia	NADHDEHYDROGENASESUBUNIT1	956	0.4059	0	-4.5724
+mito|Mammalia|NC_040919.1|ND1|2728	Mammalia	ND1	955	0.4209	0	-3.3580
+mito|Mammalia|NC_002503.2|ND1|2774	Mammalia	ND1	955	0.4555	0	0.6161
+mito|Mammalia|NC_020007.2|ND1|2727	Mammalia	ND1	955	0.4440	0	-0.5206
+mito|Insecta|NC_061216.1|ND1|12557	Insecta	ND1	951	0.2608	0	1.3626
+mito|Insecta|NC_065262.1|ND1|11492	Insecta	ND1	948	0.2405	0	-1.1885
+mito|Insecta|NC_082454.1|ND1|11653	Insecta	ND1	948	0.2732	0	-0.5555
+mito|Mollusca|NC_005840.1|ND2|1789	Mollusca	ND2	948	0.3428	0	-1.7246
+mito|Insecta|NC_070257.1|ND1|11494	Insecta	ND1	945	0.1979	0	-0.4532
+mito|Mollusca|NC_065027.1|ND1|7983	Mollusca	ND1	948	0.3755	0	-0.6977
+mito|Insecta|NC_065263.1|ND1|11661	Insecta	ND1	945	0.2063	0	-0.8196
+mito|Mollusca|NC_056377.1|ND2|12353	Mollusca	ND2	945	0.3132	0	0.8441
+mito|Mollusca|NC_060766.1|ND1|2487	Mollusca	ND1	945	0.3651	0	-1.6766
+mito|Insecta|NC_081082.1|ND1|11689	Insecta	ND1	942	0.2123	0	1.2836
+mito|Insecta|NC_072646.1|ND1|12610	Insecta	ND1	942	0.2229	0	0.7361
+mito|Insecta|NC_086600.1|ND1|11649	Insecta	ND1	942	0.2548	0	2.9538
+mito|Insecta|NC_088084.1|ND1|11599	Insecta	ND1	942	0.2176	0	-1.0242
+mito|Insecta|NC_072285.1|ND1|11888	Insecta	ND1	942	0.2420	0	1.1931
+mito|Mollusca|NC_070577.1|ND1|6152	Mollusca	ND1	942	0.3662	0	1.0867
+mito|Mollusca|NC_080527.1|ND1|6797	Mollusca	ND1	942	0.2972	0	-1.8219
+mito|Mollusca|NC_080964.1|ND1|6379	Mollusca	ND1	942	0.3546	0	0.4904
+mito|Mollusca|NC_045906.1|ND1|9460	Mollusca	ND1	942	0.3206	0	-1.9371
+mito|Mollusca|NC_080963.1|ND1|6348	Mollusca	ND1	942	0.3556	0	-1.2433
+mito|Insecta|NC_066803.1|ND1|12351	Insecta	ND1	939	0.2311	0	-2.1591
+mito|Insecta|NC_061245.1|ND1|11700	Insecta	ND1	939	0.2066	0	-0.8878
+mito|Insecta|NC_072681.1|ND1|2277	Insecta	ND1	939	0.2045	0	1.4876
+mito|Mollusca|NC_024173.1|ND1|7100	Mollusca	ND1	939	0.3035	0	-0.8572
+mito|Mollusca|NC_039571.1|ND1|13767	Mollusca	ND1	937	0.3597	0	-1.8376
+mito|Insecta|NC_066172.1|ND1|2301	Insecta	ND1	936	0.2938	0	-0.0766
+mito|Insecta|NC_062327.1|ND1|11547	Insecta	ND1	936	0.1528	0	-0.3433
+mito|Insecta|NC_069810.1|ND1|11653	Insecta	ND1	936	0.2521	0	-0.4089
+mito|Mollusca|NC_058306.1|ND1|14414	Mollusca	ND1	936	0.4423	0	0.2662
+mito|Mollusca|NC_056377.1|ND1|3584	Mollusca	ND1	936	0.3643	0	-0.4245
+mito|Mollusca|NC_065646.1|ND1|6631	Mollusca	ND1	936	0.2564	0	-0.7111
+mito|Insecta|NC_085276.1|nad1|11589	Insecta	NAD1	933	0.2197	0	-1.6146
+mito|Mollusca|NC_016665.1|ND1|3797	Mollusca	ND1	930	0.3527	0	-2.4224
+mito|Mollusca|NC_028706.1|ND1|16934	Mollusca	ND1	930	0.3290	0	-0.7397
+mito|Mollusca|NC_048494.1|ND2|12914	Mollusca	ND2	925	0.3730	0	0.0187
+mito|Insecta|NC_061538.1|ND1|11520	Insecta	ND1	921	0.2204	0	0.6425
+mito|Mollusca|NC_072244.1|ND2|13820	Mollusca	ND2	918	0.2919	0	0.3866
+mito|Insecta|NC_038140.1|ND1|11668	Insecta	ND1	915	0.2984	0	1.0563
+mito|Insecta|NC_071830.1|ND1|13665	Insecta	ND1	907	0.3297	0	0.0108
+mito|Mollusca|NC_026558.1|ND2|5697	Mollusca	ND2	895	0.3587	0	-1.0621
+mito|Mollusca|NC_048494.1|ND1|4882	Mollusca	ND1	892	0.3823	0	-5.2203
+mito|Mollusca|NC_005840.1|ND1|4090	Mollusca	ND1	888	0.3288	0	-2.0095
+mito|Mollusca|NC_072244.1|ND1|8363	Mollusca	ND1	882	0.2891	0	0.3630
+mito|Mollusca|NC_016665.1|ATP6|10115	Mollusca	ATP6	876	0.3379	0	0.4427
+mito|Mollusca|NC_026558.1|ND1|19444	Mollusca	ND1	873	0.3631	0	-0.8232
+mito|Mollusca|NC_058306.1|COX3|11989	Mollusca	COX3	870	0.4471	0	-0.5595
+mito|Mollusca|NC_026558.1|COX3|15726	Mollusca	COX3	858	0.3951	0	-3.0927
+mito|Mollusca|NC_005840.1|COX3|10755	Mollusca	COX3	835	0.3677	0	-0.2423
+mito|Mollusca|NC_065027.1|COX3|2983	Mollusca	COX3	831	0.3634	0	2.0729
+mito|Mollusca|NC_056377.1|COX3|11507	Mollusca	COX3	828	0.3865	0	0.6660
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 1|14847	Mollusca	NADHDEHYDROGENASESUBUNIT1	819	0.3858	0	0.0824
+mito|Mollusca|NC_024173.1|COX3|3341	Mollusca	COX3	807	0.3408	0	-0.5351
+mito|Mollusca|NC_039571.1|COX3|7441	Mollusca	COX3	807	0.3470	0	-0.1515
+mito|Insecta|NC_069810.1|COX3|4738	Insecta	COX3	792	0.3018	0	1.7576
+mito|Insecta|NC_065262.1|COX3|4646	Insecta	COX3	793	0.3077	0	1.6423
+mito|Insecta|NC_081082.1|COX3|4715	Insecta	COX3	789	0.2839	0	2.7000
+mito|Insecta|NC_072646.1|COX3|5168	Insecta	COX3	789	0.3093	0	0.5814
+mito|Insecta|NC_070257.1|COX3|4655	Insecta	COX3	789	0.2598	0	1.7935
+mito|Insecta|NC_086600.1|COX3|4654	Insecta	COX3	789	0.3118	0	0.5240
+mito|Insecta|NC_061538.1|COX3|4630	Insecta	COX3	789	0.2700	0	-1.0971
+mito|Insecta|NC_066803.1|COX3|5091	Insecta	COX3	789	0.3156	0	-0.0068
+mito|Insecta|NC_065263.1|COX3|4753	Insecta	COX3	789	0.2586	0	5.8640
+mito|Insecta|NC_082454.1|COX3|4752	Insecta	COX3	789	0.3054	0	0.5312
+mito|Insecta|NC_061216.1|COX3|5694	Insecta	COX3	789	0.2966	0	-1.8366
+mito|Insecta|NC_072285.1|COX3|4940	Insecta	COX3	789	0.2940	0	-0.7038
+mito|Insecta|NC_061245.1|COX3|4712	Insecta	COX3	789	0.2433	0	1.9117
+mito|Insecta|NC_072681.1|COX3|9384	Insecta	COX3	789	0.2471	0	1.4703
+mito|Mollusca|NC_016665.1|COX3|11933	Mollusca	COX3	789	0.3587	0	-0.8520
+mito|Insecta|NC_088084.1|COX3|4677	Insecta	COX3	788	0.2855	0	0.2456
+mito|Mammalia|NC_002503.2|COX3|8655	Mammalia	COX3	786	0.4555	0	0.8552
+mito|Aves|NC_037154.1|COX3|8733	Aves	COX3	787	0.4498	0	-1.9243
+mito|Actinopterygii|NC_063103.1|COX3|8793	Actinopterygii	COX3	786	0.4529	0	-0.2554
+mito|Actinopterygii|NC_086960.1|COX3|9117	Actinopterygii	COX3	786	0.4924	0	-0.2798
+mito|Insecta|NC_071830.1|COX3|7532	Insecta	COX3	786	0.3092	0	0.3733
+mito|Insecta|NC_062327.1|COX3|4573	Insecta	COX3	786	0.1743	0	0.9269
+mito|Mollusca|NC_016665.1|COX2|1914	Mollusca	COX2	786	0.3588	0	-0.7207
+mito|Mammalia|NC_037848.1|cytochrome c oxidase subunit III|8649	Mammalia	CYTOCHROMECOXIDASESUBUNITIII	785	0.4166	0	1.7012
+mito|Actinopterygii|NC_036672.1|cytochrome c oxidase subunit III|8784	Actinopterygii	CYTOCHROMECOXIDASESUBUNITIII	785	0.4701	0	-0.4493
+mito|Actinopterygii|NC_057241.1|COX3|8783	Actinopterygii	COX3	785	0.4701	0	-0.4047
+mito|Actinopterygii|NC_086572.1|COX3|8800	Actinopterygii	COX3	785	0.4701	0	1.5394
+mito|Actinopterygii|NC_063818.1|COX3|9221	Actinopterygii	COX3	785	0.4726	0	1.3254
+mito|Actinopterygii|NC_082283.1|COX3|8786	Actinopterygii	COX3	785	0.4854	0	-1.0041
+mito|Actinopterygii|NC_042260.1|COX3|8779	Actinopterygii	COX3	785	0.4904	0	0.5537
+mito|Actinopterygii|NC_038196.1|COX3|8779	Actinopterygii	COX3	785	0.4777	0	-2.7893
+mito|Actinopterygii|NC_063495.1|COX3|8802	Actinopterygii	COX3	785	0.4573	0	0.0908
+mito|Actinopterygii|NC_083071.1|COX3|8802	Actinopterygii	COX3	785	0.4280	0	0.3780
+mito|Actinopterygii|NC_037715.1|COX3|8789	Actinopterygii	COX3	785	0.4701	0	-2.9310
+mito|Actinopterygii|NC_063891.1|COX3|8776	Actinopterygii	COX3	785	0.4191	0	0.5013
+mito|Actinopterygii|NC_031591.1|COX3|8791	Actinopterygii	COX3	785	0.4242	0	1.3301
+mito|Mammalia|NC_002083.1|COX3|8662	Mammalia	COX3	784	0.4847	0	0.2901
+mito|Mammalia|NC_039686.1|COX3|8610	Mammalia	COX3	784	0.4592	0	1.4539
+mito|Mammalia|NC_033885.1|COX3|8631	Mammalia	COX3	784	0.4579	0	0.2326
+mito|Mammalia|NC_040919.1|COX3|8582	Mammalia	COX3	784	0.4171	0	0.1586
+mito|Mammalia|NC_039444.1|COX3|8615	Mammalia	COX3	784	0.3814	0	-0.1425
+mito|Mammalia|NC_046904.1|COX3|8637	Mammalia	COX3	784	0.4605	0	-0.4597
+mito|Mammalia|NC_020687.1|COX3|8612	Mammalia	COX3	784	0.4286	0	0.8397
+mito|Mammalia|NC_037174.1|COX3|8633	Mammalia	COX3	784	0.4082	0	-0.7371
+mito|Mammalia|NC_029346.1|COX3|8642	Mammalia	COX3	784	0.3788	0	0.6590
+mito|Mammalia|NC_002504.1|COX3|8609	Mammalia	COX3	784	0.4541	0	0.8014
+mito|Mammalia|NC_046931.1|COX3|8620	Mammalia	COX3	784	0.4311	0	1.9658
+mito|Mammalia|NC_046919.1|COX3|8623	Mammalia	COX3	784	0.4592	0	1.4711
+mito|Mammalia|NC_020007.2|COX3|8623	Mammalia	COX3	784	0.4515	0	-1.7288
+mito|Mammalia|NC_016871.1|COX3|8622	Mammalia	COX3	784	0.4005	0	-2.3178
+mito|Mammalia|NC_020749.1|COX3|8614	Mammalia	COX3	784	0.4375	0	1.6049
+mito|Mammalia|NC_003321.1|COX3|8667	Mammalia	COX3	784	0.4337	0	1.8813
+mito|Mammalia|NC_036421.1|cytochrome c oxidase subunit III|8620	Mammalia	CYTOCHROMECOXIDASESUBUNITIII	784	0.4311	0	0.9930
+mito|Aves|NC_053078.1|COX3|8717	Aves	COX3	784	0.4872	0	2.1875
+mito|Aves|NC_045371.1|COX3|8646	Aves	COX3	784	0.4681	0	0.2353
+mito|Aves|NC_080983.1|COX3|8644	Aves	COX3	784	0.4694	0	1.1514
+mito|Aves|NC_025613.1|COX3|9929	Aves	COX3	784	0.4668	0	-0.2927
+mito|Aves|NC_011818.1|COX3|13281	Aves	COX3	784	0.4707	0	0.9132
+mito|Aves|NC_029142.1|COX3|8711	Aves	COX3	784	0.5038	0	-0.2011
+mito|Aves|NC_015613.1|COX3|8701	Aves	COX3	784	0.5026	0	3.6179
+mito|Aves|NC_007007.1|COX3|8705	Aves	COX3	784	0.4847	0	1.8631
+mito|Aves|NC_034741.1|COX3|8673	Aves	COX3	784	0.4426	0	-0.0776
+mito|Aves|NC_028545.1|COX3|8686	Aves	COX3	784	0.4860	0	0.9644
+mito|Aves|NC_025318.1|COX3|9805	Aves	COX3	784	0.4617	0	1.0036
+mito|Aves|NC_024619.1|COX3|9641	Aves	COX3	784	0.4490	0	-0.5940
+mito|Aves|NC_041121.1|COX3|8693	Aves	COX3	784	0.5000	0	2.0496
+mito|Aves|NC_040154.1|COX3|8652	Aves	COX3	784	0.4656	0	6.4575
+mito|Aves|NC_024069.1|COX3|8663	Aves	COX3	784	0.4490	0	1.0542
+mito|Aves|NC_068903.1|COX3|8645	Aves	COX3	784	0.4847	0	4.3232
+mito|Aves|NC_036408.1|COX3|8715	Aves	COX3	784	0.4834	0	1.1317
+mito|Aves|NC_024048.1|COX3|8697	Aves	COX3	784	0.4936	0	1.9873
+mito|Aves|NC_028036.1|COX3|8710	Aves	COX3	784	0.4923	0	2.9038
+mito|Actinopterygii|NC_077595.1|COX3|6994	Actinopterygii	COX3	784	0.4656	0	1.1795
+mito|Actinopterygii|NC_083267.1|COX3|8789	Actinopterygii	COX3	784	0.4413	0	-1.1861
+mito|Actinopterygii|NC_086948.1|COX3|8821	Actinopterygii	COX3	784	0.4936	0	-0.4326
+mito|Actinopterygii|NC_064387.1|COX3|8780	Actinopterygii	COX3	784	0.4528	0	4.2558
+mito|Actinopterygii|NC_036383.1|COX3|8792	Actinopterygii	COX3	784	0.4566	0	-1.5574
+mito|Actinopterygii|NC_072541.1|COX3|8826	Actinopterygii	COX3	784	0.4821	0	-1.2255
+mito|Insecta|NC_085276.1|cox3|4706	Insecta	COX3	783	0.2720	0	-0.3638
+mito|Insecta|NC_038140.1|COX3|4622	Insecta	COX3	781	0.2932	0	0.5432
+mito|Insecta|NC_066172.1|COX3|9237	Insecta	COX3	780	0.3538	0	-0.0204
+mito|Mollusca|NC_070577.1|COX3|14230	Mollusca	COX3	780	0.3987	0	0.1466
+mito|Mollusca|NC_080527.1|COX3|13812	Mollusca	COX3	780	0.3500	0	-0.4077
+mito|Mollusca|NC_080964.1|COX3|12875	Mollusca	COX3	780	0.4103	0	0.2311
+mito|Mollusca|NC_060766.1|COX3|14043	Mollusca	COX3	780	0.3679	0	-4.3815
+mito|Mollusca|NC_065646.1|COX3|0	Mollusca	COX3	780	0.2897	0	0.2591
+mito|Mollusca|NC_045906.1|COX3|528	Mollusca	COX3	780	0.3603	0	0.3161
+mito|Mollusca|NC_080963.1|COX3|12830	Mollusca	COX3	780	0.4103	0	3.1455
+mito|Mollusca|NC_047421.1|COX3|13231	Mollusca	COX3	778	0.3946	0	2.0021
+mito|Mollusca|NC_026558.1|COX2|12355	Mollusca	COX2	775	0.3626	0	0.9208
+mito|Mollusca|NC_033537.1|cytochrome c oxidase subunit III|6896	Mollusca	CYTOCHROMECOXIDASESUBUNITIII	775	0.3781	0	0.7734
+mito|Mollusca|NC_072244.1|COX3|4755	Mollusca	COX3	775	0.3187	0	-0.3989
+mito|Mollusca|NC_028706.1|COX3|10296	Mollusca	COX3	756	0.3611	0	-0.9675
+mito|Mollusca|NC_048494.1|COX3|12024	Mollusca	COX3	772	0.3951	0	-0.8530
+mito|Mollusca|NC_033537.1|ATP synthase F0 subunit 6|4611	Mollusca	ATPSYNTHASEF0SUBUNIT6	741	0.3468	0	-0.7164
+mito|Mollusca|NC_058306.1|COX2|208	Mollusca	COX2	738	0.4282	0	-0.9129
+mito|Mollusca|NC_039571.1|COX2|11835	Mollusca	COX2	714	0.3571	0	0.8700
+mito|Mollusca|NC_056377.1|ATP6|0	Mollusca	ATP6	714	0.3207	0	0.5593
+mito|Mollusca|NC_028706.1|ATP6|13229	Mollusca	ATP6	714	0.3501	0	-1.5471
+mito|Mollusca|NC_024173.1|ATP6|13398	Mollusca	ATP6	705	0.2794	0	0.1096
+mito|Mollusca|NC_033537.1|cytochrome c oxidase subunit II|14135	Mollusca	CYTOCHROMECOXIDASESUBUNITII	705	0.3688	0	-0.9378
+mito|Mollusca|NC_045906.1|ATP6|5691	Mollusca	ATP6	705	0.3021	0	0.7285
+mito|Mollusca|NC_047421.1|ATP6|2457	Mollusca	ATP6	702	0.3162	0	-1.4580
+mito|Mollusca|NC_070577.1|ATP6|2477	Mollusca	ATP6	696	0.3261	0	-0.0653
+mito|Mollusca|NC_065027.1|COX2|5193	Mollusca	COX2	696	0.3994	0	0.3959
+mito|Mollusca|NC_080964.1|ATP6|2627	Mollusca	ATP6	696	0.3060	0	0.4797
+mito|Mollusca|NC_080963.1|ATP6|2597	Mollusca	ATP6	696	0.3204	0	-2.0483
+mito|Mammalia|NC_003321.1|COX2|7068	Mammalia	COX2	693	0.3983	0	0.4709
+mito|Mollusca|NC_080527.1|ATP6|2541	Mollusca	ATP6	693	0.3146	0	-2.4811
+mito|Mollusca|NC_060766.1|ATP6|9695	Mollusca	ATP6	693	0.3593	0	0.7571
+mito|Mollusca|NC_065646.1|ATP6|14225	Mollusca	ATP6	693	0.2410	0	0.1707
+mito|Actinopterygii|NC_077595.1|COX2|8696	Actinopterygii	COX2	691	0.4428	0	0.2736
+mito|Actinopterygii|NC_083267.1|COX2|7181	Actinopterygii	COX2	691	0.4255	0	0.4933
+mito|Actinopterygii|NC_036672.1|cytochrome c oxidase subunit II|7177	Actinopterygii	CYTOCHROMECOXIDASESUBUNITII	691	0.4342	0	0.3458
+mito|Actinopterygii|NC_057241.1|COX2|7176	Actinopterygii	COX2	691	0.4645	0	1.2676
+mito|Actinopterygii|NC_086572.1|COX2|7193	Actinopterygii	COX2	691	0.4182	0	-0.9251
+mito|Actinopterygii|NC_063818.1|COX2|7181	Actinopterygii	COX2	691	0.4486	0	-0.8377
+mito|Actinopterygii|NC_082283.1|COX2|7179	Actinopterygii	COX2	691	0.4631	0	-0.2774
+mito|Actinopterygii|NC_042260.1|COX2|7172	Actinopterygii	COX2	691	0.4399	0	0.3889
+mito|Actinopterygii|NC_063103.1|COX2|7184	Actinopterygii	COX2	691	0.4284	0	-2.2188
+mito|Actinopterygii|NC_038196.1|COX2|7172	Actinopterygii	COX2	691	0.4370	0	2.0408
+mito|Actinopterygii|NC_063495.1|COX2|7192	Actinopterygii	COX2	691	0.4226	0	-1.8930
+mito|Actinopterygii|NC_083071.1|COX2|7194	Actinopterygii	COX2	691	0.4038	0	-0.8920
+mito|Actinopterygii|NC_037715.1|COX2|7181	Actinopterygii	COX2	691	0.4356	0	0.9021
+mito|Actinopterygii|NC_086948.1|COX2|7214	Actinopterygii	COX2	691	0.4559	0	-0.9468
+mito|Actinopterygii|NC_064387.1|COX2|7171	Actinopterygii	COX2	691	0.4226	0	-0.3731
+mito|Actinopterygii|NC_063891.1|COX2|7171	Actinopterygii	COX2	691	0.4110	0	0.4403
+mito|Actinopterygii|NC_036383.1|COX2|7183	Actinopterygii	COX2	691	0.4153	0	0.0316
+mito|Actinopterygii|NC_086960.1|COX2|7503	Actinopterygii	COX2	691	0.4573	0	1.5030
+mito|Actinopterygii|NC_031591.1|COX2|7182	Actinopterygii	COX2	691	0.4124	0	0.0184
+mito|Actinopterygii|NC_072541.1|COX2|7219	Actinopterygii	COX2	691	0.4443	0	-0.4240
+mito|Insecta|NC_069810.1|COX2|3065	Insecta	COX2	691	0.2909	0	1.8520
+mito|Mollusca|NC_060766.1|COX2|8773	Mollusca	COX2	691	0.4009	0	-1.0032
+mito|Mollusca|NC_039571.1|ATP6|12679	Mollusca	ATP6	690	0.3362	0	0.0496
+mito|Mollusca|NC_065646.1|COX2|3943	Mollusca	COX2	690	0.2725	0	1.6038
+mito|Insecta|NC_065262.1|COX2|3000	Insecta	COX2	688	0.2849	0	2.5757
+mito|Insecta|NC_088084.1|COX2|3019	Insecta	COX2	688	0.2602	0	0.7108
+mito|Aves|NC_037154.1|ATP6|8039	Aves	ATP6	687	0.4279	0	-1.4220
+mito|Mollusca|NC_024173.1|COX2|14338	Mollusca	COX2	687	0.3130	0	-1.4296
+mito|Mollusca|NC_070577.1|COX2|1563	Mollusca	COX2	687	0.3624	0	-0.4754
+mito|Mollusca|NC_080527.1|COX2|1590	Mollusca	COX2	687	0.3348	0	1.0609
+mito|Mollusca|NC_080964.1|COX2|1705	Mollusca	COX2	687	0.3610	0	1.0857
+mito|Mollusca|NC_045906.1|COX2|4782	Mollusca	COX2	687	0.3290	0	-0.7327
+mito|Mollusca|NC_080963.1|COX2|1674	Mollusca	COX2	687	0.3552	0	-0.7541
+mito|Aves|NC_053078.1|COX2|7115	Aves	COX2	685	0.4730	0	-2.7869
+mito|Mammalia|NC_002083.1|COX2|7022	Mammalia	COX2	684	0.4781	0	0.6074
+mito|Mammalia|NC_039686.1|COX2|7014	Mammalia	COX2	684	0.3860	0	1.4778
+mito|Mammalia|NC_033885.1|COX2|7009	Mammalia	COX2	684	0.4605	0	1.0280
+mito|Mammalia|NC_040919.1|COX2|6989	Mammalia	COX2	684	0.3962	0	-0.3864
+mito|Mammalia|NC_002503.2|COX2|7058	Mammalia	COX2	684	0.4225	0	-0.4880
+mito|Mammalia|NC_039444.1|COX2|7022	Mammalia	COX2	684	0.3363	0	6.1645
+mito|Mammalia|NC_037848.1|cytochrome c oxidase subunit II|7052	Mammalia	CYTOCHROMECOXIDASESUBUNITII	684	0.3977	0	-1.4328
+mito|Mammalia|NC_046904.1|COX2|7037	Mammalia	COX2	684	0.4050	0	-0.1971
+mito|Mammalia|NC_020687.1|COX2|7015	Mammalia	COX2	684	0.3830	0	1.3582
+mito|Mammalia|NC_037174.1|COX2|7035	Mammalia	COX2	684	0.3889	0	1.1919
+mito|Mammalia|NC_029346.1|COX2|7046	Mammalia	COX2	684	0.3480	0	1.3142
+mito|Mammalia|NC_002504.1|COX2|7013	Mammalia	COX2	684	0.4050	0	-0.6044
+mito|Mammalia|NC_046931.1|COX2|7021	Mammalia	COX2	684	0.4137	0	1.7236
+mito|Mammalia|NC_046919.1|COX2|7023	Mammalia	COX2	684	0.4211	0	-1.4236
+mito|Mammalia|NC_020007.2|COX2|7010	Mammalia	COX2	684	0.4342	0	1.4550
+mito|Mammalia|NC_016871.1|COX2|7024	Mammalia	COX2	684	0.3567	0	-1.5225
+mito|Mammalia|NC_020749.1|COX2|7017	Mammalia	COX2	684	0.3860	0	-0.2471
+mito|Mammalia|NC_036421.1|cytochrome c oxidase subunit II|7023	Mammalia	CYTOCHROMECOXIDASESUBUNITII	684	0.3816	0	0.1571
+mito|Aves|NC_053078.1|ATP6|8028	Aves	ATP6	684	0.4635	0	0.3138
+mito|Aves|NC_045371.1|COX2|7050	Aves	COX2	684	0.4635	0	-1.8172
+mito|Aves|NC_045371.1|ATP6|7963	Aves	ATP6	684	0.4386	0	-0.2649
+mito|Aves|NC_080983.1|COX2|7048	Aves	COX2	684	0.4518	0	0.4364
+mito|Aves|NC_080983.1|ATP6|7961	Aves	ATP6	684	0.4532	0	1.5279
+mito|Aves|NC_025613.1|COX2|8324	Aves	COX2	684	0.4488	0	-0.5370
+mito|Aves|NC_025613.1|ATP6|9237	Aves	ATP6	684	0.4444	0	-0.4649
+mito|Aves|NC_011818.1|COX2|11683	Aves	COX2	684	0.4547	0	2.1117
+mito|Aves|NC_011818.1|ATP6|12598	Aves	ATP6	684	0.4488	0	0.6317
+mito|Aves|NC_029142.1|COX2|7108	Aves	COX2	684	0.4664	0	-0.9394
+mito|Aves|NC_029142.1|ATP6|8022	Aves	ATP6	684	0.4825	0	0.3764
+mito|Aves|NC_015613.1|COX2|7099	Aves	COX2	684	0.4942	0	-0.1481
+mito|Aves|NC_015613.1|ATP6|8011	Aves	ATP6	684	0.4898	0	-0.3455
+mito|Aves|NC_007007.1|COX2|7107	Aves	COX2	684	0.4591	0	-0.5856
+mito|Aves|NC_007007.1|ATP6|8022	Aves	ATP6	684	0.4693	0	-0.1441
+mito|Aves|NC_034741.1|COX2|7076	Aves	COX2	684	0.4342	0	-0.2978
+mito|Aves|NC_034741.1|ATP6|7990	Aves	ATP6	684	0.4225	0	1.7624
+mito|Aves|NC_028545.1|COX2|7090	Aves	COX2	684	0.4781	0	0.1460
+mito|Aves|NC_028545.1|ATP6|8003	Aves	ATP6	684	0.4854	0	1.1273
+mito|Aves|NC_025318.1|COX2|8212	Aves	COX2	684	0.4488	0	0.3771
+mito|Aves|NC_025318.1|ATP6|9122	Aves	ATP6	684	0.4591	0	0.5032
+mito|Aves|NC_024619.1|ATP6|8953	Aves	ATP6	684	0.4576	0	1.0097
+mito|Aves|NC_041121.1|COX2|7096	Aves	COX2	684	0.4605	0	-0.7141
+mito|Aves|NC_041121.1|ATP6|8010	Aves	ATP6	684	0.4898	0	1.3356
+mito|Aves|NC_040154.1|COX2|7055	Aves	COX2	684	0.4474	0	3.8371
+mito|Aves|NC_024069.1|COX2|7066	Aves	COX2	684	0.4532	0	-1.2011
+mito|Aves|NC_024069.1|ATP6|7980	Aves	ATP6	684	0.4430	0	-1.5459
+mito|Aves|NC_068903.1|COX2|7048	Aves	COX2	684	0.4781	0	0.1875
+mito|Aves|NC_068903.1|ATP6|7962	Aves	ATP6	684	0.4781	0	-1.0779
+mito|Aves|NC_036408.1|COX2|7099	Aves	COX2	684	0.4751	0	1.6978
+mito|Aves|NC_036408.1|ATP6|8026	Aves	ATP6	684	0.4430	0	0.5883
+mito|Aves|NC_037154.1|COX2|7125	Aves	COX2	684	0.4254	0	-0.0137
+mito|Aves|NC_024048.1|COX2|7096	Aves	COX2	684	0.4971	0	2.6840
+mito|Aves|NC_024048.1|ATP6|8007	Aves	ATP6	684	0.4649	0	-0.1300
+mito|Aves|NC_028036.1|COX2|7098	Aves	COX2	684	0.4693	0	1.4758
+mito|Aves|NC_028036.1|ATP6|8021	Aves	ATP6	684	0.4503	0	-0.3752
+mito|Actinopterygii|NC_077595.1|ATP6|7777	Actinopterygii	ATP6	684	0.4591	0	0.3039
+mito|Actinopterygii|NC_083267.1|ATP6|8106	Actinopterygii	ATP6	684	0.4313	0	0.5802
+mito|Actinopterygii|NC_036672.1|ATP synthase F0 subunit 6|8101	Actinopterygii	ATPSYNTHASEF0SUBUNIT6	684	0.4211	0	-0.2467
+mito|Actinopterygii|NC_057241.1|ATP6|8100	Actinopterygii	ATP6	684	0.4766	0	-1.1687
+mito|Actinopterygii|NC_086572.1|ATP6|8117	Actinopterygii	ATP6	684	0.4591	0	-1.0436
+mito|Actinopterygii|NC_063818.1|ATP6|8538	Actinopterygii	ATP6	684	0.4488	0	-1.4209
+mito|Actinopterygii|NC_082283.1|ATP6|8103	Actinopterygii	ATP6	684	0.5088	0	-0.2460
+mito|Actinopterygii|NC_042260.1|ATP6|8096	Actinopterygii	ATP6	684	0.4898	0	5.0530
+mito|Actinopterygii|NC_038196.1|ATP6|8096	Actinopterygii	ATP6	684	0.4620	0	-0.3752
+mito|Actinopterygii|NC_063495.1|ATP6|8119	Actinopterygii	ATP6	684	0.4503	0	0.3063
+mito|Actinopterygii|NC_083071.1|ATP6|8119	Actinopterygii	ATP6	684	0.4020	0	-0.5926
+mito|Actinopterygii|NC_037715.1|ATP6|8106	Actinopterygii	ATP6	684	0.4225	0	0.2889
+mito|Actinopterygii|NC_086948.1|ATP6|8138	Actinopterygii	ATP6	684	0.4781	0	-1.7673
+mito|Actinopterygii|NC_036383.1|ATP6|8109	Actinopterygii	ATP6	684	0.4167	0	-0.5134
+mito|Actinopterygii|NC_072541.1|ATP6|8143	Actinopterygii	ATP6	684	0.4561	0	-0.7737
+mito|Insecta|NC_081082.1|COX2|3034	Insecta	COX2	684	0.2471	0	1.6546
+mito|Insecta|NC_072646.1|COX2|3423	Insecta	COX2	684	0.2661	0	4.7214
+mito|Insecta|NC_066803.1|COX2|3373	Insecta	COX2	684	0.2719	0	-1.7779
+mito|Mollusca|NC_056377.1|COX2|2435	Mollusca	COX2	684	0.3538	0	1.0066
+mito|Mollusca|NC_047421.1|COX2|1542	Mollusca	COX2	684	0.3480	0	1.8009
+mito|Aves|NC_040154.1|ATP6|7969	Aves	ATP6	683	0.4539	0	-1.9083
+mito|Actinopterygii|NC_063103.1|ATP6|8110	Actinopterygii	ATP6	683	0.4085	0	-2.5603
+mito|Actinopterygii|NC_064387.1|ATP6|8097	Actinopterygii	ATP6	683	0.4173	0	-0.5879
+mito|Actinopterygii|NC_031591.1|ATP6|8108	Actinopterygii	ATP6	683	0.3704	0	1.9429
+mito|Insecta|NC_066172.1|COX2|10969	Insecta	COX2	682	0.3475	0	-1.0794
+mito|Insecta|NC_082454.1|COX2|3109	Insecta	COX2	682	0.2859	0	-2.7917
+mito|Insecta|NC_061216.1|COX2|4054	Insecta	COX2	682	0.2991	0	1.6798
+mito|Insecta|NC_072285.1|COX2|3292	Insecta	COX2	682	0.2845	0	-0.1821
+mito|Insecta|NC_072681.1|COX2|11140	Insecta	COX2	682	0.2214	0	3.6195
+mito|Mammalia|NC_002083.1|ATP6|7982	Mammalia	ATP6	681	0.4581	0	1.0497
+mito|Mammalia|NC_039686.1|ATP6|7930	Mammalia	ATP6	681	0.3935	0	-0.5300
+mito|Mammalia|NC_033885.1|ATP6|7951	Mammalia	ATP6	681	0.4332	0	0.9278
+mito|Mammalia|NC_040919.1|ATP6|7902	Mammalia	ATP6	681	0.3891	0	2.3465
+mito|Mammalia|NC_039444.1|ATP6|7935	Mammalia	ATP6	681	0.3554	0	-0.7585
+mito|Mammalia|NC_037848.1|ATP synthase F0 subunit 6|7969	Mammalia	ATPSYNTHASEF0SUBUNIT6	681	0.3803	0	-0.1265
+mito|Mammalia|NC_046904.1|ATP6|7957	Mammalia	ATP6	681	0.3950	0	-0.1626
+mito|Mammalia|NC_020687.1|ATP6|7932	Mammalia	ATP6	681	0.3950	0	-3.1056
+mito|Mammalia|NC_037174.1|ATP6|7953	Mammalia	ATP6	681	0.3803	0	2.9028
+mito|Mammalia|NC_029346.1|ATP6|7962	Mammalia	ATP6	681	0.3392	0	0.0460
+mito|Mammalia|NC_002504.1|ATP6|7929	Mammalia	ATP6	681	0.3906	0	0.3897
+mito|Mammalia|NC_046931.1|ATP6|7940	Mammalia	ATP6	681	0.3818	0	0.3420
+mito|Mammalia|NC_046919.1|ATP6|7943	Mammalia	ATP6	681	0.4097	0	-1.0749
+mito|Mammalia|NC_020007.2|ATP6|7943	Mammalia	ATP6	681	0.4420	0	0.3215
+mito|Mammalia|NC_016871.1|ATP6|7942	Mammalia	ATP6	681	0.3671	0	-0.8582
+mito|Mammalia|NC_020749.1|ATP6|7934	Mammalia	ATP6	681	0.4097	0	-2.0981
+mito|Mammalia|NC_003321.1|ATP6|7987	Mammalia	ATP6	681	0.3935	0	0.6474
+mito|Mammalia|NC_036421.1|ATP synthase F0 subunit 6|7940	Mammalia	ATPSYNTHASEF0SUBUNIT6	681	0.3877	0	-0.5593
+mito|Actinopterygii|NC_086960.1|ATP6|8437	Actinopterygii	ATP6	681	0.4200	0	1.1448
+mito|Insecta|NC_085276.1|cox2|3050	Insecta	COX2	681	0.2320	0	0.6609
+mito|Actinopterygii|NC_063891.1|ATP6|8096	Actinopterygii	ATP6	680	0.3706	0	0.3574
+mito|Insecta|NC_086600.1|COX2|3001	Insecta	COX2	681	0.2819	0	0.5002
+mito|Mammalia|NC_002503.2|ATP6|7975	Mammalia	ATP6	679	0.4359	0	-0.6663
+mito|Insecta|NC_070257.1|COX2|3016	Insecta	COX2	679	0.2180	0	-0.3202
+mito|Insecta|NC_061538.1|COX2|2975	Insecta	COX2	679	0.2769	0	2.0157
+mito|Insecta|NC_061245.1|COX2|3057	Insecta	COX2	679	0.2209	0	1.9432
+mito|Insecta|NC_081082.1|ATP6|4030	Insecta	ATP6	678	0.2389	0	0.1635
+mito|Insecta|NC_072646.1|ATP6|4446	Insecta	ATP6	678	0.2242	0	-0.4608
+mito|Insecta|NC_086600.1|ATP6|3977	Insecta	ATP6	678	0.2729	0	1.0450
+mito|Insecta|NC_088084.1|ATP6|4000	Insecta	ATP6	678	0.2404	0	1.5870
+mito|Insecta|NC_066803.1|ATP6|4396	Insecta	ATP6	678	0.2419	0	1.8069
+mito|Insecta|NC_065263.1|ATP6|4076	Insecta	ATP6	678	0.2109	0	-1.0227
+mito|Insecta|NC_082454.1|ATP6|4075	Insecta	ATP6	678	0.2596	0	0.5777
+mito|Insecta|NC_072285.1|ATP6|4263	Insecta	ATP6	678	0.2566	0	0.4058
+mito|Insecta|NC_072681.1|ATP6|10172	Insecta	ATP6	678	0.1962	0	0.4817
+mito|Insecta|NC_069810.1|ATP6|4061	Insecta	ATP6	678	0.2566	0	1.5500
+mito|Insecta|NC_065262.1|ATP6|3972	Insecta	ATP6	675	0.2696	0	-0.3339
+mito|Mollusca|NC_065027.1|ATP6|14141	Mollusca	ATP6	678	0.3643	0	-0.0707
+mito|Insecta|NC_085276.1|atp6|4032	Insecta	ATP6	675	0.2222	0	0.9840
+mito|Insecta|NC_071830.1|COX2|2796	Insecta	COX2	675	0.2933	0	1.4835
+mito|Insecta|NC_061538.1|ATP6|3945	Insecta	ATP6	675	0.2252	0	-0.2706
+mito|Insecta|NC_061216.1|ATP6|5020	Insecta	ATP6	675	0.2459	0	0.6978
+mito|Insecta|NC_061245.1|ATP6|4030	Insecta	ATP6	675	0.1956	0	7.5240
+mito|Insecta|NC_038140.1|ATP6|3948	Insecta	ATP6	675	0.2741	0	-0.2141
+mito|Insecta|NC_070257.1|ATP6|3984	Insecta	ATP6	672	0.2068	0	0.9230
+mito|Insecta|NC_065263.1|COX2|3112	Insecta	COX2	673	0.2407	0	2.6798
+mito|Insecta|NC_062327.1|COX2|2971	Insecta	COX2	672	0.2039	0	5.2611
+mito|Insecta|NC_071830.1|ATP6|10987	Insecta	ATP6	666	0.2703	0	-0.6960
+mito|Insecta|NC_038140.1|COX2|3004	Insecta	COX2	664	0.2831	0	0.0513
+mito|Insecta|NC_066172.1|ATP6|10017	Insecta	ATP6	654	0.2936	0	-0.9371
+mito|Insecta|NC_062327.1|ATP6|3920	Insecta	ATP6	654	0.1850	0	3.0774
+mito|Mollusca|NC_048494.1|ATP6|8594	Mollusca	ATP6	654	0.3930	0	-1.1990
+mito|Mollusca|NC_058306.1|ATP6|1173	Mollusca	ATP6	639	0.4554	0	-3.4438
+mito|Mollusca|NC_072244.1|COX2|10663	Mollusca	COX2	635	0.3449	0	-5.0819
+mito|Mollusca|NC_005840.1|ATP6|11652	Mollusca	ATP6	634	0.2886	0	-0.4873
+mito|Mollusca|NC_005840.1|COX2|10128	Mollusca	COX2	627	0.3573	0	2.3382
+mito|Mollusca|NC_048494.1|COX2|7436	Mollusca	COX2	622	0.3987	0	0.4140
+mito|Mollusca|NC_072244.1|ATP6|2852	Mollusca	ATP6	622	0.2814	0	-0.0595
+mito|Mollusca|NC_028706.1|COX2|7852	Mollusca	COX2	588	0.3639	0	-0.9730
+mito|Mollusca|NC_026558.1|ND6|14956	Mollusca	ND6	546	0.3810	0	-1.3066
+mito|Mammalia|NC_037174.1|ND6|13574	Mammalia	ND6	537	0.3445	0	-1.5849
+mito|Insecta|NC_072646.1|ND6|10744	Insecta	ND6	537	0.1490	0	-0.8191
+mito|Insecta|NC_061245.1|ND6|9929	Insecta	ND6	537	0.1285	0	2.8475
+mito|Mammalia|NC_039444.1|ND6|13566	Mammalia	ND6	534	0.3446	0	2.6580
+mito|Insecta|NC_072681.1|ND6|4471	Insecta	ND6	531	0.1130	0	1.2649
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 6|13562	Mammalia	NADHDEHYDROGENASESUBUNIT6	534	0.3801	0	-4.6402
+mito|Mammalia|NC_039686.1|ND6|13552	Mammalia	ND6	528	0.3598	0	0.0379
+mito|Mollusca|NC_058306.1|ND6|4146	Mollusca	ND6	531	0.4407	0	-1.5289
+mito|Mammalia|NC_002503.2|ND6|13597	Mammalia	ND6	528	0.4318	0	0.0454
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 6|13593	Mammalia	NADHDEHYDROGENASESUBUNIT6	528	0.3769	0	1.1735
+mito|Mammalia|NC_020687.1|ND6|13553	Mammalia	ND6	528	0.3788	0	0.7329
+mito|Mammalia|NC_029346.1|ND6|13582	Mammalia	ND6	528	0.3466	0	-0.5710
+mito|Mammalia|NC_002504.1|ND6|13549	Mammalia	ND6	528	0.3580	0	0.6922
+mito|Mammalia|NC_046931.1|ND6|13568	Mammalia	ND6	528	0.3864	0	3.8102
+mito|Mammalia|NC_046919.1|ND6|13574	Mammalia	ND6	528	0.3883	0	1.7582
+mito|Mammalia|NC_020749.1|ND6|13555	Mammalia	ND6	528	0.3977	0	0.2740
+mito|Actinopterygii|NC_063495.1|ND6|13860	Actinopterygii	ND6	528	0.4697	0	1.5894
+mito|Insecta|NC_088084.1|ND6|9854	Insecta	ND6	528	0.1534	0	0.1427
+mito|Mammalia|NC_002083.1|ND6|13602	Mammalia	ND6	525	0.4343	0	2.2081
+mito|Mammalia|NC_016871.1|ND6|13563	Mammalia	ND6	527	0.3586	0	0.5087
+mito|Mammalia|NC_033885.1|ND6|13574	Mammalia	ND6	525	0.4305	0	-0.8673
+mito|Mammalia|NC_046904.1|ND6|13587	Mammalia	ND6	525	0.3905	0	6.9971
+mito|Mammalia|NC_020007.2|ND6|13565	Mammalia	ND6	525	0.4324	0	-1.8862
+mito|Actinopterygii|NC_063818.1|ND6|14218	Actinopterygii	ND6	525	0.4819	0	-1.6213
+mito|Insecta|NC_081082.1|ND6|9935	Insecta	ND6	525	0.1619	0	0.9848
+mito|Insecta|NC_086600.1|ND6|9844	Insecta	ND6	525	0.2190	0	0.9862
+mito|Insecta|NC_065263.1|ND6|9910	Insecta	ND6	525	0.1295	0	2.1035
+mito|Mollusca|NC_056377.1|ND6|6530	Mollusca	ND6	525	0.2876	0	-1.1932
+mito|Aves|NC_007007.1|ND6|14991	Aves	ND6	522	0.4943	0	2.0888
+mito|Aves|NC_034741.1|ND6|14952	Aves	ND6	522	0.4176	0	-0.3859
+mito|Aves|NC_028545.1|ND6|14987	Aves	ND6	522	0.5077	0	1.1505
+mito|Aves|NC_025318.1|ND6|16067	Aves	ND6	522	0.4770	0	0.4325
+mito|Aves|NC_024619.1|ND6|15897	Aves	ND6	522	0.4061	0	1.2779
+mito|Aves|NC_041121.1|ND6|16181	Aves	ND6	522	0.4789	0	2.1422
+mito|Aves|NC_024069.1|ND6|14936	Aves	ND6	522	0.4483	0	-1.7218
+mito|Aves|NC_037154.1|ND6|16301	Aves	ND6	522	0.4406	0	-1.3310
+mito|Actinopterygii|NC_077595.1|ND6|2265	Actinopterygii	ND6	522	0.4636	0	0.0447
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 6|13770	Actinopterygii	NADHDEHYDROGENASESUBUNIT6	522	0.4464	0	-0.8083
+mito|Actinopterygii|NC_057241.1|ND6|13800	Actinopterygii	ND6	522	0.4655	0	0.2946
+mito|Actinopterygii|NC_086572.1|ND6|13793	Actinopterygii	ND6	522	0.5019	0	-0.9399
+mito|Actinopterygii|NC_082283.1|ND6|13782	Actinopterygii	ND6	522	0.4923	0	1.9443
+mito|Actinopterygii|NC_042260.1|ND6|13773	Actinopterygii	ND6	522	0.4789	0	-1.3361
+mito|Actinopterygii|NC_063103.1|ND6|13776	Actinopterygii	ND6	522	0.4559	0	-1.8620
+mito|Actinopterygii|NC_038196.1|ND6|13767	Actinopterygii	ND6	522	0.4981	0	-0.9891
+mito|Actinopterygii|NC_083071.1|ND6|13797	Actinopterygii	ND6	522	0.4464	0	-0.4550
+mito|Actinopterygii|NC_086948.1|ND6|13814	Actinopterygii	ND6	522	0.5057	0	3.8218
+mito|Actinopterygii|NC_064387.1|ND6|13775	Actinopterygii	ND6	522	0.4100	0	0.4099
+mito|Actinopterygii|NC_036383.1|ND6|13773	Actinopterygii	ND6	522	0.4521	0	-1.3099
+mito|Actinopterygii|NC_086960.1|ND6|14113	Actinopterygii	ND6	522	0.4502	0	-2.4499
+mito|Actinopterygii|NC_031591.1|ND6|13773	Actinopterygii	ND6	522	0.4540	0	-2.3123
+mito|Actinopterygii|NC_072541.1|ND6|13819	Actinopterygii	ND6	522	0.5192	0	1.2053
+mito|Insecta|NC_072285.1|ND6|10144	Insecta	ND6	522	0.1973	0	1.9996
+mito|Mammalia|NC_040919.1|ND6|13524	Mammalia	ND6	519	0.3622	0	-0.2046
+mito|Aves|NC_053078.1|ND6|14990	Aves	ND6	519	0.5087	0	-0.8395
+mito|Aves|NC_080983.1|ND6|16677	Aves	ND6	519	0.4701	0	0.1179
+mito|Aves|NC_025613.1|ND6|16221	Aves	ND6	519	0.4759	0	1.1952
+mito|Aves|NC_011818.1|ND6|3266	Aves	ND6	519	0.4778	0	-0.3791
+mito|Aves|NC_029142.1|ND6|16080	Aves	ND6	519	0.4740	0	-0.0399
+mito|Aves|NC_015613.1|ND6|14979	Aves	ND6	519	0.4971	0	6.1835
+mito|Aves|NC_040154.1|ND6|14921	Aves	ND6	519	0.4817	0	0.4832
+mito|Aves|NC_024048.1|ND6|14984	Aves	ND6	519	0.4798	0	-0.6281
+mito|Aves|NC_028036.1|ND6|14985	Aves	ND6	519	0.4817	0	-0.4514
+mito|Actinopterygii|NC_083267.1|ND6|13783	Actinopterygii	ND6	519	0.4740	0	-1.3626
+mito|Actinopterygii|NC_037715.1|ND6|13782	Actinopterygii	ND6	519	0.4374	0	1.0019
+mito|Actinopterygii|NC_063891.1|ND6|13761	Actinopterygii	ND6	519	0.4239	0	-2.3014
+mito|Aves|NC_036408.1|ND6|14990	Aves	ND6	516	0.4981	0	3.8502
+mito|Aves|NC_045371.1|ND6|14918	Aves	ND6	513	0.4776	0	-1.3412
+mito|Aves|NC_068903.1|ND6|14920	Aves	ND6	513	0.4776	0	0.1448
+mito|Mollusca|NC_028706.1|ND6|550	Mollusca	ND6	510	0.2922	0	-1.5265
+mito|Insecta|NC_085276.1|nad6|9854	Insecta	NAD6	507	0.1598	0	1.9837
+mito|Insecta|NC_061216.1|ND6|10823	Insecta	ND6	507	0.1933	0	1.0386
+mito|Mollusca|NC_070577.1|ND6|7163	Mollusca	ND6	507	0.3235	0	0.3356
+mito|Mollusca|NC_065646.1|ND6|6059	Mollusca	ND6	507	0.1716	0	-0.4353
+mito|Insecta|NC_065262.1|ND6|9768	Insecta	ND6	504	0.1865	0	-0.6843
+mito|Insecta|NC_066803.1|ND6|10588	Insecta	ND6	504	0.1746	0	-0.4173
+mito|Insecta|NC_069810.1|ND6|9926	Insecta	ND6	504	0.2024	0	1.9133
+mito|Mammalia|NC_003321.1|ND6|13605	Mammalia	ND6	501	0.3932	0	0.0285
+mito|Mollusca|NC_080964.1|ND6|7392	Mollusca	ND6	501	0.2994	0	0.1126
+mito|Mollusca|NC_060766.1|ND6|3500	Mollusca	ND6	501	0.3613	0	0.1723
+mito|Mollusca|NC_045906.1|ND6|10481	Mollusca	ND6	501	0.2914	0	-4.1261
+mito|Mollusca|NC_080963.1|ND6|7359	Mollusca	ND6	501	0.3313	0	0.1324
+mito|Mollusca|NC_024173.1|ND6|8109	Mollusca	ND6	498	0.2390	0	1.2804
+mito|Mollusca|NC_016665.1|ND6|5229	Mollusca	ND6	498	0.3534	0	0.1447
+mito|Mollusca|NC_047421.1|ND6|8882	Mollusca	ND6	496	0.2782	0	-1.8212
+mito|Insecta|NC_082454.1|ND6|9934	Insecta	ND6	495	0.2141	0	1.2609
+mito|Insecta|NC_062327.1|ND6|9864	Insecta	ND6	495	0.1172	0	2.0857
+mito|Mollusca|NC_080527.1|ND6|7901	Mollusca	ND6	495	0.2465	0	-1.7861
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 6|9067	Mollusca	NADHDEHYDROGENASESUBUNIT6	492	0.3191	0	-2.7369
+mito|Insecta|NC_038140.1|ND6|9516	Insecta	ND6	486	0.2572	0	1.1510
+mito|Insecta|NC_070257.1|ND6|9793	Insecta	ND6	489	0.1268	0	2.1411
+mito|Insecta|NC_061538.1|ND6|9773	Insecta	ND6	484	0.1653	0	1.0846
+mito|Insecta|NC_066172.1|ND6|4447	Insecta	ND6	483	0.2443	0	-0.3960
+mito|Insecta|NC_071830.1|ND6|5581	Insecta	ND6	468	0.2564	0	-0.5909
+mito|Mollusca|NC_005840.1|ND6|7539	Mollusca	ND6	472	0.2881	0	-1.4839
+mito|Mollusca|NC_065027.1|ND6|12122	Mollusca	ND6	465	0.3892	0	-2.2197
+mito|Mollusca|NC_039571.1|ND6|10145	Mollusca	ND6	465	0.3247	0	2.1267
+mito|Mollusca|NC_048494.1|ND6|2779	Mollusca	ND6	462	0.3615	0	-0.6934
+mito|Mollusca|NC_072244.1|ND6|6220	Mollusca	ND6	462	0.2641	0	1.8470
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 3|1635	Mollusca	NADHDEHYDROGENASESUBUNIT3	399	0.3634	0	-0.9698
+mito|Mollusca|NC_016665.1|ND3|3116	Mollusca	ND3	387	0.3152	0	0.7010
+mito|Insecta|NC_070257.1|ND3|5515	Insecta	ND3	357	0.1877	0	-0.5719
+mito|Mollusca|NC_024173.1|ND3|2638	Mollusca	ND3	357	0.2745	0	2.0949
+mito|Mollusca|NC_026558.1|ND3|3342	Mollusca	ND3	357	0.3838	0	-0.1189
+mito|Mollusca|NC_047421.1|ND3|14324	Mollusca	ND3	355	0.3014	0	-1.3760
+mito|Insecta|NC_081082.1|ND3|5574	Insecta	ND3	354	0.2006	0	0.7617
+mito|Insecta|NC_072646.1|ND3|6052	Insecta	ND3	354	0.2147	0	1.3507
+mito|Insecta|NC_065262.1|ND3|5497	Insecta	ND3	354	0.2288	0	0.0320
+mito|Insecta|NC_066172.1|ND3|8796	Insecta	ND3	354	0.2655	0	-0.9282
+mito|Insecta|NC_086600.1|ND3|5514	Insecta	ND3	354	0.2458	0	-0.7956
+mito|Insecta|NC_088084.1|ND3|5530	Insecta	ND3	354	0.2062	0	-1.6903
+mito|Insecta|NC_066803.1|ND3|5996	Insecta	ND3	354	0.2147	0	-1.2526
+mito|Insecta|NC_065263.1|ND3|5614	Insecta	ND3	354	0.1836	0	-1.0830
+mito|Insecta|NC_082454.1|ND3|5603	Insecta	ND3	354	0.2712	0	-0.2819
+mito|Insecta|NC_061216.1|ND3|6547	Insecta	ND3	354	0.2373	0	-0.9696
+mito|Insecta|NC_072285.1|ND3|5804	Insecta	ND3	354	0.2401	0	-0.9474
+mito|Insecta|NC_061245.1|ND3|5569	Insecta	ND3	354	0.1554	0	-1.7690
+mito|Insecta|NC_072681.1|ND3|8960	Insecta	ND3	354	0.1667	0	-2.0463
+mito|Insecta|NC_062327.1|ND3|5422	Insecta	ND3	354	0.1215	0	1.1678
+mito|Insecta|NC_069810.1|ND3|5600	Insecta	ND3	354	0.2712	0	0.6647
+mito|Mollusca|NC_058306.1|ND3|5717	Mollusca	ND3	354	0.4802	0	-0.8705
+mito|Mollusca|NC_070577.1|ND3|15366	Mollusca	ND3	354	0.3249	0	-0.8481
+mito|Mollusca|NC_065027.1|ND3|7325	Mollusca	ND3	354	0.3983	0	-0.1665
+mito|Mollusca|NC_080527.1|ND3|15385	Mollusca	ND3	354	0.2966	0	0.1983
+mito|Mollusca|NC_056377.1|ND3|6029	Mollusca	ND3	354	0.3192	0	3.3183
+mito|Mollusca|NC_080964.1|ND3|14092	Mollusca	ND3	354	0.3588	0	1.2403
+mito|Mollusca|NC_060766.1|ND3|13313	Mollusca	ND3	354	0.3475	0	-0.5625
+mito|Mollusca|NC_048494.1|ND3|10104	Mollusca	ND3	354	0.3531	0	-0.8406
+mito|Mollusca|NC_065646.1|ND3|978	Mollusca	ND3	354	0.2062	0	0.0004
+mito|Mollusca|NC_080963.1|ND3|14014	Mollusca	ND3	354	0.3503	0	1.9921
+mito|Actinopterygii|NC_057241.1|ND3|9641	Actinopterygii	ND3	352	0.4773	0	-0.2031
+mito|Insecta|NC_061538.1|ND3|5483	Insecta	ND3	352	0.2358	0	-0.6391
+mito|Aves|NC_053078.1|ND3|9570	Aves	ND3	351	0.4786	0	-0.6718
+mito|Aves|NC_025613.1|ND3|10782	Aves	ND3	351	0.4530	0	-0.3126
+mito|Aves|NC_011818.1|ND3|14134	Aves	ND3	351	0.4160	0	-0.7974
+mito|Aves|NC_029142.1|ND3|9564	Aves	ND3	351	0.4672	0	-0.4764
+mito|Aves|NC_015613.1|ND3|9554	Aves	ND3	351	0.4872	0	-1.7021
+mito|Aves|NC_028545.1|ND3|9539	Aves	ND3	351	0.4786	0	2.5399
+mito|Aves|NC_036408.1|ND3|9568	Aves	ND3	351	0.4444	0	-1.2656
+mito|Aves|NC_037154.1|ND3|9589	Aves	ND3	351	0.4046	0	-0.2735
+mito|Aves|NC_024048.1|ND3|9550	Aves	ND3	351	0.4729	0	-1.4960
+mito|Aves|NC_028036.1|ND3|9563	Aves	ND3	351	0.4330	0	0.5555
+mito|Actinopterygii|NC_086960.1|ND3|9973	Actinopterygii	ND3	351	0.4986	0	-0.0462
+mito|Insecta|NC_085276.1|nad3|5551	Insecta	NAD3	351	0.2080	0	1.0855
+mito|Insecta|NC_071830.1|ND3|8478	Insecta	ND3	351	0.2821	0	2.7827
+mito|Insecta|NC_038140.1|ND3|5464	Insecta	ND3	351	0.2593	0	1.4673
+mito|Mammalia|NC_002504.1|ND3|9460	Mammalia	ND3	349	0.3897	0	-0.8402
+mito|Actinopterygii|NC_077595.1|ND3|6574	Actinopterygii	ND3	349	0.4527	0	0.7556
+mito|Actinopterygii|NC_083267.1|ND3|9645	Actinopterygii	ND3	349	0.4155	0	2.8957
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 3|9641	Actinopterygii	NADHDEHYDROGENASESUBUNIT3	349	0.4327	0	-0.7517
+mito|Actinopterygii|NC_086572.1|ND3|9657	Actinopterygii	ND3	349	0.4871	0	-2.1647
+mito|Actinopterygii|NC_063818.1|ND3|10077	Actinopterygii	ND3	349	0.4470	0	0.7096
+mito|Actinopterygii|NC_082283.1|ND3|9644	Actinopterygii	ND3	349	0.5014	0	-0.4984
+mito|Actinopterygii|NC_042260.1|ND3|9634	Actinopterygii	ND3	349	0.5072	0	-0.3051
+mito|Actinopterygii|NC_038196.1|ND3|9637	Actinopterygii	ND3	349	0.4728	0	0.9322
+mito|Actinopterygii|NC_063103.1|ND3|9650	Actinopterygii	ND3	349	0.4470	0	0.8894
+mito|Actinopterygii|NC_083071.1|ND3|9660	Actinopterygii	ND3	349	0.4126	0	0.9865
+mito|Actinopterygii|NC_063495.1|ND3|9658	Actinopterygii	ND3	349	0.4728	0	-1.2331
+mito|Actinopterygii|NC_086948.1|ND3|9677	Actinopterygii	ND3	349	0.4900	0	3.6790
+mito|Actinopterygii|NC_037715.1|ND3|9646	Actinopterygii	ND3	349	0.4585	0	-3.9530
+mito|Actinopterygii|NC_064387.1|ND3|9637	Actinopterygii	ND3	349	0.4241	0	2.3154
+mito|Actinopterygii|NC_063891.1|ND3|9632	Actinopterygii	ND3	349	0.3954	0	3.6595
+mito|Actinopterygii|NC_036383.1|ND3|9648	Actinopterygii	ND3	349	0.4556	0	0.0123
+mito|Actinopterygii|NC_031591.1|ND3|9648	Actinopterygii	ND3	349	0.3639	0	1.4531
+mito|Mammalia|NC_040919.1|ND3|9433	Mammalia	ND3	348	0.3707	0	0.2033
+mito|Actinopterygii|NC_072541.1|ND3|9682	Actinopterygii	ND3	349	0.4785	0	1.3695
+mito|Mammalia|NC_046904.1|ND3|9489	Mammalia	ND3	348	0.3966	0	-0.1994
+mito|Mammalia|NC_046931.1|ND3|9472	Mammalia	ND3	348	0.3994	0	-0.0097
+mito|Mammalia|NC_046919.1|ND3|9476	Mammalia	ND3	348	0.4310	0	0.0403
+mito|Mammalia|NC_003321.1|ND3|9520	Mammalia	ND3	348	0.4109	0	0.0470
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 3|9475	Mammalia	NADHDEHYDROGENASESUBUNIT3	348	0.3937	0	0.1411
+mito|Mollusca|NC_039571.1|ND3|4954	Mollusca	ND3	348	0.3276	0	1.6124
+mito|Mollusca|NC_072244.1|ND3|11896	Mollusca	ND3	348	0.2845	0	1.0712
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 3|9503	Mammalia	NADHDEHYDROGENASESUBUNIT3	347	0.3862	0	1.8421
+mito|Mammalia|NC_037174.1|ND3|9487	Mammalia	ND3	347	0.3775	0	0.0321
+mito|Mammalia|NC_029346.1|ND3|9495	Mammalia	ND3	347	0.3458	0	0.7899
+mito|Mammalia|NC_016871.1|ND3|9475	Mammalia	ND3	347	0.3602	0	-1.6074
+mito|Mammalia|NC_002083.1|ND3|9514	Mammalia	ND3	346	0.4335	0	-0.1554
+mito|Mammalia|NC_039686.1|ND3|9463	Mammalia	ND3	346	0.4075	0	-0.1591
+mito|Mammalia|NC_033885.1|ND3|9483	Mammalia	ND3	346	0.4220	0	-0.1463
+mito|Mammalia|NC_002503.2|ND3|9509	Mammalia	ND3	346	0.4422	0	-0.8506
+mito|Mammalia|NC_039444.1|ND3|9468	Mammalia	ND3	346	0.3208	0	-1.5307
+mito|Mammalia|NC_020687.1|ND3|9465	Mammalia	ND3	346	0.4364	0	-4.2565
+mito|Mammalia|NC_020007.2|ND3|9475	Mammalia	ND3	346	0.4364	0	6.0389
+mito|Mammalia|NC_020749.1|ND3|9467	Mammalia	ND3	346	0.3988	0	0.1199
+mito|Mollusca|NC_005840.1|ND3|12331	Mollusca	ND3	327	0.3180	0	-0.0794
+mito|Mollusca|NC_028706.1|ND3|12753	Mollusca	ND3	315	0.3111	0	-0.8545
+mito|Mollusca|NC_024173.1|ND4L|9887	Mollusca	ND4L	303	0.3267	0	1.3476
+mito|Mollusca|NC_047421.1|ND4L|7312	Mollusca	ND4L	300	0.3300	0	2.1542
+mito|Mollusca|NC_060766.1|ND4L|5291	Mollusca	ND4L	300	0.3500	0	-0.7545
+mito|Mammalia|NC_002083.1|ND4L|9925	Mammalia	ND4L	297	0.4242	0	-0.2633
+mito|Mammalia|NC_039686.1|ND4L|9879	Mammalia	ND4L	297	0.3939	0	-1.6041
+mito|Mammalia|NC_033885.1|ND4L|9895	Mammalia	ND4L	297	0.4512	0	2.2008
+mito|Mammalia|NC_040919.1|ND4L|9852	Mammalia	ND4L	297	0.3939	0	-1.1633
+mito|Mammalia|NC_002503.2|ND4L|9925	Mammalia	ND4L	297	0.4377	0	3.6584
+mito|Mammalia|NC_039444.1|ND4L|9885	Mammalia	ND4L	297	0.3300	0	-2.6681
+mito|Mammalia|NC_037848.1|NADH dehydrogenase subunit 4L|9920	Mammalia	NADHDEHYDROGENASESUBUNIT4L	297	0.3973	0	-2.2629
+mito|Mammalia|NC_046904.1|ND4L|9907	Mammalia	ND4L	297	0.3906	0	-1.4824
+mito|Mammalia|NC_020687.1|ND4L|9881	Mammalia	ND4L	297	0.3771	0	0.4226
+mito|Mammalia|NC_037174.1|ND4L|9903	Mammalia	ND4L	297	0.3636	0	-2.5490
+mito|Mammalia|NC_029346.1|ND4L|9912	Mammalia	ND4L	297	0.3468	0	0.3434
+mito|Mammalia|NC_002504.1|ND4L|9878	Mammalia	ND4L	297	0.3838	0	-0.7544
+mito|Mammalia|NC_046931.1|ND4L|9890	Mammalia	ND4L	297	0.3939	0	-0.8776
+mito|Mammalia|NC_046919.1|ND4L|9893	Mammalia	ND4L	297	0.4175	0	0.7714
+mito|Mammalia|NC_020007.2|ND4L|9886	Mammalia	ND4L	297	0.4411	0	-2.4845
+mito|Mammalia|NC_016871.1|ND4L|9891	Mammalia	ND4L	297	0.3367	0	-0.8976
+mito|Mammalia|NC_003321.1|ND4L|9934	Mammalia	ND4L	297	0.3603	0	-0.0242
+mito|Mammalia|NC_020749.1|ND4L|9884	Mammalia	ND4L	297	0.3771	0	0.8305
+mito|Aves|NC_053078.1|ND4L|9993	Aves	ND4L	297	0.5152	0	-0.1447
+mito|Mammalia|NC_036421.1|NADH dehydrogenase subunit 4L|9892	Mammalia	NADHDEHYDROGENASESUBUNIT4L	297	0.3737	0	-0.4553
+mito|Aves|NC_080983.1|ND4L|9917	Aves	ND4L	297	0.4815	0	6.4106
+mito|Aves|NC_045371.1|ND4L|9921	Aves	ND4L	297	0.4680	0	0.9615
+mito|Aves|NC_011818.1|ND4L|14559	Aves	ND4L	297	0.4545	0	0.3882
+mito|Aves|NC_025613.1|ND4L|11205	Aves	ND4L	297	0.4714	0	2.0080
+mito|Aves|NC_015613.1|ND4L|9977	Aves	ND4L	297	0.5017	0	-0.4370
+mito|Aves|NC_029142.1|ND4L|9987	Aves	ND4L	297	0.4781	0	-0.6887
+mito|Aves|NC_034741.1|ND4L|9953	Aves	ND4L	297	0.4242	0	0.5553
+mito|Aves|NC_007007.1|ND4L|9984	Aves	ND4L	297	0.4646	0	-0.1174
+mito|Aves|NC_025318.1|ND4L|11081	Aves	ND4L	297	0.4646	0	0.1120
+mito|Aves|NC_028545.1|ND4L|9962	Aves	ND4L	297	0.4714	0	1.6310
+mito|Aves|NC_041121.1|ND4L|9970	Aves	ND4L	297	0.4848	0	0.6389
+mito|Aves|NC_024619.1|ND4L|10915	Aves	ND4L	297	0.4478	0	-1.0893
+mito|Aves|NC_024069.1|ND4L|9941	Aves	ND4L	297	0.4781	0	0.8619
+mito|Aves|NC_040154.1|ND4L|9925	Aves	ND4L	297	0.4781	0	-0.7616
+mito|Aves|NC_068903.1|ND4L|9920	Aves	ND4L	297	0.4747	0	0.2710
+mito|Aves|NC_036408.1|ND4L|9990	Aves	ND4L	297	0.5017	0	2.9735
+mito|Aves|NC_037154.1|ND4L|10025	Aves	ND4L	297	0.4478	0	0.6601
+mito|Aves|NC_024048.1|ND4L|9973	Aves	ND4L	297	0.4916	0	0.3880
+mito|Aves|NC_028036.1|ND4L|9985	Aves	ND4L	297	0.4646	0	0.7724
+mito|Actinopterygii|NC_077595.1|ND4L|6208	Actinopterygii	ND4L	297	0.5017	0	1.4626
+mito|Actinopterygii|NC_083267.1|ND4L|10063	Actinopterygii	ND4L	297	0.4276	0	2.4194
+mito|Actinopterygii|NC_036672.1|NADH dehydrogenase subunit 4L|10059	Actinopterygii	NADHDEHYDROGENASESUBUNIT4L	297	0.4781	0	-3.6882
+mito|Actinopterygii|NC_057241.1|ND4L|10062	Actinopterygii	ND4L	297	0.5152	0	0.4607
+mito|Actinopterygii|NC_086572.1|ND4L|10075	Actinopterygii	ND4L	297	0.5084	0	3.0197
+mito|Actinopterygii|NC_063818.1|ND4L|10495	Actinopterygii	ND4L	297	0.4882	0	-2.7639
+mito|Actinopterygii|NC_082283.1|ND4L|10062	Actinopterygii	ND4L	297	0.5286	0	0.7622
+mito|Actinopterygii|NC_042260.1|ND4L|10052	Actinopterygii	ND4L	297	0.5253	0	0.6863
+mito|Actinopterygii|NC_063103.1|ND4L|10069	Actinopterygii	ND4L	297	0.4411	0	1.1831
+mito|Actinopterygii|NC_038196.1|ND4L|10055	Actinopterygii	ND4L	297	0.4983	0	-0.2670
+mito|Actinopterygii|NC_063495.1|ND4L|10077	Actinopterygii	ND4L	297	0.5051	0	2.2720
+mito|Actinopterygii|NC_083071.1|ND4L|10078	Actinopterygii	ND4L	297	0.4680	0	-0.7301
+mito|Actinopterygii|NC_037715.1|ND4L|10065	Actinopterygii	ND4L	297	0.4916	0	-0.7617
+mito|Actinopterygii|NC_086948.1|ND4L|10095	Actinopterygii	ND4L	297	0.5354	0	-1.2465
+mito|Actinopterygii|NC_064387.1|ND4L|10056	Actinopterygii	ND4L	297	0.4882	0	-0.1181
+mito|Actinopterygii|NC_063891.1|ND4L|10051	Actinopterygii	ND4L	297	0.3906	0	-0.4625
+mito|Actinopterygii|NC_036383.1|ND4L|10067	Actinopterygii	ND4L	297	0.4613	0	0.8295
+mito|Actinopterygii|NC_086960.1|ND4L|10391	Actinopterygii	ND4L	297	0.4747	0	1.7388
+mito|Actinopterygii|NC_031591.1|ND4L|10067	Actinopterygii	ND4L	297	0.4276	0	0.8510
+mito|Actinopterygii|NC_072541.1|ND4L|10100	Actinopterygii	ND4L	297	0.5017	0	-0.5328
+mito|Insecta|NC_081082.1|ND4L|9502	Insecta	ND4L	297	0.1818	0	2.6787
+mito|Insecta|NC_072285.1|ND4L|9713	Insecta	ND4L	297	0.1818	0	-0.8766
+mito|Insecta|NC_061245.1|ND4L|9486	Insecta	ND4L	297	0.1549	0	1.9037
+mito|Mollusca|NC_058306.1|ND4L|3546	Mollusca	ND4L	297	0.4377	0	0.9809
+mito|Mollusca|NC_070577.1|ND4L|8942	Mollusca	ND4L	297	0.3333	0	-0.1514
+mito|Mollusca|NC_080527.1|ND4L|9704	Mollusca	ND4L	297	0.2896	0	3.2544
+mito|Mollusca|NC_080964.1|ND4L|9216	Mollusca	ND4L	297	0.3232	0	-1.1339
+mito|Mollusca|NC_065646.1|ND4L|9264	Mollusca	ND4L	297	0.2155	0	-0.5424
+mito|Mollusca|NC_045906.1|ND4L|12289	Mollusca	ND4L	297	0.2896	0	-4.1051
+mito|Mollusca|NC_080963.1|ND4L|9191	Mollusca	ND4L	297	0.3401	0	-1.5984
+mito|Insecta|NC_072646.1|ND4L|10310	Insecta	ND4L	294	0.1701	0	1.6089
+mito|Insecta|NC_085276.1|nad4l|9419	Insecta	NAD4L	294	0.1497	0	-0.0658
+mito|Insecta|NC_066803.1|ND4L|10120	Insecta	ND4L	294	0.1735	0	-0.3016
+mito|Insecta|NC_065263.1|ND4L|9483	Insecta	ND4L	294	0.1497	0	-0.4371
+mito|Insecta|NC_062327.1|ND4L|9441	Insecta	ND4L	294	0.1224	0	-0.4287
+mito|Insecta|NC_086600.1|ND4L|9419	Insecta	ND4L	291	0.2268	0	-1.5918
+mito|Insecta|NC_088084.1|ND4L|9429	Insecta	ND4L	291	0.1821	0	0.0201
+mito|Insecta|NC_065262.1|ND4L|9347	Insecta	ND4L	288	0.2014	0	-0.5093
+mito|Insecta|NC_072681.1|ND4L|5138	Insecta	ND4L	291	0.1409	0	1.1363
+mito|Insecta|NC_061216.1|ND4L|10400	Insecta	ND4L	288	0.2153	0	-1.3734
+mito|Insecta|NC_038140.1|ND4L|9100	Insecta	ND4L	288	0.2396	0	-1.8302
+mito|Insecta|NC_070257.1|ND4L|9372	Insecta	ND4L	285	0.1509	0	-2.1460
+mito|Insecta|NC_061538.1|ND4L|9355	Insecta	ND4L	285	0.2070	0	-2.7802
+mito|Mollusca|NC_016665.1|ND4L|12734	Mollusca	ND4L	285	0.3544	0	0.8933
+mito|Mollusca|NC_048494.1|ND4L|5898	Mollusca	ND4L	285	0.3579	0	-0.3357
+mito|Mollusca|NC_005840.1|ND4L|6857	Mollusca	ND4L	280	0.2929	0	0.7075
+mito|Insecta|NC_082454.1|ND4L|9515	Insecta	ND4L	282	0.2340	0	0.1321
+mito|Mollusca|NC_026558.1|ND4L|3056	Mollusca	ND4L	279	0.3262	0	0.2185
+mito|Insecta|NC_069810.1|ND4L|9510	Insecta	ND4L	279	0.2294	0	0.3319
+mito|Insecta|NC_066172.1|ND4L|5071	Insecta	ND4L	273	0.2601	0	-1.2830
+mito|Mollusca|NC_033537.1|NADH dehydrogenase subunit 4L|11976	Mollusca	NADHDEHYDROGENASESUBUNIT4L	277	0.3610	0	-0.0215
+mito|Mollusca|NC_039571.1|ND4L|4425	Mollusca	ND4L	273	0.3626	0	-0.3546
+mito|Insecta|NC_071830.1|ND4L|13398	Insecta	ND4L	267	0.2509	0	-0.9936
+mito|Mollusca|NC_056377.1|ND4L|4646	Mollusca	ND4L	267	0.2884	0	-2.7938
+mito|Mollusca|NC_072244.1|ND4L|9279	Mollusca	ND4L	249	0.2771	0	0.2699
+mito|Mollusca|NC_028706.1|ND4L|5225	Mollusca	ND4L	237	0.3502	0	0.2917
+mito|Mollusca|NC_065027.1|ND4L|8986	Mollusca	ND4L	228	0.4254	0	-1.2739
+mito|Mammalia|NC_003321.1|ATP8|7823	Mammalia	ATP8	210	0.4095	0	1.4746
+mito|Mammalia|NC_002083.1|ATP8|7821	Mammalia	ATP8	207	0.4638	0	1.0591
+mito|Mammalia|NC_033885.1|ATP8|7790	Mammalia	ATP8	207	0.4396	0	-1.0580
+mito|Mammalia|NC_020007.2|ATP8|7782	Mammalia	ATP8	207	0.4203	0	0.1636
+mito|Mammalia|NC_040919.1|ATP8|7741	Mammalia	ATP8	204	0.3333	0	2.5279
+mito|Mammalia|NC_046904.1|ATP8|7796	Mammalia	ATP8	204	0.3529	0	1.9177
+mito|Mammalia|NC_037174.1|ATP8|7792	Mammalia	ATP8	204	0.2941	0	-1.0522
+mito|Mammalia|NC_029346.1|ATP8|7801	Mammalia	ATP8	204	0.2892	0	0.3340
+mito|Mammalia|NC_002504.1|ATP8|7768	Mammalia	ATP8	204	0.3431	0	-0.3934
+mito|Mammalia|NC_046931.1|ATP8|7779	Mammalia	ATP8	204	0.2941	0	-0.1918
+mito|Mammalia|NC_046919.1|ATP8|7782	Mammalia	ATP8	204	0.3186	0	-2.7101
+mito|Mammalia|NC_016871.1|ATP8|7781	Mammalia	ATP8	204	0.2990	0	-2.2218
+mito|Mammalia|NC_036421.1|ATP synthase F0 subunit 8|7779	Mammalia	ATPSYNTHASEF0SUBUNIT8	204	0.3088	0	-0.6007
+mito|Mammalia|NC_039686.1|ATP8|7769	Mammalia	ATP8	201	0.3234	0	1.0848
+mito|Mammalia|NC_020687.1|ATP8|7771	Mammalia	ATP8	201	0.3184	0	0.4527
+mito|Mammalia|NC_020749.1|ATP8|7773	Mammalia	ATP8	201	0.3184	0	-0.4727
+mito|Mammalia|NC_002503.2|ATP8|7814	Mammalia	ATP8	192	0.3802	0	1.3913
+mito|Mammalia|NC_039444.1|ATP8|7774	Mammalia	ATP8	192	0.3125	0	0.5976
+mito|Mammalia|NC_037848.1|ATP synthase F0 subunit 8|7808	Mammalia	ATPSYNTHASEF0SUBUNIT8	192	0.3698	0	0.6580
+mito|Insecta|NC_072646.1|ATP8|4279	Insecta	ATP8	174	0.1149	0	-1.2019
+mito|Aves|NC_053078.1|ATP8|7870	Aves	ATP8	168	0.4524	0	1.9551
+mito|Aves|NC_045371.1|ATP8|7805	Aves	ATP8	168	0.4226	0	-1.3548
+mito|Aves|NC_080983.1|ATP8|7803	Aves	ATP8	168	0.3929	0	3.5685
+mito|Aves|NC_025613.1|ATP8|9079	Aves	ATP8	168	0.4405	0	2.3539
+mito|Aves|NC_011818.1|ATP8|12440	Aves	ATP8	168	0.4286	0	3.1547
+mito|Aves|NC_029142.1|ATP8|7864	Aves	ATP8	168	0.4226	0	0.4724
+mito|Aves|NC_015613.1|ATP8|7853	Aves	ATP8	168	0.4286	0	2.5806
+mito|Aves|NC_007007.1|ATP8|7864	Aves	ATP8	168	0.4821	0	0.1646
+mito|Aves|NC_034741.1|ATP8|7832	Aves	ATP8	168	0.3869	0	-0.1325
+mito|Aves|NC_028545.1|ATP8|7845	Aves	ATP8	168	0.4762	0	1.7987
+mito|Aves|NC_041121.1|ATP8|7852	Aves	ATP8	168	0.4345	0	3.3718
+mito|Aves|NC_040154.1|ATP8|7811	Aves	ATP8	168	0.3988	0	4.9857
+mito|Aves|NC_024069.1|ATP8|7822	Aves	ATP8	168	0.4167	0	-0.5626
+mito|Aves|NC_068903.1|ATP8|7804	Aves	ATP8	168	0.4464	0	0.3137
+mito|Aves|NC_036408.1|ATP8|7868	Aves	ATP8	168	0.4405	0	1.6391
+mito|Aves|NC_037154.1|ATP8|7881	Aves	ATP8	168	0.4107	0	-2.5751
+mito|Aves|NC_024048.1|ATP8|7849	Aves	ATP8	168	0.4167	0	-0.6283
+mito|Aves|NC_028036.1|ATP8|7863	Aves	ATP8	168	0.3988	0	2.1718
+mito|Actinopterygii|NC_077595.1|ATP8|8451	Actinopterygii	ATP8	168	0.4464	0	-1.4389
+mito|Actinopterygii|NC_036672.1|ATP synthase F0 subunit 8|7943	Actinopterygii	ATPSYNTHASEF0SUBUNIT8	168	0.3869	0	-0.8870
+mito|Actinopterygii|NC_057241.1|ATP8|7942	Actinopterygii	ATP8	168	0.4702	0	1.2776
+mito|Actinopterygii|NC_086572.1|ATP8|7959	Actinopterygii	ATP8	168	0.4345	0	0.6042
+mito|Actinopterygii|NC_063818.1|ATP8|7948	Actinopterygii	ATP8	168	0.4286	0	-0.5645
+mito|Actinopterygii|NC_082283.1|ATP8|7945	Actinopterygii	ATP8	168	0.4881	0	1.4420
+mito|Actinopterygii|NC_042260.1|ATP8|7938	Actinopterygii	ATP8	168	0.4940	0	-0.3641
+mito|Actinopterygii|NC_063103.1|ATP8|7952	Actinopterygii	ATP8	168	0.3750	0	-1.8450
+mito|Actinopterygii|NC_038196.1|ATP8|7938	Actinopterygii	ATP8	168	0.4286	0	-1.6093
+mito|Actinopterygii|NC_083071.1|ATP8|7961	Actinopterygii	ATP8	168	0.4107	0	-0.3730
+mito|Actinopterygii|NC_063495.1|ATP8|7961	Actinopterygii	ATP8	168	0.4345	0	3.3304
+mito|Actinopterygii|NC_037715.1|ATP8|7948	Actinopterygii	ATP8	168	0.4524	0	-0.0935
+mito|Actinopterygii|NC_086948.1|ATP8|7980	Actinopterygii	ATP8	168	0.4643	0	-2.2241
+mito|Actinopterygii|NC_064387.1|ATP8|7939	Actinopterygii	ATP8	168	0.4345	0	0.3248
+mito|Actinopterygii|NC_086960.1|ATP8|8276	Actinopterygii	ATP8	168	0.4524	0	5.9219
+mito|Actinopterygii|NC_072541.1|ATP8|7985	Actinopterygii	ATP8	168	0.4524	0	-0.2953
+mito|Mollusca|NC_033537.1|ATP synthase F0 subunit 8|14998	Mollusca	ATPSYNTHASEF0SUBUNIT8	168	0.3036	0	-1.5730
+mito|Aves|NC_025318.1|ATP8|8967	Aves	ATP8	165	0.4121	0	1.5294
+mito|Aves|NC_024619.1|ATP8|8798	Aves	ATP8	165	0.4303	0	-1.1187
+mito|Actinopterygii|NC_083267.1|ATP8|7948	Actinopterygii	ATP8	165	0.4182	0	0.5946
+mito|Actinopterygii|NC_063891.1|ATP8|7938	Actinopterygii	ATP8	165	0.3394	0	0.1310
+mito|Actinopterygii|NC_036383.1|ATP8|7951	Actinopterygii	ATP8	165	0.3576	0	-1.6182
+mito|Actinopterygii|NC_031591.1|ATP8|7950	Actinopterygii	ATP8	165	0.3758	0	-0.6175
+mito|Insecta|NC_066803.1|ATP8|4238	Insecta	ATP8	165	0.2121	0	1.8329
+mito|Mollusca|NC_060766.1|ATP8|9530	Mollusca	ATP8	165	0.3576	0	-1.2349
+mito|Insecta|NC_081082.1|ATP8|3875	Insecta	ATP8	162	0.1543	0	-0.7588
+mito|Insecta|NC_085276.1|atp8|3877	Insecta	ATP8	162	0.0864	0	-0.2509
+mito|Insecta|NC_086600.1|ATP8|3822	Insecta	ATP8	162	0.1852	0	0.5371
+mito|Insecta|NC_088084.1|ATP8|3845	Insecta	ATP8	162	0.1790	0	-0.7061
+mito|Insecta|NC_072285.1|ATP8|4108	Insecta	ATP8	162	0.2346	0	-0.5046
+mito|Mollusca|NC_058306.1|ATP8|43	Mollusca	ATP8	162	0.4444	0	0.7295
+mito|Mollusca|NC_080964.1|ATP8|2459	Mollusca	ATP8	162	0.2716	0	-0.1357
+mito|Mollusca|NC_080963.1|ATP8|2428	Mollusca	ATP8	162	0.2593	0	0.5060
+mito|Insecta|NC_070257.1|ATP8|3832	Insecta	ATP8	159	0.1132	0	-0.9460
+mito|Insecta|NC_061538.1|ATP8|3793	Insecta	ATP8	159	0.1447	0	-0.7402
+mito|Insecta|NC_065263.1|ATP8|3924	Insecta	ATP8	159	0.0755	0	-0.9479
+mito|Insecta|NC_082454.1|ATP8|3923	Insecta	ATP8	159	0.2201	0	0.0983
+mito|Insecta|NC_061245.1|ATP8|3878	Insecta	ATP8	159	0.0629	0	-0.5304
+mito|Insecta|NC_072681.1|ATP8|10843	Insecta	ATP8	159	0.0692	0	0.2112
+mito|Insecta|NC_062327.1|ATP8|3781	Insecta	ATP8	159	0.1006	0	-0.7495
+mito|Mollusca|NC_024173.1|ATP8|14112	Mollusca	ATP8	159	0.2075	0	-0.0222
+mito|Mollusca|NC_070577.1|ATP8|2316	Mollusca	ATP8	159	0.2893	0	2.3718
+mito|Mollusca|NC_080527.1|ATP8|2380	Mollusca	ATP8	159	0.2201	0	0.2544
+mito|Mollusca|NC_047421.1|ATP8|2297	Mollusca	ATP8	159	0.2453	0	1.9230
+mito|Mollusca|NC_045906.1|ATP8|5536	Mollusca	ATP8	159	0.2453	0	0.4897
+mito|Insecta|NC_065262.1|ATP8|3823	Insecta	ATP8	156	0.1538	0	-1.0590
+mito|Insecta|NC_066172.1|ATP8|10661	Insecta	ATP8	156	0.2500	0	-1.7307
+mito|Insecta|NC_061216.1|ATP8|4871	Insecta	ATP8	156	0.1346	0	-2.6773
+mito|Insecta|NC_069810.1|ATP8|3909	Insecta	ATP8	156	0.2115	0	-0.4433
+mito|Mollusca|NC_065646.1|ATP8|4699	Mollusca	ATP8	156	0.1667	0	-0.4787
+mito|Insecta|NC_071830.1|ATP8|10831	Insecta	ATP8	153	0.2680	0	1.8237
+mito|Insecta|NC_038140.1|ATP8|3802	Insecta	ATP8	153	0.2157	0	-0.0438
+mito|Mollusca|NC_048494.1|ATP8|8385	Mollusca	ATP8	151	0.3907	0	0.8543

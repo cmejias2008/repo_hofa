@@ -1,0 +1,5 @@
+# Sólo para los notebooks de etapa_anterior/ (agosto a noviembre de 2026).
+# Van aparte porque fijan una versión exacta del paquete hofa.
+-r requirements.txt
+hofa==0.1.1          # https://hofa.es
+biopython>=1.81      # 04 a 06: bajan el genoma mitocondrial humano desde NCBI

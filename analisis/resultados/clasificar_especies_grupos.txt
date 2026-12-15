@@ -1,0 +1,27 @@
+Duplicados y grupos de semejanza en la muestra de 300 genomas (10 especies x 30).
+
+(a) Duplicados por rotación o complementaria inversa (no detectados antes): 0
+    Grupos de semejanza (fragmentos de 15 letras, Jaccard >= 0.85) por especie:
+      Circovirus canine      24 grupos; tamaños [5, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus duck        15 grupos; tamaños [15, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus goose       28 grupos; tamaños [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus parrot      29 grupos; tamaños [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus pigeon      23 grupos; tamaños [4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus porcine1    13 grupos; tamaños [16, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus porcine2    17 grupos; tamaños [8, 5, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus porcine3    15 grupos; tamaños [15, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      Circovirus porcine4    10 grupos; tamaños [16, 6, 1, 1, 1, 1, 1, 1, 1, 1]
+      Cyclovirus foca        19 grupos; tamaños [8, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+(b) Promedio más cercano: separación al azar dentro de cada especie (como clasificar_especies.py) frente a separación por
+    grupos de semejanza. Acierto medio por especie, 20 separaciones; azar 0,10.
+    características                      al azar   por grupos
+    largo                                0.784    0.798
+    proporciones de letras               0.989    0.987
+    largo + proporciones                 0.991    0.990
+    pares de letras                      0.996    0.998
+    Normas: sólo U2                      0.958    0.958
+    Normas: sólo U3                      0.987    0.982
+    Normas: U2 + U3                      0.982    0.976
+    Normas con letras barajadas          0.987    0.983
+    U3 sin largo ni proporciones (7)     0.639    0.584

@@ -1,0 +1,11 @@
+# Notebooks de la raíz (01 a 04 y el de la presentación) y scripts de analisis/.
+# Versiones mínimas; entre paréntesis, con las que se corrieron los resultados.
+numpy>=1.24          # 2.5.3
+scipy>=1.10          # 1.18.1
+matplotlib>=3.7      # 3.11.2
+scikit-learn>=1.3    # 1.9.1
+pandas>=2.0
+openpyxl>=3.1        # lee el suplemento de Term-seq (.xlsx)
+psutil>=5.9          # herramientas/vigilar.py, atlas_descomponer.py, u3_espejo.py
+h5py>=3.8
+jupyterlab>=4.0

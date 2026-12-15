@@ -1,0 +1,111 @@
+[20:51:45] 54 secuencias de prueba
+[20:52:40] 10/54
+[20:53:56] 20/54
+[20:55:05] 30/54
+[20:55:51] 40/54
+[20:56:49] 50/54
+Validación de mapa_cerca_lejos.py con estructura plantada.
+
+== (a) tercera letra correlacionada, purina-pirimidina: 8 secuencias
+   Cerca y lejos (azar 0.05):
+      cerca <=150 exceso   -0.022e-6  z mediano  -0.21  supera a los 19 M2 en 0.12  (bajo todos: 0.12)  desviación de controles 0.176e-6
+      lejos      exceso   -0.777e-6  z mediano  -0.12  supera a los 19 M2 en 0.00  (bajo todos: 0.25)  desviación de controles 1.328e-6
+      completa   exceso   -0.799e-6  z mediano  -0.23  supera a los 19 M2 en 0.00  (bajo todos: 0.25)  desviación de controles 1.429e-6
+   Por alcance w (ambos saltos <= w):
+      w               10      25      50     100     150
+      supera        0.00    0.00    0.00    0.12    0.12
+      z mediano    -0.11   -0.33   -0.26   -0.67   -0.21
+      Bandas calificadas: ninguna.
+      Lejos califica: no.
+   Filas (saltos <= 150): genomas con una fila sobre el máximo de sus controles 0.00 (azar ~0.05). Repetidas en >= 5 genomas: ninguna.
+      Filas con mayor z medio (descriptivo): h=135 (+1.2), h=109 (+1.0), h=141 (+1.0), h=120 (+0.9), h=89 (+0.9), h=22 (+0.9), h=143 (+0.9), h=83 (+0.8)
+      Casillas con saltos <= 30 con mayor z medio (descriptivo): (6,14) +2.6, (6,27) +2.5, (2,21) +2.4, (9,18) +2.2, (18,27) +2.0, (22,27) +1.9, (15,18) +1.8, (8,13) +1.7
+   Explican: -.
+
+== (a) tercera letra correlacionada, RY: 8 secuencias
+   Cerca y lejos (azar 0.05):
+      cerca <=150 exceso   +0.448e-6  z mediano  +2.05  supera a los 19 M2 en 0.50  (bajo todos: 0.00)  desviación de controles 0.243e-6
+      lejos      exceso   +5.231e-6  z mediano  +2.88  supera a los 19 M2 en 0.75  (bajo todos: 0.00)  desviación de controles 1.931e-6
+      completa   exceso   +5.679e-6  z mediano  +3.04  supera a los 19 M2 en 0.75  (bajo todos: 0.00)  desviación de controles 2.007e-6
+   Por alcance w (ambos saltos <= w):
+      w               10      25      50     100     150
+      supera        0.88    0.75    0.75    0.75    0.50
+      z mediano     3.40    3.04    2.59    3.21    2.05
+      Bandas calificadas: [10, 25, 50, 100, 150].
+      Lejos califica: sí.
+   Escalera en las bandas calificadas: % del exceso sobre M2 que conserva cada control (>= 75 explica).
+          w      B     M3     M4     M5      R      C      S      P
+         10     -5     84     87     92      2      2     23     80
+         25    -13     90     95     94     -1     -4      2     98
+         50     -3     83     89     92     -5     -9     -2     90
+        100     -2     87     86     85      4     -7     -3     97
+        150     -4    121    130    131     -2    -17    -34    145
+   Saltos módulo 3 con w = 150: % del exceso (fracción sobre sus M2).
+      h1 mod 3 = 0:     64 (0.88)      16 (0.38)       8 (0.25)
+      h1 mod 3 = 1:     16 (0.38)       9 (0.00)      -5 (0.00)
+      h1 mod 3 = 2:      8 (0.25)      -5 (0.00)     -12 (0.00)
+   Filas (saltos <= 150): genomas con una fila sobre el máximo de sus controles 1.00 (azar ~0.05). Repetidas en >= 5 genomas: h=3 (8).
+      Filas con mayor z medio (descriptivo): h=3 (+22.5), h=39 (+1.7), h=90 (+1.6), h=60 (+1.5), h=121 (+1.5), h=139 (+1.4), h=150 (+1.2), h=67 (+1.2)
+      Casillas con saltos <= 30 con mayor z medio (descriptivo): (3,9) +12.7, (3,28) +8.8, (3,26) +7.4, (3,6) +6.7, (3,22) +6.1, (3,3) +5.9, (3,15) +5.7, (3,12) +5.3
+   Explican: {10: ['M3', 'M4'], 25: ['M3', 'M4'], 50: ['M3', 'M4'], 100: ['M3', 'M4'], 150: ['M3', 'M4']}.
+
+== (b) 5 copias en tándem de 40 letras entre genes, A: 8 secuencias
+   Cerca y lejos (azar 0.05):
+      cerca <=150 exceso   +2.055e-6  z mediano +10.77  supera a los 19 M2 en 1.00  (bajo todos: 0.00)  desviación de controles 0.184e-6
+      lejos      exceso   -0.051e-6  z mediano  -0.09  supera a los 19 M2 en 0.12  (bajo todos: 0.12)  desviación de controles 1.503e-6
+      completa   exceso   +2.004e-6  z mediano  +1.48  supera a los 19 M2 en 0.38  (bajo todos: 0.00)  desviación de controles 1.582e-6
+   Por alcance w (ambos saltos <= w):
+      w               10      25      50     100     150
+      supera        0.25    0.88    1.00    1.00    1.00
+      z mediano     1.17    4.20   17.97   14.05   10.77
+      Bandas calificadas: [25, 50, 100, 150].
+      Lejos califica: no.
+   Escalera en las bandas calificadas: % del exceso sobre M2 que conserva cada control (>= 75 explica).
+          w      B     M3     M4     M5      R      C      S      P
+         25     -3      0      5     10      6     99     99    106
+         50      1     -0      2      3      1    100    100    102
+        100      2      1      1      2      2    100    101    103
+        150      2      1      0      3      1    101    104    107
+   Saltos módulo 3 con w = 150: % del exceso (fracción sobre sus M2).
+      h1 mod 3 = 0:      6 (0.50)      11 (0.88)       8 (0.62)
+      h1 mod 3 = 1:     11 (0.88)      18 (1.00)      14 (1.00)
+      h1 mod 3 = 2:      8 (0.62)      14 (1.00)       9 (0.62)
+   Filas (saltos <= 150): genomas con una fila sobre el máximo de sus controles 1.00 (azar ~0.05). Repetidas en >= 5 genomas: h=40 (8), h=80 (8).
+      Filas con mayor z medio (descriptivo): h=40 (+47.8), h=80 (+23.5), h=8 (+5.8), h=120 (+5.0), h=32 (+4.2), h=20 (+3.8), h=4 (+3.7), h=27 (+3.6)
+      Casillas con saltos <= 30 con mayor z medio (descriptivo): (8,12) +7.9, (20,20) +4.1, (1,30) +3.0, (8,23) +3.0, (11,17) +2.4, (16,24) +2.4, (16,18) +2.4, (2,15) +2.3
+   Explican: {25: ['C'], 50: ['C'], 100: ['C'], 150: ['C']}.
+
+== (c) sin estructura, purina-pirimidina: 15 secuencias
+   Cerca y lejos (azar 0.05):
+      cerca <=150 exceso   +0.001e-6  z mediano  -0.13  supera a los 19 M2 en 0.00  (bajo todos: 0.00)  desviación de controles 0.178e-6
+      lejos      exceso   -0.454e-6  z mediano  -0.22  supera a los 19 M2 en 0.00  (bajo todos: 0.07)  desviación de controles 1.608e-6
+      completa   exceso   -0.453e-6  z mediano  -0.18  supera a los 19 M2 en 0.00  (bajo todos: 0.07)  desviación de controles 1.648e-6
+   Por alcance w (ambos saltos <= w):
+      w               10      25      50     100     150
+      supera        0.20    0.07    0.00    0.13    0.00
+      z mediano     0.33    0.11   -0.32    0.12   -0.13
+      Bandas calificadas: ninguna.
+      Lejos califica: no.
+   Filas (saltos <= 150): genomas con una fila sobre el máximo de sus controles 0.13 (azar ~0.05). Repetidas en >= 5 genomas: ninguna.
+      Filas con mayor z medio (descriptivo): h=8 (+0.8), h=68 (+0.7), h=99 (+0.6), h=80 (+0.5), h=76 (+0.5), h=25 (+0.5), h=58 (+0.5), h=136 (+0.5)
+      Casillas con saltos <= 30 con mayor z medio (descriptivo): (3,5) +1.1, (21,23) +1.1, (3,28) +1.0, (1,9) +1.0, (16,17) +1.0, (24,29) +1.0, (17,24) +0.9, (8,25) +0.9
+   Explican: -.
+
+== (c) sin estructura, RY: 15 secuencias
+   Cerca y lejos (azar 0.05):
+      cerca <=150 exceso   -0.113e-6  z mediano  -0.48  supera a los 19 M2 en 0.00  (bajo todos: 0.07)  desviación de controles 0.247e-6
+      lejos      exceso   +0.204e-6  z mediano  -0.10  supera a los 19 M2 en 0.07  (bajo todos: 0.00)  desviación de controles 2.137e-6
+      completa   exceso   +0.091e-6  z mediano  -0.16  supera a los 19 M2 en 0.00  (bajo todos: 0.00)  desviación de controles 2.171e-6
+   Por alcance w (ambos saltos <= w):
+      w               10      25      50     100     150
+      supera        0.00    0.00    0.07    0.00    0.00
+      z mediano    -0.10    0.05   -0.30   -0.61   -0.48
+      Bandas calificadas: ninguna.
+      Lejos califica: no.
+   Filas (saltos <= 150): genomas con una fila sobre el máximo de sus controles 0.07 (azar ~0.05). Repetidas en >= 5 genomas: ninguna.
+      Filas con mayor z medio (descriptivo): h=117 (+0.7), h=116 (+0.6), h=108 (+0.6), h=77 (+0.5), h=149 (+0.5), h=106 (+0.5), h=70 (+0.5), h=54 (+0.5)
+      Casillas con saltos <= 30 con mayor z medio (descriptivo): (13,18) +1.7, (9,22) +1.7, (7,8) +1.4, (5,14) +1.3, (22,30) +1.3, (27,28) +1.3, (2,26) +1.2, (20,21) +1.2
+   Explican: -.
+
+[20:57:12] listo en 5.5 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.7 GB

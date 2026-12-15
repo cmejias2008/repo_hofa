@@ -1,0 +1,49 @@
+¿Qué detecta la capa de orden de U^3? Casos donde supera a los controles que conservan tripletes (Markov 2).
+
+(a) Dónde: enriquecimiento del exceso sobre Markov 2 = (fracción del exceso en la zona) / (fracción del genoma).
+    1 = el exceso se reparte como el largo; >1 = se concentra ahí. Suma sobre los genomas del caso.
+    caso                                gen Rep      gen Cap dos genes su     otro gen  entre genes  marcos>=2  marcos=1  repetido
+    duck A                                 0.63         0.87         0.76            -         2.21       0.74      2.14      2.09
+                                            36%          39%           8%           0%          17%        81%       10%       14%   (fracción del genoma)
+    duck G                                 0.80         0.79         0.33            -         2.24       0.69      2.24      2.79
+                                            36%          39%           8%           0%          17%        81%       10%       14%   (fracción del genoma)
+    goose T                                0.98         1.00         0.92            -         1.17       1.10      0.85      1.16
+                                            34%          40%          16%           0%          11%        55%       41%        9%   (fracción del genoma)
+    PCV1 G                                 0.07         2.94            -            -        -1.22       0.95       nan      2.77
+                                            53%          37%           0%           0%          10%        98%        0%       10%   (fracción del genoma)
+    PCV1 purina-pirimidina                 1.43         0.20            -            -         1.67       0.96       nan      0.42
+                                            53%          37%           0%           0%          10%        98%        0%       10%   (fracción del genoma)
+    PCV2 purina-pirimidina                 1.12         1.09         1.17            -        -0.52       1.01      1.07      0.41
+                                            51%          40%           2%           0%           7%        70%       29%        9%   (fracción del genoma)
+    PCV3 A                                 1.41         1.27            -            -         0.01       0.99     12.08      0.79
+                                            42%          32%           0%           0%          26%       100%        0%       10%   (fracción del genoma)
+    PCV3 T                                 1.50         0.81            -            -         0.43       0.97     11.80      0.36
+                                            42%          32%           0%           0%          26%       100%        0%       10%   (fracción del genoma)
+    PCV4 G                                 0.70         1.41            -            -         0.89       0.89      1.23      0.88
+                                            50%          39%           0%           0%          11%        66%       34%        7%   (fracción del genoma)
+
+(b) A qué distancias: fracción de genomas cuya U3 sin cubos degenerados con pasos <= w supera a sus 4 controles de
+    Markov 2 (azar 0,20). La última columna es el genoma completo (todos los pasos).
+    caso                              w=10    w=25    w=50   w=100   w=150  completo
+    duck A                            0.13    0.13    0.87    1.00    0.53      0.60
+    duck G                            0.47    0.13    1.00    1.00    1.00      0.60
+    goose T                           0.40    0.33    0.27    0.27    0.07      0.60
+    PCV1 G                            0.77    0.69    0.92    0.77    0.62      0.54
+    PCV1 purina-pirimidina            0.46    0.08    0.46    0.08    0.00      0.62
+    PCV2 purina-pirimidina            0.93    0.47    0.73    0.40    0.27      0.73
+    PCV3 A                            0.27    0.73    0.73    0.67    0.20      0.67
+    PCV3 T                            0.00    0.07    0.53    0.80    0.80      0.53
+    PCV4 G                            0.10    0.60    0.00    0.30    0.00      0.80
+
+(c) Sinónimos: fracción de genomas cuya capa real supera a sus 4 versiones con sinónimos barajados en Rep y Cap
+    (azar 0,20), y cuánto del exceso sobre Markov 2 queda en las versiones barajadas.
+    caso                            real > sinónimos   exceso que conservan los barajados
+    duck A                                      0.47                                  31%
+    duck G                                      0.40                                  62%
+    goose T                                     0.53                                  39%
+    PCV1 G                                      0.15                                 -28%
+    PCV1 purina-pirimidina                      0.38                                   5%
+    PCV2 purina-pirimidina                      0.40                                   2%
+    PCV3 A                                      0.13                                  63%
+    PCV3 T                                      0.80                                -108%
+    PCV4 G                                      0.60                                  37%

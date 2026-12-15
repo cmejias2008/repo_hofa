@@ -1,0 +1,89 @@
+[01:03:48] validación 40/176
+[01:04:51] validación 80/176
+[01:05:50] validación 120/176
+[01:06:48] validación 160/176
+Tripletes, marco de lectura y lo que queda en lo que U^3 ve de cerca. 88 especies con Rep y Cap anotados en marco (criterios en el encabezado de mapa_marco.py).
+Columnas: % del exceso sobre M2 que conserva cada versión.
+
+VALIDACIÓN
+   (a) Sólo marco, tratado como real, señal C:
+   medida            especies sobre M2           B       Marco  sobre Marco   lectura
+   fila 3                  5/88 (az 4.4)         79%       -295%         9/88   no lo explica
+   diagonal 3              6/88 (az 4.4)         10%        244%         5/88   el marco lo explica
+   múltiplos de 3         10/88 (az 4.4)        -14%        235%         5/88   el marco lo explica
+   cerca(25)               4/88 (az 4.4)       -393%        783%         3/88   el marco lo explica
+   cerca(100)              6/88 (az 4.4)        -87%        142%         8/88   el marco lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      fila 3           tripletes  -384 %   marco -1429 %   resto  1913 %
+      diagonal 3       tripletes   -11 %   marco   272 %   resto  -161 %
+      múltiplos de 3   tripletes    12 %   marco   206 %   resto  -119 %
+      cerca(25)        tripletes    80 %   marco   159 %   resto  -139 %
+      cerca(100)       tripletes    46 %   marco    76 %   resto   -23 %
+   (b) Marco más patrón plantado en la casilla (3,7), señal C:
+   medida            especies sobre M2           B       Marco  sobre Marco   lectura
+   casilla (3,7)          88/88 (az 4.4)         -0%          0%        88/88   no lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      casilla (3,7)    tripletes     0 %   marco     0 %   resto   100 %
+
+[01:08:20] reales 20/176
+[01:09:32] reales 40/176
+[01:10:41] reales 60/176
+[01:11:49] reales 80/176
+[01:13:26] reales 100/176
+[01:15:09] reales 120/176
+[01:17:05] reales 140/176
+[01:18:34] reales 160/176
+Tripletes, marco de lectura y lo que queda en lo que U^3 ve de cerca. 88 especies con Rep y Cap anotados en marco (criterios en el encabezado de mapa_marco.py).
+Columnas: % del exceso sobre M2 que conserva cada versión.
+
+VALIDACIÓN
+   (a) Sólo marco, tratado como real, señal C:
+   medida            especies sobre M2           B       Marco  sobre Marco   lectura
+   fila 3                  5/88 (az 4.4)         79%       -295%         9/88   no lo explica
+   diagonal 3              6/88 (az 4.4)         10%        244%         5/88   el marco lo explica
+   múltiplos de 3         10/88 (az 4.4)        -14%        235%         5/88   el marco lo explica
+   cerca(25)               4/88 (az 4.4)       -393%        783%         3/88   el marco lo explica
+   cerca(100)              6/88 (az 4.4)        -87%        142%         8/88   el marco lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      fila 3           tripletes  -384 %   marco -1429 %   resto  1913 %
+      diagonal 3       tripletes   -11 %   marco   272 %   resto  -161 %
+      múltiplos de 3   tripletes    12 %   marco   206 %   resto  -119 %
+      cerca(25)        tripletes    80 %   marco   159 %   resto  -139 %
+      cerca(100)       tripletes    46 %   marco    76 %   resto   -23 %
+   (b) Marco más patrón plantado en la casilla (3,7), señal C:
+   medida            especies sobre M2           B       Marco  sobre Marco   lectura
+   casilla (3,7)          88/88 (az 4.4)         -0%          0%        88/88   no lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      casilla (3,7)    tripletes     0 %   marco     0 %   resto   100 %
+
+RESULTADOS
+Señal C:
+   medida            especies sobre M2           B           R       Marco Marco+fuera           F QuitarGenes QuitarFuera  sobre Marco   lectura
+   fila 3                 28/88 (az 4.4)          1%          6%          1%         52%         43%         41%         73%        33/88   no lo explica
+   diagonal 3             34/88 (az 4.4)         -1%          4%         11%         28%         63%         16%         88%        27/88   no lo explica
+   múltiplos de 3         21/88 (az 4.4)         -7%         -7%         30%         38%         53%         10%         91%        18/88   no lo explica
+   cerca(25)              19/88 (az 4.4)        -23%         31%         31%         93%         27%         65%         83%        13/88   no lo explica
+   cerca(100)             12/88 (az 4.4)        -65%         30%         36%        121%         27%         40%        109%        11/88   no lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      fila 3           tripletes    -1 %   marco     1 %   resto    99 %
+      diagonal 3       tripletes     1 %   marco    11 %   resto    88 %
+      múltiplos de 3   tripletes     6 %   marco    28 %   resto    66 %
+      cerca(25)        tripletes    19 %   marco    25 %   resto    56 %
+      cerca(100)       tripletes    40 %   marco    22 %   resto    38 %
+
+Señal G:
+   medida            especies sobre M2           B           R       Marco Marco+fuera           F QuitarGenes QuitarFuera  sobre Marco   lectura
+   fila 3                 23/88 (az 4.4)         -2%          6%         15%         61%         51%         31%        103%        19/88   no lo explica
+   diagonal 3             25/88 (az 4.4)          3%         10%         21%         52%         86%         30%        104%        25/88   no lo explica
+   múltiplos de 3         10/88 (az 4.4)          9%         15%         64%        117%        130%         30%        139%         8/88   en parte
+   cerca(25)              21/88 (az 4.4)         -8%         26%         27%         84%         20%         64%         86%        17/88   no lo explica
+   cerca(100)             14/88 (az 4.4)        -10%         37%         46%         73%         28%         42%         71%        10/88   no lo explica
+   Reparto de lo que U^3 ve sobre el desorden total (B), en % de (real - B):
+      fila 3           tripletes     2 %   marco    15 %   resto    84 %
+      diagonal 3       tripletes    -3 %   marco    22 %   resto    81 %
+      múltiplos de 3   tripletes   -10 %   marco    70 %   resto    40 %
+      cerca(25)        tripletes     7 %   marco    25 %   resto    68 %
+      cerca(100)       tripletes     9 %   marco    42 %   resto    49 %
+
+[01:19:59] listo en 17.4 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.5 GB

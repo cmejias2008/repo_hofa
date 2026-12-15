@@ -1,0 +1,97 @@
+=== atlas_descomponer real · 2026-12-14 09:40 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (2 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+
+=== zonas normales ===
+  letras: (A) 11970, (B) 70717 (65875 fuera de (A)), REP 22032 (385 tramos repetidos); fracción de las letras fuera de CDS borradas al final: 8.8%
+  C0 nada                exceso  +1353.3  z sumado +7.95   (fin_gen +7.40, intergénico +7.42, fuera -2.56)
+  C1a RegulonDB          exceso  +1191.1  z sumado +6.99   (fin_gen +6.39, intergénico +6.68, fuera -2.57)
+  C1b + regla (B)        exceso   +847.1  z sumado +4.97   (fin_gen +4.34, intergénico +5.31, fuera -2.90)
+  C2 + REP = C3 resto    exceso   +719.0  z sumado +4.22   (fin_gen +3.63, intergénico +4.43, fuera -2.89)
+  fracción explicada por C1a RegulonDB          +0.12 [+0.08, +0.18]
+  fracción explicada por C1b + regla (B)        +0.25 [+0.18, +0.36]
+  fracción explicada por C2 + REP = C3 resto    +0.09 [+0.05, +0.15]
+  descriptivo, C3' = RegulonDB + REP, sin la regla (B): exceso  +1074.1  z sumado +6.31
+  orden inverso (descriptivo): REP primero z +7.12; + regla (B) z +4.45; + RegulonDB z +4.22
+  sólo regla (B): z +5.30; sólo RegulonDB: +6.99
+
+=== zonas agrandadas en ±20 letras ===
+  letras: (A) 26013, (B) 155359 (143171 fuera de (A)), REP 33431 (385 tramos repetidos); fracción de las letras fuera de CDS borradas al final: 14.6%
+  C0 nada                exceso  +1353.3  z sumado +7.95   (fin_gen +7.40, intergénico +7.42, fuera -2.56)
+  C1a RegulonDB          exceso  +1182.6  z sumado +6.94   (fin_gen +6.24, intergénico +6.54, fuera -2.57)
+  C1b + regla (B)        exceso   +728.0  z sumado +4.27   (fin_gen +3.65, intergénico +4.51, fuera -2.61)
+  C2 + REP = C3 resto    exceso   +611.2  z sumado +3.59   (fin_gen +2.90, intergénico +3.63, fuera -2.62)
+  fracción explicada por C1a RegulonDB          +0.13 [+0.08, +0.19]
+  fracción explicada por C1b + regla (B)        +0.34 [+0.25, +0.46]
+  fracción explicada por C2 + REP = C3 resto    +0.09 [+0.03, +0.15]
+  descriptivo, C3' = RegulonDB + REP, sin la regla (B): exceso  +1090.6  z sumado +6.40
+  orden inverso (descriptivo): REP primero z +7.31; + regla (B) z +3.90; + RegulonDB z +3.59
+  sólo regla (B): z +4.61; sólo RegulonDB: +6.94
+  descriptivo, C3 sin ventanas de ARN anotado, zonas normales: z +3.30 (4123 ventanas)
+  descriptivo, C3 sin ventanas de ARN anotado, zonas ±20: z +2.79 (4123 ventanas)
+
+CRITERIO: z sumado de C3 +4.22 (normales), +3.59 (agrandadas) -> QUEDA ORDEN DE ESPEJOS SIN NOMBRE
+
+LAS 20 VENTANAS DE C3 QUE MÁS APORTAN (z por ventana, t de 19 gl; tallos más largos que quedan, en el real):
+  v6179 [3089500-3090000) z +5.3; borrado 0%; genes galP(+), yggI(+); categorías inicio_gen_150,fin_gen_100; RegulonDB a <200: -
+      k11 gc3 lazo4 @3089937: TCCCGTTTTGCTGTTGGAAAACAGTGAAGCTTTTATTG
+      k10 gc4 lazo18 @3089700: CATCGCGGAGGAAGCCACCTCTTGCAGTCATCTTTTCTTCGCTCTATCCT
+  v4494 [2247000-2247500) z +5.2; borrado 6%; genes cirA(-), lysP(-); categorías fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k10 gc6 lazo4 @2247019: GAAAAAGCCCTCTCGGTTGAGAGGGCTTAGCAAGGA
+      k9 gc4 lazo9 @2247295: GAACGGTACGGCAGATCGTTAATGTCGTGTCCCTGCAAT
+  v7642 [3821000-3821500) z +5.0; borrado 0%; genes ligB(-), gmk(+); categorías inicio_gen_150,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k8 gc5 lazo30 @3821087: TCTGGCTGGCGACCAGGCCGGACAGACCGCCCACACAGATGATTGCCAGCACAAGATA
+      k8 gc3 lazo19 @3821383: AAGCTCGTATGTAGGCTTTATTTCGCTAATCACATACGAAAGATACT
+  v8076 [4038000-4038500) z +4.8; borrado 0%; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k11 gc7 lazo4 @4038463: GACACACGGCGGGTGCTAACGTCCGTCGTGAAGAGGGA
+      k10 gc6 lazo6 @4038463: GACACACGGCGGGTGCTAACGTCCGTCGTGAAGAGGGA
+  v3428 [1714000-1714500) z +4.5; borrado 7%; genes dtpA(+), gstA(+); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k11 gc1 lazo30 @1714318: GGCTTTTTTTTTGTTCAGCAACGCACTACCATACTTTAAACCACAGACAAAAGGAGTTACCGAT
+      k11 gc6 lazo5 @1714292: TTACAAGCCGCTAACTTTTCGTTAGCGGCTTTTTTTTTG
+  v4015 [2007500-2008000) z +4.2; borrado 7%; genes amyA(+), yedD(-), yedE(+); categorías inicio_gen_150,fin_gen_100; RegulonDB a <200: amyA
+      k12 gc4 lazo29 @2007774: TCAATGGTGTTACCGTCACGCTCAACCTCGTACAGCTCACGTTTTACGGTAACGTTAGTGAGATC
+      k11 gc3 lazo14 @2007504: TGGGAGAGAATTACGGCAATAAAACCTGGCGTGATTTTCTGGGGAACC
+  v2700 [1350000-1350500) z +4.1; borrado 7%; genes yciW(-), fabI(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k7 gc1 lazo3 @1350086: TGCCGGTGATGTGGCGTTGTTCCATGGGC
+      k7 gc3 lazo4 @1350433: GGAAGTCTTTGATACCGGAGGCCGCCAGAG
+  v8683 [4341500-4342000) z +4.0; borrado 0%; genes melR(-), melA(+); categorías inicio_gen_150,intergenico_100; RegulonDB a <200: -
+      k20 gc6 lazo18 @4341776: AATTTATTCCCATAAACTCAGATTTACTGCTGCTTCACGCAGGATCTGAGTTTATGGGAATGCTCAACCT
+      k20 gc6 lazo16 @4341777: ATTTATTCCCATAAACTCAGATTTACTGCTGCTTCACGCAGGATCTGAGTTTATGGGAATGCTCAACC
+  v6907 [3453500-3454000) z +3.9; borrado 7%; genes rpsJ(-), gspB(-), gspA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: rpsJ-rplCDWB-rpsS-rplV-rpsC-rplP-rpmC-rpsQ
+      k9 gc1 lazo3 @3453671: AGTGGCTGTTTTTTGAAGAAATAGTGTTGTGTT
+      k8 gc3 lazo29 @3453567: CTTCGCTTTCTTCCACAGTATTTTCTTCGTCTTCAGAAGAAGAGGGGGCATTCTCAA
+  v6582 [3291000-3291500) z +3.9; borrado 0%; genes yraJ(+), yraK(+); categorías inicio_gen_150,fin_gen_100,baja_complejidad; RegulonDB a <200: -
+      k10 gc5 lazo19 @3291379: GATATCCACATCCTGCGCTTATGCCTCCTCAGGAGGGTGTGGAGCCGACAG
+      k9 gc4 lazo11 @3291140: GCAACGATGATACGGGGCAACAAAGTATCGTCGATGAGGGC
+  v5064 [2532000-2532500) z +3.7; borrado 6%; genes cysZ(+), cysK(+); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k10 gc5 lazo8 @2532154: TGCCCGTTGCCGTTTGTGGCGCGACGGCGATGTGGGTCGA
+      k9 gc7 lazo4 @2532262: AAACAGGGGTGGCTTATGCCGCCCCTTATTCCAT
+  v8421 [4210500-4211000) z +3.7; borrado 0%; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k8 gc3 lazo14 @4210726: GGTGATCTAGCCATGGGCAGGTTGAAGGTTGGGTAACACTAA
+      k8 gc2 lazo13 @4210841: CGGGAGATAGCTGGTTCTCCCCGAAAGCTATTTAGGTAGCG
+  v448 [224000-224500) z +3.7; borrado 0%; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k10 gc3 lazo25 @224366: TTAAGTCAGATGTGAAATCCCCGGGCTCAACCTGGGAACTGCATCTGATACTGGCAA
+      k9 gc3 lazo27 @224366: TTAAGTCAGATGTGAAATCCCCGGGCTCAACCTGGGAACTGCATCTGATACTGGCAA
+  v5928 [2964000-2964500) z +3.6; borrado 6%; genes ppdB(-), ppdA(-), thyA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: lgt-thyA,thyA
+      k11 gc6 lazo29 @2964043: CGCCTGGCTGGCGGTTTGCCATAGCCGTTGCGACTGCTGCCAGTATTGCCAGCCATAGAGTCC
+      k9 gc5 lazo20 @2964045: CCTGGCTGGCGGTTTGCCATAGCCGTTGCGACTGCTGCCAGTATTGCCAG
+  v3396 [1698000-1698500) z +3.6; borrado 13%; genes hdhA(-), malI(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: malI
+      k10 gc4 lazo29 @1698186: ATAAGATTGCGTGAATGCGTCTCTTCATGGGTGATTTTTTGCATCATGCGATCCGCAAGTG
+      k9 gc3 lazo22 @1698426: GTTTCGTTATAGCAAACCACGGCACTGATGGTCGGGTTATGACGTAAAAGCG
+  v5546 [2773000-2773500) z +3.5; borrado 7%; genes yfjW(+); categorías inicio_gen_150,profago,intergenico_100; RegulonDB a <200: -
+      k8 gc2 lazo3 @2773190: AGGAACTTTGTCGTTGATAGAGTCTTCAGCC
+      k8 gc1 lazo23 @2773233: TCGAGTAATGAAATTGGTTGCTAGAAAGTCGATGATTTGTTGCGTATGATT
+  v2628 [1314000-1314500) z +3.5; borrado 0%; genes ompW(+), yciE(-); categorías inicio_gen_150,intergenico_100; RegulonDB a <200: yciE,yciGFE
+      k11 gc3 lazo10 @1314078: CCTTTGCGCATGAAGCAGGCGAATTTTTTATGCGTGCAGGTTCT
+      k10 gc3 lazo12 @1314078: CCTTTGCGCATGAAGCAGGCGAATTTTTTATGCGTGCAGGTTCT
+  v2031 [1015500-1016000) z +3.4; borrado 12%; genes pqiC(+), rmf(+), fabA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: rmf
+      k11 gc7 lazo3 @1015899: AAAAGAAACCTCCGCATTGCGGAGGTTTCGCCTTTTG
+      k11 gc1 lazo9 @1015506: AGGCGGTTTTTTTGTCTCTAACGTGCGGAAAAATTTGTTCCTC
+  v7315 [3657500-3658000) z +3.3; borrado 4%; genes hdeD(+); categorías fin_gen_100,ncRNA,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k14 gc7 lazo5 @3657584: CACCCGGATCATAGTCACTTGATGTGACTATGATCCGATTAATAC
+      k13 gc2 lazo6 @3657667: ATCATTGAAATAATTACCTGCTAGTGATTATTTCAACCTACTGA
+  v8898 [4449000-4449500) z +3.3; borrado 0%; genes chpB(+), ppa(-); categorías fin_gen_100,baja_complejidad; RegulonDB a <200: -
+      k11 gc4 lazo23 @4449436: CCAGTACGTCAACCGGGTCACCGTCCAGAGACAGGGTGTGGTTGATGTAACCGTAGT
+      k10 gc4 lazo16 @4449244: AGTGAGCGATTTGCGCTTTCAGCAGTTCAGGCAGATCGTTAACGTCTT
+
+Tiempo total 325 s

@@ -1,0 +1,61 @@
+[23:19:33] 318 especies, 4042 genes; ya medidas 0, faltan 318
+[23:23:51] 20/318
+[23:28:17] 40/318
+[23:32:40] 60/318
+[05:28:32] 80/318
+[12:41:19] 100/318
+[14:31:35] 120/318
+[14:35:12] 140/318
+[14:38:21] 160/318
+[14:41:21] 180/318
+[14:44:37] 200/318
+[14:47:49] 220/318
+[14:50:53] 240/318
+[14:53:45] 260/318
+[14:56:42] 280/318
+[14:59:45] 300/318
+¿El corrimiento del índice en genes mitocondriales sigue al vuelo? Unidad: la especie (promedio del índice sobre sus genes).
+
+1. Por grupo.
+   grupo                especies  genes  índice medio (error)  GC medio  genes sobre B  genes sobre M2
+   murcielagos                60    780         -0.03 (0.06)     0.403           0.51            0.40
+   otros_mamiferos            60    771         -0.07 (0.05)     0.391           0.55            0.45
+   aves_voladoras             60    748         +0.42 (0.06)     0.459           0.73            0.67
+   aves_no_voladoras          24    285         +0.18 (0.13)     0.455           0.69            0.68
+   insectos_alados            60    771         +0.38 (0.06)     0.235           0.78            0.25
+   insectos_sin_alas          54    687         +0.15 (0.05)     0.265           0.64            0.19
+   (genes sobre B o M2: fracción de genes cuya parte de orden supera a sus 4 controles; azar 0,20.)
+
+2. Comparaciones del criterio (unilateral, permutando especies; se sostiene sólo si las tres dan p < 0,05).
+   comparación                                 diferencia       p  diferencia sin GC       p
+   murcielagos > otros_mamiferos                    +0.04  0.2961              +0.07  0.1905
+   aves_voladoras > aves_no_voladoras               +0.24  0.0216              +0.22  0.0340
+   insectos_alados > insectos_sin_alas              +0.22  0.0026              +0.15  0.0315
+   Veredicto según el criterio: la hipótesis NO SE SOSTIENE (2 de 3 comparaciones).
+
+3. Explicación rival: correlación del índice por especie con el GC del genoma.
+   todas las especies: -0.11
+   murcielagos          -0.16
+   otros_mamiferos      -0.15
+   aves_voladoras       +0.13
+   aves_no_voladoras    +0.38
+   insectos_alados      -0.32
+   insectos_sin_alas    -0.22
+
+4. Por gen (índice medio y error; genes presentes en al menos 30 especies del grupo).
+   gen            murcielagos   otros_mamiferos    aves_voladoras aves_no_voladoras   insectos_alados insectos_sin_alas
+   COX3         +0.07 (0.19)     +0.31 (0.18)     +1.43 (0.24)     +1.17 (0.52)     +0.84 (0.47)     +0.37 (0.20)
+   ATP6         +0.41 (0.23)     +0.00 (0.21)     -0.15 (0.13)     +0.45 (0.29)     +0.29 (0.16)     +0.11 (0.20)
+   COX2         -0.39 (0.20)     +0.30 (0.17)     +0.20 (0.22)     -0.41 (0.76)     +0.59 (0.16)     +0.40 (0.22)
+   COX1         -0.16 (0.15)     -0.06 (0.17)     +1.09 (0.17)     +0.83 (0.30)     +1.08 (0.22)     +0.22 (0.21)
+   ATP8         -0.01 (0.19)     -0.32 (0.20)     +0.74 (0.20)     +0.18 (0.32)     +0.15 (0.20)     -0.07 (0.19)
+   ND6          +0.22 (0.21)     +0.19 (0.17)     +0.05 (0.17)     -0.65 (0.34)     +0.57 (0.20)     +0.38 (0.21)
+   ND1          +0.20 (0.21)     -0.02 (0.18)     +0.29 (0.20)     +0.48 (0.41)     -0.16 (0.17)     -0.10 (0.21)
+   ND4L         +0.06 (0.39)     -0.23 (0.21)     +0.79 (0.20)     +0.29 (0.24)     +0.03 (0.16)     -0.01 (0.19)
+   ND4          -0.12 (0.16)     +0.28 (0.16)     -0.26 (0.22)     -0.05 (0.24)     +0.11 (0.19)     +0.19 (0.19)
+   ND2          -0.53 (0.17)     -0.22 (0.16)     +0.22 (0.22)     -0.07 (0.27)     +0.70 (0.19)     +0.65 (0.26)
+   CYTB         -0.03 (0.16)     -0.51 (0.18)     +0.61 (0.15)     +0.27 (0.18)     +0.38 (0.17)     +0.07 (0.28)
+   ND5          -0.51 (0.11)     -0.52 (0.13)     -0.01 (0.11)     -0.10 (0.17)     +0.17 (0.24)     -0.21 (0.20)
+   ND3          +0.34 (0.21)     -0.18 (0.22)     +0.48 (0.21)                 -     +0.11 (0.20)     -0.00 (0.21)
+[15:02:26] listo en 942.9 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 1.3 GB

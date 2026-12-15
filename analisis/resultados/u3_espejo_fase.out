@@ -1,0 +1,33 @@
+=== u3_espejo fase · 2026-12-14 11:07 ===
+V0' (fondos al azar de 500 letras, 200 por caso):
+  fondo: Zmax medio 5.32 (sd 0.85), percentil 99 8.00
+  k= 8: Zmax medio 5.48 -> señal/ruido 0.2; sobre el p99 del fondo 2%; máximo en el centro de la horquilla (±2) 0%
+  k=10: Zmax medio 5.76 -> señal/ruido 0.5; sobre el p99 del fondo 2%; máximo en el centro de la horquilla (±2) 0%
+  k=12: Zmax medio 6.58 -> señal/ruido 1.5; sobre el p99 del fondo 18%; máximo en el centro de la horquilla (±2) 0%
+  k=15: Zmax medio 8.66 -> señal/ruido 3.9; sobre el p99 del fondo 62%; máximo en el centro de la horquilla (±2) 0%
+Zmax en las 20 fabricadas: 364 s
+
+V1':
+  0: z sumado +0.22; falsas alarmas 0.0090
+  1: z sumado -0.29; falsas alarmas 0.0097
+  2: z sumado -0.32; falsas alarmas 0.0107
+  3: z sumado -0.94; falsas alarmas 0.0103
+  4: z sumado -0.46; falsas alarmas 0.0094
+  5: z sumado +2.47; falsas alarmas 0.0109
+  6: z sumado +1.06; falsas alarmas 0.0097
+  7: z sumado -1.51; falsas alarmas 0.0099
+  8: z sumado -0.54; falsas alarmas 0.0085
+  9: z sumado +0.76; falsas alarmas 0.0099
+V1': 10/10; falsas alarmas 0.0098 -> PASA
+V1' copias directas: z sumado +0.69 -> PASA
+
+V2':
+  (a) 200 ventanas, 1 horquilla de 10: z sumado FASE +10.32; tallo +1.38 -> mejor (>= 2 x tallo); detectadas por ventana fase 4%, tallo 0%
+  (b) k= 8: detectadas   0% (z medio -0.1); falsas alarmas 0.92%
+  (b) k=10: detectadas   2% (z medio +0.5); falsas alarmas 0.92%
+  (b) k=12: detectadas  15% (z medio +1.7); falsas alarmas 0.92%
+  (b) k=15: detectadas  62% (z medio +4.6); falsas alarmas 0.92%
+  (c) control fuerte/débil: z sumado -0.15 -> PASA
+
+CRITERIO fase: V1' pasa; k = 10 >= 50 % con falsas alarmas <= 1 %: no se cumple. Tiempo 392 s
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.4 GB

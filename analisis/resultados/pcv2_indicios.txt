@@ -1,0 +1,11 @@
+1. ¿Dónde vive el orden? (genomas alineados, 4 regiones de ~440 letras, purina-pirimidina; E_nd x10^5)
+  región 1: real +1.31  barajada -0.04  exceso +1.35 | real > ambas barajadas en 0.50 | clasifica genotipos: E_nd 0.53, exceso 0.40 | medias por genotipo: a +2.49, b +1.63, d +0.62
+  región 2: real -1.63  barajada -0.08  exceso -1.55 | real > ambas barajadas en 0.08 | clasifica genotipos: E_nd 0.50, exceso 0.34 | medias por genotipo: a -1.83, b -1.53, d -1.67
+  región 3: real -0.26  barajada -0.02  exceso -0.24 | real > ambas barajadas en 0.21 | clasifica genotipos: E_nd 0.71, exceso 0.47 | medias por genotipo: a +1.23, b -0.08, d -0.87
+  región 4: real +2.46  barajada +0.10  exceso +2.36 | real > ambas barajadas en 0.65 | clasifica genotipos: E_nd 0.45, exceso 0.38 | medias por genotipo: a +2.46, b +1.98, d +2.99
+  las 4 regiones juntas: 0.71
+
+2. ¿Ve U3 el orden de largo alcance? (trozos reordenados, sin rotar)
+  genomas originales (3 codificaciones): clasifica 0.81
+  4 trozos reordenados: clasifica 0.85 | correlación con la original 0.54, -0.38, 0.67 | cambio medio (en desviaciones típicas entre genomas) 1.11, 6.04, 0.72 | cambio en palabras de 3 letras (suma de diferencias de frecuencia) 0.0050
+  8 trozos reordenados: clasifica 0.71 | correlación con la original 0.45, -0.38, 0.24 | cambio medio (en desviaciones típicas entre genomas) 1.45, 4.50, 0.83 | cambio en palabras de 3 letras (suma de diferencias de frecuencia) 0.0093

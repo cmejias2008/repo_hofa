@@ -1,0 +1,108 @@
+=== u3_espejo huellas · 2026-12-14 13:25 ===
+letras por posición: antes de inicio 0-60 116794, antes de inicio 60-150 65546, antes de inicio 150-400 35011, después de final 0-60 64491, después de final 60-150 36458, después de final 150-400 27716, más lejos 54573
+conteos: 424 s
+
+H1 exceso por separación d (tallos de 4 pares, todas las posiciones; z):
+  6:+11.3 7:+11.7 8:+12.7 9:+10.4 10:+8.7 11:+8.8 12:+9.6 13:+10.6 14:+9.1 15:+12.6 16:+7.4 17:+14.2 18:+11.1 19:+10.5 20:+12.7 21:+11.9 22:+12.4 23:+10.6 24:+5.9 25:+8.1 26:+9.4 27:+6.3 28:+8.1 29:+9.6 30:+7.8 31:+5.9 32:+5.6 33:+7.3 34:+6.0 35:+5.9 36:+5.4 37:+6.2 38:+2.9 39:+5.2 40:+3.1 41:+7.0 42:+5.1 43:+9.5 44:+7.8 45:+6.4 46:+7.2 47:+3.4 48:+5.0 49:+7.2 50:+4.9
+  período 10.5: amplitud real 18.4 (fase -71°), nulo media 14.7, p95 22.8, máx 35.7 -> no destaca
+  período  8.0: amplitud real 5.1 (fase +174°), nulo media 11.4, p95 17.8, máx 20.7 -> no destaca
+  período 13.0: amplitud real 28.5 (fase +146°), nulo media 14.1, p95 26.2, máx 30.8 -> DESTACA
+
+H2 exceso por pares G-C del tallo (d = 6..50; real / fabricados; z):
+  0 pares G-C: real 27746, fabricados 20370 -> razón 1.362; z +22.33
+  1 pares G-C: real 29088, fabricados 25314 -> razón 1.149; z +19.84
+  2 pares G-C: real 22067, fabricados 20806 -> razón 1.061; z +6.14
+  3 pares G-C: real 13483, fabricados 11971 -> razón 1.126; z +12.93
+  4 pares G-C: real 4334, fabricados 3382 -> razón 1.281; z +9.56
+
+H3 exceso por posición (d = 6..50; tallos de exceso por 1.000 letras; z):
+  antes de inicio 0-60        116794 letras: exceso +20.15 por 1.000 (razón 1.098); z +10.80
+  antes de inicio 60-150       65546 letras: exceso +52.17 por 1.000 (razón 1.252); z +16.62
+  antes de inicio 150-400      35011 letras: exceso +48.86 por 1.000 (razón 1.238); z +12.76
+  después de final 0-60        64491 letras: exceso +48.68 por 1.000 (razón 1.239); z +19.92
+  después de final 60-150      36458 letras: exceso +54.33 por 1.000 (razón 1.266); z +12.41
+  después de final 150-400     27716 letras: exceso +47.71 por 1.000 (razón 1.236); z +8.67
+  más lejos                    54573 letras: exceso +17.39 por 1.000 (razón 1.086); z +7.25
+
+V1 total: 0/10 con |z| > 3; real total z +35.15. Tiempo 424 s
+=== u3_espejo huellas · 2026-12-14 13:33 ===
+letras por posición: antes de inicio 0-60 116794, antes de inicio 60-150 65546, antes de inicio 150-400 35011, después de final 0-60 64491, después de final 60-150 36458, después de final 150-400 27716, más lejos 54573
+conteos: 257 s
+
+H1 exceso por separación d (tallos de 4 pares, todas las posiciones; z):
+  6:+11.3 7:+11.7 8:+12.7 9:+10.4 10:+8.7 11:+8.8 12:+9.6 13:+10.6 14:+9.1 15:+12.6 16:+7.4 17:+14.2 18:+11.1 19:+10.5 20:+12.7 21:+11.9 22:+12.4 23:+10.6 24:+5.9 25:+8.1 26:+9.4 27:+6.3 28:+8.1 29:+9.6 30:+7.8 31:+5.9 32:+5.6 33:+7.3 34:+6.0 35:+5.9 36:+5.4 37:+6.2 38:+2.9 39:+5.2 40:+3.1 41:+7.0 42:+5.1 43:+9.5 44:+7.8 45:+6.4 46:+7.2 47:+3.4 48:+5.0 49:+7.2 50:+4.9
+  período 10.5: amplitud real 18.4 (fase -71°), nulo media 14.7, p95 22.8, máx 35.7 -> no destaca
+  período  8.0: amplitud real 5.1 (fase +174°), nulo media 11.4, p95 17.8, máx 20.7 -> no destaca
+  período 13.0: amplitud real 28.5 (fase +146°), nulo media 14.1, p95 26.2, máx 30.8 -> DESTACA
+
+H2 exceso por pares G-C del tallo (d = 6..50; real / fabricados; z):
+  0 pares G-C: real 27746, fabricados 20370 -> razón 1.362; z +22.33
+  1 pares G-C: real 29088, fabricados 25314 -> razón 1.149; z +19.84
+  2 pares G-C: real 22067, fabricados 20806 -> razón 1.061; z +6.14
+  3 pares G-C: real 13483, fabricados 11971 -> razón 1.126; z +12.93
+  4 pares G-C: real 4334, fabricados 3382 -> razón 1.281; z +9.56
+
+H3 exceso por posición (d = 6..50; tallos de exceso por 1.000 letras; z):
+  antes de inicio 0-60        116794 letras: exceso +20.15 por 1.000 (razón 1.098); z +10.80
+  antes de inicio 60-150       65546 letras: exceso +52.17 por 1.000 (razón 1.252); z +16.62
+  antes de inicio 150-400      35011 letras: exceso +48.86 por 1.000 (razón 1.238); z +12.76
+  después de final 0-60        64491 letras: exceso +48.68 por 1.000 (razón 1.239); z +19.92
+  después de final 60-150      36458 letras: exceso +54.33 por 1.000 (razón 1.266); z +12.41
+  después de final 150-400     27716 letras: exceso +47.71 por 1.000 (razón 1.236); z +8.67
+  más lejos                    54573 letras: exceso +17.39 por 1.000 (razón 1.086); z +7.25
+
+H2 x H3 (descriptivo): razón real/fabricados por posición, tallos ricos en A-T (0-1 G-C) y en G-C (3-4 G-C):
+  antes de inicio 0-60       A-T 1.235 (z +17.4; +26.9 por 1.000)   G-C 0.817 (z -10.4; -6.8 por 1.000)
+  antes de inicio 60-150     A-T 1.494 (z +22.5; +57.8 por 1.000)   G-C 0.886 (z -3.9; -4.4 por 1.000)
+  antes de inicio 150-400    A-T 1.397 (z +14.2; +45.7 por 1.000)   G-C 1.062 (z +1.2; +2.4 por 1.000)
+  después de final 0-60      A-T 1.099 (z +5.2; +11.3 por 1.000)   G-C 1.704 (z +26.2; +27.0 por 1.000)
+  después de final 60-150    A-T 1.356 (z +9.6; +40.7 por 1.000)   G-C 1.232 (z +6.8; +9.0 por 1.000)
+  después de final 150-400   A-T 1.256 (z +6.2; +28.3 por 1.000)   G-C 1.352 (z +7.8; +13.9 por 1.000)
+  más lejos                  A-T 0.937 (z -2.2; -6.9 por 1.000)   G-C 1.459 (z +14.4; +18.2 por 1.000)
+
+V1 total: 0/10 con |z| > 3; real total z +35.15. Tiempo 257 s
+=== u3_espejo huellas · 2026-12-14 13:38 ===
+letras por posición: antes de inicio 0-60 116794, antes de inicio 60-150 65546, antes de inicio 150-400 35011, después de final 0-60 64491, después de final 60-150 36458, después de final 150-400 27716, más lejos 54573
+conteos: 69 s
+
+H1 exceso por separación d (tallos de 4 pares, todas las posiciones; z):
+  6:+11.3 7:+11.7 8:+12.7 9:+10.4 10:+8.7 11:+8.8 12:+9.6 13:+10.6 14:+9.1 15:+12.6 16:+7.4 17:+14.2 18:+11.1 19:+10.5 20:+12.7 21:+11.9 22:+12.4 23:+10.6 24:+5.9 25:+8.1 26:+9.4 27:+6.3 28:+8.1 29:+9.6 30:+7.8 31:+5.9 32:+5.6 33:+7.3 34:+6.0 35:+5.9 36:+5.4 37:+6.2 38:+2.9 39:+5.2 40:+3.1 41:+7.0 42:+5.1 43:+9.5 44:+7.8 45:+6.4 46:+7.2 47:+3.4 48:+5.0 49:+7.2 50:+4.9
+  período 10.5: amplitud real 18.4 (fase -71°), nulo media 14.7, p95 22.8, máx 35.7 -> no destaca
+  período  8.0: amplitud real 5.1 (fase +174°), nulo media 11.4, p95 17.8, máx 20.7 -> no destaca
+  período 13.0: amplitud real 28.5 (fase +146°), nulo media 14.1, p95 26.2, máx 30.8 -> DESTACA
+
+H2 exceso por pares G-C del tallo (d = 6..50; real / fabricados; z):
+  0 pares G-C: real 27746, fabricados 20370 -> razón 1.362; z +22.33
+  1 pares G-C: real 29088, fabricados 25314 -> razón 1.149; z +19.84
+  2 pares G-C: real 22067, fabricados 20806 -> razón 1.061; z +6.14
+  3 pares G-C: real 13483, fabricados 11971 -> razón 1.126; z +12.93
+  4 pares G-C: real 4334, fabricados 3382 -> razón 1.281; z +9.56
+
+H3 exceso por posición (d = 6..50; tallos de exceso por 1.000 letras; z):
+  antes de inicio 0-60        116794 letras: exceso +20.15 por 1.000 (razón 1.098); z +10.80
+  antes de inicio 60-150       65546 letras: exceso +52.17 por 1.000 (razón 1.252); z +16.62
+  antes de inicio 150-400      35011 letras: exceso +48.86 por 1.000 (razón 1.238); z +12.76
+  después de final 0-60        64491 letras: exceso +48.68 por 1.000 (razón 1.239); z +19.92
+  después de final 60-150      36458 letras: exceso +54.33 por 1.000 (razón 1.266); z +12.41
+  después de final 150-400     27716 letras: exceso +47.71 por 1.000 (razón 1.236); z +8.67
+  más lejos                    54573 letras: exceso +17.39 por 1.000 (razón 1.086); z +7.25
+
+H2 x H3 (descriptivo): razón real/fabricados por posición, tallos ricos en A-T (0-1 G-C) y en G-C (3-4 G-C):
+  antes de inicio 0-60       A-T 1.235 (z +17.4; +26.9 por 1.000)   G-C 0.817 (z -10.4; -6.8 por 1.000)
+  antes de inicio 60-150     A-T 1.494 (z +22.5; +57.8 por 1.000)   G-C 0.886 (z -3.9; -4.4 por 1.000)
+  antes de inicio 150-400    A-T 1.397 (z +14.2; +45.7 por 1.000)   G-C 1.062 (z +1.2; +2.4 por 1.000)
+  después de final 0-60      A-T 1.099 (z +5.2; +11.3 por 1.000)   G-C 1.704 (z +26.2; +27.0 por 1.000)
+  después de final 60-150    A-T 1.356 (z +9.6; +40.7 por 1.000)   G-C 1.232 (z +6.8; +9.0 por 1.000)
+  después de final 150-400   A-T 1.256 (z +6.2; +28.3 por 1.000)   G-C 1.352 (z +7.8; +13.9 por 1.000)
+  más lejos                  A-T 0.937 (z -2.2; -6.9 por 1.000)   G-C 1.459 (z +14.4; +18.2 por 1.000)
+
+CONTROL DE COMPOSICIÓN: razón real/fabricados de tallos IGUALES y razón doble espejo/igual (A-T = 0-1 de 4 posiciones con C o G; G-C = 3-4):
+  antes de inicio 0-60       A-T: igual 1.249, doble 0.988 [nulo 0.967-1.007]   G-C: igual 0.752, doble 1.086 [nulo 1.045-1.131]
+  antes de inicio 60-150     A-T: igual 1.467, doble 1.018 [nulo 0.986-1.057]   G-C: igual 0.855, doble 1.037 [nulo 1.003-1.073]
+  antes de inicio 150-400    A-T: igual 1.349, doble 1.035 [nulo 0.996-1.070]   G-C: igual 1.015, doble 1.046 [nulo 0.976-1.107]
+  después de final 0-60      A-T: igual 1.067, doble 1.030 [nulo 0.999-1.059]   G-C: igual 1.178, doble 1.446 [nulo 1.396-1.501]
+  después de final 60-150    A-T: igual 1.337, doble 1.015 [nulo 0.967-1.070]   G-C: igual 1.057, doble 1.165 [nulo 1.091-1.234]
+  después de final 150-400   A-T: igual 1.311, doble 0.958 [nulo 0.892-1.012]   G-C: igual 1.277, doble 1.059 [nulo 0.983-1.163]
+  más lejos                  A-T: igual 0.954, doble 0.982 [nulo 0.949-1.017]   G-C: igual 1.589, doble 0.918 [nulo 0.875-0.965]
+
+V1 total: 0/10 con |z| > 3; real total z +35.15. Tiempo 530 s

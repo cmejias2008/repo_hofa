@@ -1,0 +1,10 @@
+deleciones_mito, etapa verificar, 2026-11-29 22:57
+(v1) identidad g_D: error 2.2e-16; parte de pares directa 3.5e-18; tallo 0.0e+00  -> PASA
+(v2) rango 1 de 21321; directa plantada en casilla (40, 140): R(8,12) máximo en (40, 140), z = 14.6  (6 s)
+(v2) rango 1 de 21321; directa plantada en casilla (40, 140): A(2) máximo en (40, 140), z = 13.2  (2 s)
+(v2) rango 1 de 21321; directa plantada en casilla (40, 140): A(inf) máximo en (40, 140), z = 12.9  (2 s)
+(v3) rango en vecindad 3x3 1 de 21321; tallo plantado en casilla (60, 160): S(W12,H1) máximo en (59, 160), z = 2.6  (13 s)
+(v3) rango en vecindad 3x3 1 de 21321; tallo plantado en casilla (60, 160): S(W12,H4) máximo en (59, 160), z = 4.0  (21 s)
+(v3) rango en vecindad 3x3 1 de 21321; tallo plantado en casilla (60, 160): S(W12,H8) máximo en (59, 160), z = 2.6  (33 s)
+(v3) rango en vecindad 3x3 1 de 21321; tallo plantado en casilla (60, 160): I(2) máximo en (60, 160), z = 12.4  (2 s)
+tiempo total 78 s

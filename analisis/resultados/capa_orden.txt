@@ -1,0 +1,88 @@
+Capa de orden de U^3 (cubos sin pasos nulos) frente a 4 controles de cada tipo. 143 genomas, uno por grupo de semejanza.
+B = letras barajadas (sólo composición); M1 = conserva pares; M2 = conserva tripletes; F = conserva todo lo que ve Fourier.
+
+1. ¿Supera al ruido? Fracción de genomas cuya capa real queda POR ENCIMA de sus 4 controles B (azar 0,20) y POR DEBAJO de
+   los 4 (azar 0,20); y exceso medio sobre B en desviaciones de B.
+   especie                                     A                      C                      G                      T              purina-pi
+   canine                       0.13/0.13 z +0.0       0.00/0.07 z -0.6       0.47/0.07 z +0.7       0.27/0.13 z -0.1       0.27/0.20 z +0.3
+   duck                         0.40/0.07 z +1.1       0.33/0.13 z +0.7       0.53/0.07 z +1.2       0.27/0.13 z +0.3       0.27/0.20 z +0.6
+   goose                        0.13/0.07 z -0.0       0.07/0.27 z -0.4       0.60/0.00 z +1.4       0.73/0.00 z +1.0       0.13/0.53 z -1.4
+   parrot                       0.20/0.20 z -0.4       0.47/0.20 z +1.0       0.07/0.13 z +0.3       0.07/0.20 z +0.4       0.27/0.07 z +0.5
+   pigeon                       0.07/0.40 z -0.6       0.13/0.20 z -0.4       0.13/0.27 z -0.5       0.20/0.20 z -0.1       0.27/0.13 z +0.2
+   PCV1                         0.08/0.23 z -0.7       0.08/0.31 z -0.8       0.46/0.00 z +0.8       0.00/0.15 z -0.3       0.54/0.08 z +2.0
+   PCV2                         0.00/0.40 z -1.0       0.20/0.20 z -0.2       0.20/0.07 z +0.5       0.27/0.13 z +0.4       0.67/0.00 z +2.4
+   PCV3                         0.53/0.00 z +1.4       0.00/0.47 z -0.9       0.07/0.13 z -0.2       0.73/0.00 z +1.8       0.67/0.00 z +1.7
+   PCV4                         0.10/0.00 z +0.0       0.70/0.00 z +1.9       0.60/0.00 z +2.0       0.50/0.00 z +1.1       0.10/0.20 z -0.0
+   Cy. foca                     0.20/0.53 z -1.8       0.33/0.07 z +0.1       0.33/0.13 z -0.0       0.13/0.20 z -0.1       0.53/0.13 z +1.1
+   TODAS                        0.19/0.21 z -0.2       0.22/0.20 z -0.1       0.34/0.09 z +0.5       0.31/0.12 z +0.4       0.38/0.15 z +0.7
+
+2. ¿Qué tipo de orden es? Para cada control, qué parte del exceso real sobre B reproduce (100 % = lo explica entero):
+   (media del control - media de B) / (real - media de B), con medias sobre los genomas de la especie. Y la fracción de
+   genomas cuya capa real supera a sus 4 controles F (más allá de Fourier; azar 0,20).
+   especie                señal               exceso sobre B  M1 explica  M2 explica  F explica  sobre F
+   canine                 A                          +0.0 sd        134%        148%       204%     0.13
+   canine                 C                          -0.6 sd       -117%       -103%       -90%     0.07
+   canine                 G                          +0.7 sd         15%         17%        14%     0.33
+   canine                 T                          -0.1 sd       2064%        878%       984%     0.13
+   canine                 purina-pirimidina          +0.3 sd         30%         37%       129%     0.20
+
+   duck                   A                          +1.1 sd        -20%        -12%       -13%     0.40
+   duck                   C                          +0.7 sd         17%          6%        46%     0.13
+   duck                   G                          +1.2 sd        -18%        -18%        42%     0.33
+   duck                   T                          +0.3 sd         17%         28%       -70%     0.33
+   duck                   purina-pirimidina          +0.6 sd        -12%        -36%         7%     0.47
+
+   goose                  A                          -0.0 sd         83%         47%       131%     0.13
+   goose                  C                          -0.4 sd          9%       -101%      -133%     0.00
+   goose                  G                          +1.4 sd         25%         -8%        22%     0.33
+   goose                  T                          +1.0 sd          8%         -7%       -11%     0.40
+   goose                  purina-pirimidina          -1.4 sd         -9%          1%       -17%     0.00
+
+   parrot                 A                          -0.4 sd        -54%       -123%      -253%     0.00
+   parrot                 C                          +1.0 sd        -43%         11%        30%     0.27
+   parrot                 G                          +0.3 sd        -35%        239%        44%     0.27
+   parrot                 T                          +0.4 sd        142%        -27%      -108%     0.27
+   parrot                 purina-pirimidina          +0.5 sd        -39%        -17%        14%     0.27
+
+   pigeon                 A                          -0.6 sd         33%        -27%       -38%     0.00
+   pigeon                 C                          -0.4 sd       -172%        842%       114%     0.13
+   pigeon                 G                          -0.5 sd         12%        -13%        27%     0.20
+   pigeon                 T                          -0.1 sd        318%        248%      2166%     0.33
+   pigeon                 purina-pirimidina          +0.2 sd       1061%       1230%      1940%     0.13
+
+   PCV1                   A                          -0.7 sd         43%          9%       -19%     0.00
+   PCV1                   C                          -0.8 sd        -89%       -110%      -136%     0.00
+   PCV1                   G                          +0.8 sd          8%        -23%        13%     0.31
+   PCV1                   T                          -0.3 sd        -95%        -28%       -50%     0.08
+   PCV1                   purina-pirimidina          +2.0 sd         16%         31%        47%     0.15
+
+   PCV2                   A                          -1.0 sd         31%         52%        39%     0.00
+   PCV2                   C                          -0.2 sd       -813%       -660%      -977%     0.00
+   PCV2                   G                          +0.5 sd         21%         21%         6%     0.20
+   PCV2                   T                          +0.4 sd        -48%        -23%         5%     0.20
+   PCV2                   purina-pirimidina          +2.4 sd         18%         16%        23%     0.53
+
+   PCV3                   A                          +1.4 sd         -8%         22%        10%     0.60
+   PCV3                   C                          -0.9 sd        -20%        -11%        -8%     0.00
+   PCV3                   G                          -0.2 sd       -410%       -387%      -593%     0.00
+   PCV3                   T                          +1.8 sd         40%         26%        82%     0.07
+   PCV3                   purina-pirimidina          +1.7 sd         42%         33%        46%     0.47
+
+   PCV4                   A                          +0.0 sd        -92%        -24%      -249%     0.30
+   PCV4                   C                          +1.9 sd         21%         27%        21%     0.50
+   PCV4                   G                          +2.0 sd         27%         14%        22%     0.60
+   PCV4                   T                          +1.1 sd         29%          2%        37%     0.20
+   PCV4                   purina-pirimidina          -0.0 sd         81%        208%       -35%     0.10
+
+   Cy. foca               A                          -1.8 sd          9%         25%        27%     0.13
+   Cy. foca               C                          +0.1 sd        -44%        -16%        31%     0.33
+   Cy. foca               G                          -0.0 sd         52%        102%        60%     0.27
+   Cy. foca               T                          -0.1 sd        -15%         17%       168%     0.13
+   Cy. foca               purina-pirimidina          +1.1 sd        -17%         29%        17%     0.40
+
+   TODAS                  A                          -0.2 sd        102%         50%        -4%     0.17
+   TODAS                  C                          -0.1 sd        837%       1065%      1688%     0.13
+   TODAS                  G                          +0.5 sd         18%         15%        29%     0.27
+   TODAS                  T                          +0.4 sd         38%         13%        41%     0.22
+   TODAS                  purina-pirimidina          +0.7 sd         26%         33%        55%     0.28
+

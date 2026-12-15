@@ -1,0 +1,10 @@
+=== u3_espejo plegado2 · 2026-12-14 11:40 ===
+20 barajadas dentro de cada gen: 706 s
+V1: zonas con |z| > 3 [0, 0, 0, 1, 0, 0] -> PASA
+REAL contra barajado dentro del gen:
+  inicio_150         exceso +1569.8 horquillas de 10; 1 sd = 347.7; z +4.41
+  cuerpo_CAI_bajo    exceso +3990.5 horquillas de 10; 1 sd = 310.4; z +12.54
+  cuerpo_CAI_medio   exceso +4243.3 horquillas de 10; 1 sd = 353.6; z +11.71
+  cuerpo_CAI_alto    exceso +4901.9 horquillas de 10; 1 sd = 373.2; z +12.82
+  final_50           exceso  +372.3 horquillas de 10; 1 sd = 166.5; z +2.18
+CRITERIO A1: cuerpo z +22.06 -> LOS GENES FAVORECEN ESPEJOS (contra proteína y uso de codones de cada gen). 755 s

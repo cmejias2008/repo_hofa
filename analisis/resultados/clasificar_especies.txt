@@ -1,0 +1,86 @@
+Clasificación y agrupación en 10 especies de Circoviridae (300 genomas; hasta 30 por especie):
+  Circovirus canine (30), Circovirus duck (30), Circovirus goose (30), Circovirus parrot (30), Circovirus pigeon (30), Circovirus porcine1 (30), Circovirus porcine2 (30), Circovirus porcine3 (30), Circovirus porcine4 (30), Cyclovirus foca (30)
+
+1. Con etiquetas: promedio más cercano, 20 separaciones mitad y mitad (acierto medio por especie; azar 0,10).
+  características                                            números  acierto (desv.)
+  largo                                                            1  0.784 (0.057)
+  proporciones de letras                                           4  0.991 (0.008)
+  largo + proporciones                                             5  0.990 (0.006)
+  pares de letras                                                 16  0.997 (0.003)
+  palabras de 3 letras                                            64  0.994 (0.004)
+  firma genómica: pares / esperado por proporciones               16  0.993 (0.005)
+  Normas: sólo U2                                                  4  0.958 (0.014)
+  Normas: sólo U3                                                  4  0.990 (0.008)
+  Normas: U2 + U3                                                  8  0.982 (0.008)
+  Normas con las letras barajadas                                  8  0.988 (0.007)
+  largo + proporciones + normas                                   13  0.985 (0.008)
+  U3 sin largo ni proporciones, 4 señales de una base              4  0.534 (0.033)
+  U3 sin largo ni proporciones, 3 codificaciones complejas         3  0.519 (0.028)
+  U3 sin largo ni proporciones, las 7 juntas                       7  0.642 (0.025)
+
+   ¿Cuánto del vector de ocho normas es sólo composición y largo?
+   R^2 al predecir cada uno de los 8 números desde proporciones y largo (validación cruzada): U2 0.901, U3 1.000
+   correlación entre el número del genoma real y el del mismo genoma barajado: U2 0.910, U3 1.000
+   confusiones del vector de ocho normas (filas = especie real, columnas = asignada; suma de las 20 separaciones):
+                   C.canine   C.duck  C.goose C.parrot C.pigeon C.porcin C.porcin C.porcin C.porcin  Cy.foca
+   C.canine             300        0        0        0        0        0        0        0        0        0
+   C.duck                 0      281        0        0        0        0        0        0        0       19
+   C.goose                0        0      300        0        0        0        0        0        0        0
+   C.parrot               0        0        0      290       10        0        0        0        0        0
+   C.pigeon               0        0        0        0      300        0        0        0        0        0
+   C.porcine1             0        0        0        0        0      288       12        0        0        0
+   C.porcine2             0        0        0        0        0        2      288        0        0       10
+   C.porcine3             0        0        0        0        0        0        0      300        0        0
+   C.porcine4             0        0        0        0        0        0        0        0      300        0
+   Cy.foca                0        0        0        0        0        0        0        0        0      300
+
+2. Sin etiquetas: k-medias (k fijado antes de mirar las etiquetas; 50 inicios). Rand ajustado (0 azar, 1 idéntico),
+   pureza, acierto emparejando grupos con especies (sólo k = 10) y estabilidad (Rand entre dos semillas).
+  características                                              k=5 Rand/pureza   k=10 Rand/pureza/emparejado/estab.   k=20 Rand/pureza
+  largo                                                        0.46/0.50         0.70/0.76/0.75/1.00                  0.75/0.89
+  proporciones de letras                                       0.41/0.43         0.86/0.90/0.87/1.00                  0.82/1.00
+  largo + proporciones                                         0.50/0.50         0.86/0.90/0.87/1.00                  0.82/1.00
+  pares de letras                                              0.51/0.50         0.87/0.90/0.87/1.00                  0.83/1.00
+  palabras de 3 letras                                         0.51/0.50         0.87/0.90/0.87/1.00                  0.85/1.00
+  firma genómica: pares / esperado por proporciones            0.55/0.50         0.98/0.99/0.99/1.00                  0.78/0.99
+  Normas: sólo U2                                              0.42/0.50         0.76/0.80/0.77/1.00                  0.79/0.99
+  Normas: sólo U3                                              0.51/0.50         0.86/0.90/0.87/1.00                  0.81/0.99
+  Normas: U2 + U3                                              0.43/0.50         0.85/0.89/0.87/1.00                  0.83/1.00
+  Normas con las letras barajadas                              0.43/0.50         0.86/0.90/0.87/1.00                  0.80/0.99
+  largo + proporciones + normas                                0.50/0.50         0.85/0.89/0.87/1.00                  0.83/1.00
+  U3 sin largo ni proporciones, 4 señales de una base          0.24/0.42         0.30/0.52/0.50/0.83                  0.31/0.61
+  U3 sin largo ni proporciones, 3 codificaciones complejas     0.21/0.41         0.36/0.57/0.55/0.90                  0.25/0.59
+  U3 sin largo ni proporciones, las 7 juntas                   0.26/0.43         0.43/0.63/0.63/0.80                  0.41/0.70
+
+   Grupos de k-medias (k = 10) con proporciones de letras: cuántos genomas de cada especie cayeron en cada grupo
+           C.canine   C.duck  C.goose C.parrot C.pigeon C.porcin C.porcin C.porcin C.porcin  Cy.foca
+   grupo 0        0        0        0        0        0        0        0       30        0        0
+   grupo 1       30        0        0        1        0        0        0        0        0        0
+   grupo 2        0        0        0        0        0       30       29        0        0        0
+   grupo 3        0        0        0        0       30        0        0        0        0        0
+   grupo 4        0        0        0        0        0        0        0        0        0       22
+   grupo 5        0        0       30        0        0        0        0        0        0        0
+   grupo 6        0        0        0        0        0        0        0        0       30        0
+   grupo 7        0        0        0        0        0        0        1        0        0        8
+   grupo 8        0       30        0        0        0        0        0        0        0        0
+   grupo 9        0        0        0       29        0        0        0        0        0        0
+
+   Grupos de k-medias (k = 10) con Normas: U2 + U3: cuántos genomas de cada especie cayeron en cada grupo
+           C.canine   C.duck  C.goose C.parrot C.pigeon C.porcin C.porcin C.porcin C.porcin  Cy.foca
+   grupo 0        0        0        0        0        0       30       29        0        0        0
+   grupo 1        0        0        0       29        0        0        0        0        0        0
+   grupo 2        0        0        0        0        0        0        0       30        0        0
+   grupo 3        0       28        0        0        0        0        0        0        0        0
+   grupo 4        0        0        0        0        0        0        1        0        0        8
+   grupo 5        0        0       30        0        0        0        0        0        0        0
+   grupo 6        0        0        0        1       30        0        0        0        0        0
+   grupo 7        0        0        0        0        0        0        0        0       30        0
+   grupo 8       30        0        0        0        0        0        0        0        0        0
+   grupo 9        0        2        0        0        0        0        0        0        0       22
+
+3. Sin etiquetas con TODOS los genomas distintos de las 10 especies (7434; desbalanceado):
+  Circovirus canine (293), Circovirus duck (466), Circovirus goose (205), Circovirus parrot (499), Circovirus pigeon (694), Circovirus porcine1 (78), Circovirus porcine2 (3894), Circovirus porcine3 (1177), Circovirus porcine4 (72), Cyclovirus foca (56)
+  características                  k=10: Rand / pureza / emparejado | grupos que ocupa la especie mayor
+  proporciones de letras           0.92 / 0.97 / 0.96 | Circovirus porcine2 reparte su 95 % en 1 grupos
+  pares de letras                  0.94 / 0.99 / 0.98 | Circovirus porcine2 reparte su 95 % en 1 grupos
+  largo + proporciones             0.92 / 0.97 / 0.96 | Circovirus porcine2 reparte su 95 % en 1 grupos

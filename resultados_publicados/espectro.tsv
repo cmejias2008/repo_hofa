@@ -1,0 +1,91 @@
+genero	d	real	markov2
+(sin género)	1	0	0.7000
+(sin género)	2	0	0.7000
+(sin género)	3	0	0.8000
+(sin género)	4	0	1.2000
+(sin género)	5	3	0.6000
+(sin género)	6	0	0.5500
+(sin género)	7	1	0.1500
+(sin género)	8	3	1.1500
+(sin género)	9	0	0.6000
+(sin género)	10	3	0.3000
+(sin género)	11	3	0.6000
+(sin género)	12	0	0.7500
+(sin género)	13	0	0.4500
+(sin género)	14	0	0.4000
+(sin género)	15	0	0.6000
+(sin género)	16	3	0.9000
+(sin género)	17	0	0.4000
+(sin género)	18	0	0.7500
+(sin género)	19	0	0.4500
+(sin género)	20	3	0.3500
+(sin género)	21	0	0.9500
+(sin género)	22	2	0.3500
+(sin género)	23	1	0.5000
+(sin género)	24	0	0.5500
+(sin género)	25	0	0.1000
+(sin género)	26	3	0.2500
+(sin género)	27	0	0.4000
+(sin género)	28	0	0.5500
+(sin género)	29	0	0.1000
+(sin género)	30	2	0.0500
+Circovirus	1	29	27.5000
+Circovirus	2	15	21.9000
+Circovirus	3	17	13.6000
+Circovirus	4	15	9.0500
+Circovirus	5	13	5.5500
+Circovirus	6	26	7.1500
+Circovirus	7	25	6.7500
+Circovirus	8	36	6.4000
+Circovirus	9	10	6.7000
+Circovirus	10	40	5.9500
+Circovirus	11	27	5.9500
+Circovirus	12	7	6.1500
+Circovirus	13	13	6.6000
+Circovirus	14	15	5.8500
+Circovirus	15	33	5.4500
+Circovirus	16	5	7.1500
+Circovirus	17	13	6.0000
+Circovirus	18	13	5.6000
+Circovirus	19	5	6.6000
+Circovirus	20	14	6.5000
+Circovirus	21	5	5.9000
+Circovirus	22	3	5.8000
+Circovirus	23	3	6.4500
+Circovirus	24	11	7.6500
+Circovirus	25	8	5.9500
+Circovirus	26	4	5.8000
+Circovirus	27	4	5.4000
+Circovirus	28	5	5.9500
+Circovirus	29	5	4.6500
+Circovirus	30	4	4.9500
+Cyclovirus	1	129	49.9000
+Cyclovirus	2	110	49.8000
+Cyclovirus	3	59	24.5500
+Cyclovirus	4	43	20.7000
+Cyclovirus	5	37	13.1000
+Cyclovirus	6	41	12.2500
+Cyclovirus	7	13	11.4000
+Cyclovirus	8	34	11.4500
+Cyclovirus	9	14	9.7000
+Cyclovirus	10	35	10.2500
+Cyclovirus	11	52	9.5000
+Cyclovirus	12	48	9.4500
+Cyclovirus	13	32	9.0500
+Cyclovirus	14	65	8.6500
+Cyclovirus	15	11	9.4000
+Cyclovirus	16	9	9.6500
+Cyclovirus	17	6	8.5000
+Cyclovirus	18	7	9.9000
+Cyclovirus	19	6	9.6500
+Cyclovirus	20	5	8.1500
+Cyclovirus	21	9	8.8500
+Cyclovirus	22	8	8.9500
+Cyclovirus	23	8	7.9500
+Cyclovirus	24	2	8.2000
+Cyclovirus	25	6	7.6000
+Cyclovirus	26	5	8.0000
+Cyclovirus	27	7	9.1500
+Cyclovirus	28	8	8.9500
+Cyclovirus	29	5	9.2500
+Cyclovirus	30	6	9.1000

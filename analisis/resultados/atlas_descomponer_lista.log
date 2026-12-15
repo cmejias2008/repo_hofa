@@ -1,0 +1,85 @@
+=== atlas_descomponer lista · 2026-12-14 09:46 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+LAS 20 VENTANAS DE C3 QUE MÁS APORTAN; tallos >= 7 pares en letras reales NO borradas (cola: T en las 8 después / A en las 8 antes):
+  v6179 [3089500-3090000) z +5.3; borrado 0%; genes galP(+), yggI(+); categorías inicio_gen_150,fin_gen_100; RegulonDB a <200: -
+      k11 gc3 lazo4 @3089937 colaT 6 colaA 2: tcaatcccGTTTTGCTGTTGGAAAACAGTGAAGCttttattg
+      k10 gc4 lazo18 @3089700 colaT 4 colaA 1: ctcccatcGCGGAGGAAGCCACCTCTTGCAGTCATCTTTTCTTCGCtctatcct
+      k8 gc5 lazo8 @3089687 colaT 3 colaA 2: ctccccaaGCTTCCTCCCATCGCGGAGGAAGCcacctctt
+  v4494 [2247000-2247500) z +5.2; borrado 6%; genes cirA(-), lysP(-); categorías fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k9 gc4 lazo9 @2247295 colaT 2 colaA 3: acctgaacGGTACGGCAGATCGTTAATGTCGTGTCcctgcaat
+      k9 gc3 lazo10 @2247087 colaT 5 colaA 2: gcgggaacTTCATTTCGCTGTAGCGTACGAAGTGAGttccttta
+      k8 gc4 lazo27 @2247429 colaT 2 colaA 2: ataccgtcTGGTTGCCAAACATGGAGGTCAGGAAGCACAGACCGGCAATCAccgtcgtc
+  v7642 [3821000-3821500) z +5.0; borrado 0%; genes ligB(-), gmk(+); categorías inicio_gen_150,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k8 gc5 lazo30 @3821087 colaT 1 colaA 0: gtgctctgGCTGGCGACCAGGCCGGACAGACCGCCCACACAGATGATTGCCAGCacaagata
+      k8 gc3 lazo19 @3821383 colaT 2 colaA 4: taataagcTCGTATGTAGGCTTTATTTCGCTAATCACATACGAaagatact
+      k7 gc4 lazo3 @3821357 colaT 2 colaA 1: gctacgtcACATGGCCGCGCCGTGTataataag
+  v8076 [4038000-4038500) z +4.8; borrado 0%; ARN ANOTADO; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k11 gc7 lazo4 @4038463 colaT 0 colaA 3: gggagacaCACGGCGGGTGCTAACGTCCGTCGTGaagaggga
+      k8 gc3 lazo14 @4038202 colaT 1 colaA 1: acccggtgATCTAGCCATGGGCAGGTTGAAGGTTGGGTaacactaa
+      k8 gc2 lazo13 @4038317 colaT 1 colaA 3: aaaccgggAGATAGCTGGTTCTCCCCGAAAGCTATTTaggtagcg
+  v3428 [1714000-1714500) z +4.5; borrado 7%; genes dtpA(+), gstA(+); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k9 gc3 lazo9 @1714046 colaT 4 colaA 1: tcctgaccACTGCCGGTGCAAACCTGATTGGTGGTtatgttgc
+      k8 gc5 lazo23 @1714402 colaT 2 colaA 0: ccgggtgcCTGCTCTCTCGCTTCCCATATCACCCTGCGTGAGAGCGGaaaggatt
+      k8 gc3 lazo8 @1714490 colaT 1 colaA 2: gtctcgaaAACGGTGACGATTACTTTGCCGTTaaccctaa
+  v4015 [2007500-2008000) z +4.2; borrado 7%; genes amyA(+), yedD(-), yedE(+); categorías inicio_gen_150,fin_gen_100; RegulonDB a <200: amyA(borrado)
+      k12 gc4 lazo29 @2007774 colaT 2 colaA 3: gtactcaaTGGTGTTACCGTCACGCTCAACCTCGTACAGCTCACGTTTTACGGTAACGTTAgtgagatc
+      k11 gc3 lazo14 @2007504 colaT 0 colaA 1: catctgggAGAGAATTACGGCAATAAAACCTGGCGTGATTTTCTggggaacc
+      k8 gc5 lazo5 @2007714 colaT 1 colaA 2: atccagcgCGGCGGCACACTCTGCTGTCGggcgatcc
+  v2700 [1350000-1350500) z +4.1; borrado 7%; genes yciW(-), fabI(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k7 gc3 lazo4 @1350433 colaT 0 colaA 2: ttgcggaaGTCTTTGATACCGGAGGCcgccagag
+      k7 gc3 lazo12 @1350406 colaT 4 colaA 2: gtaacggcTTCGCAATGAGCCAGCATTTTGCGGAagtctttg
+      k7 gc2 lazo23 @1350253 colaT 1 colaA 4: aacgattaTTTCAGTTCGAGTTCGTTCATTGCAGCAATGCTGAAAccgccgtc
+  v8683 [4341500-4342000) z +4.0; borrado 0%; genes melR(-), melA(+); categorías inicio_gen_150,intergenico_100; RegulonDB a <200: -
+      k20 gc6 lazo16 @4341777 colaT 1 colaA 2: ggtaatttATTCCCATAAACTCAGATTTACTGCTGCTTCACGCAGGATCTGAGTTTATGGGAATgctcaacc
+      k8 gc3 lazo27 @4341635 colaT 2 colaA 1: tggatggcTCTCTTTCCTGGAATATCAGAATTATGGCAGGAGTGAGGGAGGatgactgc
+      k8 gc3 lazo3 @4341572 colaT 4 colaA 3: acagcgacAGCGGGCTGCGGGTCTGTTtttcgtcg
+  v6907 [3453500-3454000) z +3.9; borrado 7%; genes rpsJ(-), gspB(-), gspA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: rpsJ-rplCDWB-rpsS-rplV-rpsC-rplP-rpmC-rpsQ(borrado)
+      k8 gc4 lazo15 @3453930 colaT 5 colaA 3: aacatgtcATTTCCCCTTCACTGTTGTTTCCGGGGAAATatttgctt
+      k8 gc3 lazo25 @3453568 colaT 3 colaA 0: tctcttcgCTTTCTTCCACAGTATTTTCTTCGTCTTCAGAAGAAGAGGGggcattct
+      k8 gc2 lazo16 @3453863 colaT 2 colaA 0: tttttgtcGGGAGAAGATACCAGGGTGACCTGTTTCTTTCtgctcacg
+  v6582 [3291000-3291500) z +3.9; borrado 0%; genes yraJ(+), yraK(+); categorías inicio_gen_150,fin_gen_100,baja_complejidad; RegulonDB a <200: -
+      k10 gc5 lazo19 @3291379 colaT 0 colaA 2: tgttgataTCCACATCCTGCGCTTATGCCTCCTCAGGAGGGTGTGGAgccgacag
+      k9 gc4 lazo11 @3291140 colaT 1 colaA 3: gccagcaaCGATGATACGGGGCAACAAAGTATCGTCGatgagggc
+      k8 gc5 lazo28 @3291113 colaT 2 colaA 3: ggtaaaccGTTGCCCTTTGGCGCTCTTGCCAGCAACGATGATACGGGGCAACaaagtatc
+  v5064 [2532000-2532500) z +3.7; borrado 6%; genes cysZ(+), cysK(+); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: -
+      k10 gc5 lazo8 @2532154 colaT 2 colaA 2: atcatgccCGTTGCCGTTTGTGGCGCGACGGCGATGtgggtcga
+      k8 gc3 lazo3 @2532357 colaT 2 colaA 1: attctctgAGCGGGTATGCTACCTGTTgtatccca
+      k8 gc2 lazo17 @2532189 colaT 2 colaA 0: gtgggtcgATTGCTATCGCGATAAACACGCGATGTGGCGGTaacaatct
+  v8421 [4210500-4211000) z +3.7; borrado 0%; ARN ANOTADO; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k11 gc7 lazo4 @4210987 colaT 0 colaA 3: gggagacaCACGGCGGGTGCTAACGTCCGTCGTGaagaggga
+      k8 gc3 lazo14 @4210726 colaT 1 colaA 1: acccggtgATCTAGCCATGGGCAGGTTGAAGGTTGGGTaacactaa
+      k8 gc2 lazo13 @4210841 colaT 1 colaA 3: aaaccgggAGATAGCTGGTTCTCCCCGAAAGCTATTTaggtagcg
+  v448 [224000-224500) z +3.7; borrado 0%; ARN ANOTADO; genes -; categorías rRNA,intergenico_100,repeticion_20; RegulonDB a <200: -
+      k10 gc3 lazo25 @224366 colaT 1 colaA 2: tttgttaaGTCAGATGTGAAATCCCCGGGCTCAACCTGGGAACTGCATCTGATactggcaa
+      k8 gc4 lazo7 @224021 colaT 0 colaA 2: ttagctagTAGGTGGGGTAACGGCTCACCTAggcgacga
+      k8 gc3 lazo7 @224224 colaT 3 colaA 3: gaggaaggGAGTAAAGTTAATACCTTTGCTCattgacgt
+  v5928 [2964000-2964500) z +3.6; borrado 6%; genes ppdB(-), ppdA(-), thyA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: lgt-thyA,thyA(borrado)
+      k11 gc6 lazo29 @2964043 colaT 2 colaA 0: cccgcgccTGGCTGGCGGTTTGCCATAGCCGTTGCGACTGCTGCCAGTATTGCCAGCCAtagagtcc
+      k8 gc3 lazo5 @2964276 colaT 3 colaA 4: ttgcaaaaTTTCGGGAAGGCGTCTCGAAGaatttaac
+      k8 gc3 lazo24 @2964192 colaT 2 colaA 2: gtatggagCGAGGAGAAAAAAAGACGAGGGCCAGTTTCTATTTCTTCGgcgcatct
+  v3396 [1698000-1698500) z +3.6; borrado 13%; genes hdhA(-), malI(-); categorías inicio_gen_150,fin_gen_100,intergenico_100; RegulonDB a <200: malI(borrado)
+      k10 gc4 lazo29 @1698186 colaT 1 colaA 6: aataataaGATTGCGTGAATGCGTCTCTTCATGGGTGATTTTTTGCATCATGCGATCcgcaagtg
+      k9 gc3 lazo26 @1698266 colaT 1 colaA 0: gcgctggcGTGCTGGCCCAGGTAACAGGTATATCATCAAGTGTGGTTGGTGTcgcatcgg
+      k8 gc0 lazo18 @1698067 colaT 2 colaA 5: cagtaaaaATAAAAGGCACCGCCTGTGTGCCACATTTTTTATcattaacc
+  v5546 [2773000-2773500) z +3.5; borrado 7%; genes yfjW(+); categorías inicio_gen_150,profago,intergenico_100; RegulonDB a <200: -
+      k8 gc2 lazo3 @2773190 colaT 2 colaA 3: aggtaggaACTTTGTCGTTGATAGAGTcttcagcc
+      k8 gc2 lazo19 @2773292 colaT 2 colaA 3: atcaacctTAAAGGCTTTATACATGGATTTGCTATGGCTTTTGtatcagaa
+      k8 gc1 lazo23 @2773233 colaT 4 colaA 2: tgtatcgaGTAATGAAATTGGTTGCTAGAAAGTCGATGATTTGTTGCgtatgatt
+  v2628 [1314000-1314500) z +3.5; borrado 0%; genes ompW(+), yciE(-); categorías inicio_gen_150,intergenico_100; RegulonDB a <200: yciE,yciGFE(borrado)
+      k11 gc3 lazo10 @1314078 colaT 3 colaA 1: agtgccttTGCGCATGAAGCAGGCGAATTTTTTATGCGTGcaggttct
+      k9 gc4 lazo20 @1314446 colaT 0 colaA 3: agaggcagGGCTTTCCGATCTCAGTCTGAAAGATTCCTGGGGAGCTgccgggca
+      k8 gc3 lazo22 @1314405 colaT 2 colaA 3: tacaccacCTTCTTTGATAATGGATTTAACGATCATGGCAAAGAGGcagggctt
+  v2031 [1015500-1016000) z +3.4; borrado 12%; genes pqiC(+), rmf(+), fabA(-); categorías inicio_gen_150,fin_gen_100,intergenico_100,baja_complejidad; RegulonDB a <200: rmf(borrado)
+      k10 gc2 lazo18 @1015672 colaT 1 colaA 3: gtaatcacTGTTTTCTTTTCCACCAGAAACCAGTATGAGGGAAACGaggcatga
+      k10 gc2 lazo17 @1015524 colaT 0 colaA 2: tctctaacGTGCGGAAAAATTTGTTCCTCTTCACATTTTTTGTACaaccgaca
+      k9 gc3 lazo12 @1015860 colaT 3 colaA 1: gccatggcGGACAGGGTAGTAATGGCCTGATTCTGTCTctttaaaa
+  v7315 [3657500-3658000) z +3.3; borrado 4%; ARN ANOTADO; genes hdeD(+); categorías fin_gen_100,ncRNA,intergenico_100,baja_complejidad; RegulonDB a <200: -
+      k14 gc7 lazo5 @3657584 colaT 3 colaA 1: ttgtcaccCGGATCATAGTCACTTGATGTGACTATGATCCGattaatac
+      k13 gc2 lazo6 @3657667 colaT 2 colaA 3: cactatcaTTGAAATAATTACCTGCTAGTGATTATTTCAAcctactga
+      k11 gc3 lazo21 @3657770 colaT 1 colaA 2: ggctgataTTTTCCGTAGTCAGGTTTAATGTTTTAAAAGTGCTGTGGGAAAgtgaacaa
+  v8898 [4449000-4449500) z +3.3; borrado 0%; genes chpB(+), ppa(-); categorías fin_gen_100,baja_complejidad; RegulonDB a <200: -
+      k11 gc4 lazo23 @4449436 colaT 2 colaA 2: gggaccagTACGTCAACCGGGTCACCGTCCAGAGACAGGGTGTGGTTGATGTAaccgtagt
+      k10 gc4 lazo16 @4449244 colaT 3 colaA 4: aagaagtgAGCGATTTGCGCTTTCAGCAGTTCAGGCAGATCGTTaacgtctt
+      k10 gc4 lazo12 @4449210 colaT 2 colaA 1: ccacttgcCTTTTTCGAGGTCTTTGTAGTGCTCGAAGAAGtgagcgat
+Tiempo 45 s

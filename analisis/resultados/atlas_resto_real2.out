@@ -1,0 +1,34 @@
+=== atlas_resto real2 · 2026-12-13 23:02 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+real medido (86 s)
+B y escalera (1476 s)
+
+PASO 0 (¿queda orden de tallos no básico?):
+  SIN ventanas de repeticiones (criterio), 8849 ventanas: z0 +3.08; S real -2.969e+04, fab -3.052e+04 (sd 263), B -3.019e+04; F (no básico) +1.639 [-2.481, +6.057]; escalera (fracción sin explicar): Markov 3: +1.550; Markov 4: +1.413; Markov 5: +1.639
+  CRITERIO paso 0: no se ve orden de tallos no básico con esta potencia; cota = extremo de F
+  con todas las ventanas (descriptivo), 9283 ventanas: z0 +3.61; S real -3.104e+04, fab -3.196e+04 (sd 248), B -3.164e+04; F (no básico) +1.544 [+0.741, +4.977]; escalera (fracción sin explicar): Markov 3: +1.452; Markov 4: +1.412; Markov 5: +1.544
+
+PASO 1 (¿dónde?):
+  ventanas calientes: 0 de 9283; positivas 0, negativas 0
+
+PASO 2 (¿qué es?) z sumado por categoría (todas sus ventanas), contra las 20 fabricadas:
+  baja_complejidad    1017 ventanas: z sumado +4.39; resto medio por ventana +0.326 (sd fab por ventana 2.73)
+  fin_gen_100         3183 ventanas: z sumado +7.40; resto medio por ventana +0.356 (sd fab por ventana 2.42)
+  inicio_gen_150      4845 ventanas: z sumado +4.22; resto medio por ventana +0.146 (sd fab por ventana 2.36)
+  intergenico_100     2788 ventanas: z sumado +7.42; resto medio por ventana +0.373 (sd fab por ventana 2.62)
+  misc_otro             79 ventanas: z sumado +0.29; resto medio por ventana +0.0583 (sd fab por ventana 1.47)
+  mobile_element       146 ventanas: z sumado -3.05; resto medio por ventana -0.606 (sd fab por ventana 2.38)
+  ncRNA                139 ventanas: z sumado +2.07; resto medio por ventana +0.567 (sd fab por ventana 2.73)
+  profago              347 ventanas: z sumado +0.55; resto medio por ventana +0.0579 (sd fab por ventana 2.45)
+  rRNA                  78 ventanas: z sumado +6.55; resto medio por ventana +1.7 (sd fab por ventana 2.95)
+  rep_origin             1 ventanas: z sumado +2.06; resto medio por ventana +6.27 (sd fab por ventana 2.98)
+  repeticion_20        661 ventanas: z sumado +2.98; resto medio por ventana +0.388 (sd fab por ventana 2.57)
+  solape_CDS           773 ventanas: z sumado +1.83; resto medio por ventana +0.147 (sd fab por ventana 2.1)
+  tRNA                  68 ventanas: z sumado +2.34; resto medio por ventana +0.615 (sd fab por ventana 2.84)
+  CHEQUEO POSITIVO fijado (fin_gen_100 > 3): z +7.40 -> SE CUMPLE
+  descriptivo: ventanas sin ninguna categoría (3095): z sumado -3.64
+  descriptivo: fin_gen_100 sin ARN (3058): z sumado +7.13; resto del genoma fuera de fin_gen_100 (6100): -1.06
+
+Tiempo total 1481 s
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.6 GB

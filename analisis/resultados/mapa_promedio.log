@@ -1,0 +1,104 @@
+[00:09:03] nulo 40/132
+[00:09:37] nulo 80/132
+[00:10:14] nulo 120/132
+[00:10:58] plantado 10 40/132
+[00:11:32] plantado 10 80/132
+[00:12:04] plantado 10 120/132
+[00:12:54] plantado 20 40/132
+[00:13:44] plantado 20 80/132
+[00:14:35] plantado 20 120/132
+[00:15:41] plantado 40 40/132
+[00:16:34] plantado 40 80/132
+[00:17:28] plantado 40 120/132
+El mapa cercano promediado entre 132 especies independientes (criterios en el encabezado de mapa_promedio.py).
+
+VALIDACIÓN
+   (a) Sin estructura: X máximo 18 (esperado 6.6); casillas que pasan 0; filas que pasan 0.
+   (b) Plantado en 10 sitios por genoma: casilla (3,7) X = 85 (p = 3.7e-76, PASA); puesto 1 de 5050; casillas que pasan 1.
+   (b) Plantado en 20 sitios por genoma: casilla (3,7) X = 123 (p = 1.5e-147, PASA); puesto 1 de 5050; casillas que pasan 2.
+   (b) Plantado en 40 sitios por genoma: casilla (3,7) X = 132 (p = 1.8e-172, PASA); puesto 1 de 5050; casillas que pasan 9.
+
+[00:19:19] reales 40/264
+[00:20:42] reales 80/264
+[00:21:48] reales 120/264
+[00:22:49] reales 160/264
+[00:23:57] reales 200/264
+[00:25:04] reales 240/264
+[00:25:42] mapas reales listos (17.5 min)
+[00:27:48] zonas 40/176
+[00:29:47] zonas 80/176
+[00:31:47] zonas 120/176
+[00:33:44] zonas 160/176
+El mapa cercano promediado entre 132 especies independientes (criterios en el encabezado de mapa_promedio.py).
+
+VALIDACIÓN
+   (a) Sin estructura: X máximo 18 (esperado 6.6); casillas que pasan 0; filas que pasan 0.
+   (b) Plantado en 10 sitios por genoma: casilla (3,7) X = 85 (p = 3.7e-76, PASA); puesto 1 de 5050; casillas que pasan 1.
+   (b) Plantado en 20 sitios por genoma: casilla (3,7) X = 123 (p = 1.5e-147, PASA); puesto 1 de 5050; casillas que pasan 2.
+   (b) Plantado en 40 sitios por genoma: casilla (3,7) X = 132 (p = 1.8e-172, PASA); puesto 1 de 5050; casillas que pasan 9.
+
+RESULTADOS
+== Señal C: 5 casillas pasan de 5050; 5 filas pasan de 100.
+   Casillas con mayor X: (3,3) 29, (9,9) 28, (6,6) 27, (1,3) 22, (21,21) 21, (45,87) 20, (9,12) 19, (6,69) 19, (9,54) 19, (3,48) 18, (6,9) 18, (12,12) 18, (2,3) 18, (12,21) 18, (27,27) 18
+   Filas con mayor X: h=3 44, h=21 21, h=6 21, h=2 19, h=15 18, h=9 16, h=18 15, h=24 15, h=14 14, h=92 14, h=39 13, h=90 13
+   Exceso sumado por mayor salto: <=3: 8 %, <=5: 11 %, <=10: 26 %, <=25: 53 %, <=50: 74 %, <=100: 100 %
+   Casillas con ambos saltos múltiplos de 3: 53 % del exceso (11 % de las casillas).
+   Réplica A a B: X medio 6.0 en la otra mitad (esperado 3.3; p=4.8e-10, SE REPITE). M3 conserva 13 %, M4 16 %.
+   Réplica B a A: X medio 5.8 en la otra mitad (esperado 3.3; p=1.1e-08, SE REPITE). M3 conserva 14 %, M4 37 %.
+
+== Señal G: 3 casillas pasan de 5050; 3 filas pasan de 100.
+   Casillas con mayor X: (3,3) 35, (9,9) 25, (3,12) 21, (6,6) 20, (30,30) 20, (3,42) 19, (1,3) 19, (1,4) 19, (2,4) 19, (2,9) 18, (5,15) 18, (2,3) 17, (18,18) 17, (3,14) 17, (62,65) 17
+   Filas con mayor X: h=3 37, h=9 21, h=21 18, h=15 17, h=2 17, h=12 16, h=7 15, h=43 15, h=70 14, h=6 14, h=8 14, h=28 13
+   Exceso sumado por mayor salto: <=3: 7 %, <=5: 12 %, <=10: 29 %, <=25: 58 %, <=50: 79 %, <=100: 100 %
+   Casillas con ambos saltos múltiplos de 3: 23 % del exceso (11 % de las casillas).
+   Réplica A a B: X medio 5.8 en la otra mitad (esperado 3.3; p=6.1e-09, SE REPITE). M3 conserva 3 %, M4 14 %.
+   Réplica B a A: X medio 6.0 en la otra mitad (esperado 3.3; p=9.2e-10, SE REPITE). M3 conserva 7 %, M4 26 %.
+
+LETRAS. Casillas con mayor X: cuántas veces las 4 posiciones son la misma letra (y 3 de 4), real frente a 5 M2, sumado en todas las especies (descriptivo).
+   C (3,3): todas C: 4332 vs 2857 (razón 1.52); 3 de 4: 20800 vs 19058 (razón 1.09).
+   C (9,9): todas C: 3701 vs 2781 (razón 1.33); 3 de 4: 19494 vs 18992 (razón 1.03).
+   C (6,6): todas C: 3815 vs 2795 (razón 1.36); 3 de 4: 19698 vs 18986 (razón 1.04).
+   C (1,3): todas C: 1339 vs 895 (razón 1.50); 3 de 4: 9880 vs 9453 (razón 1.05).
+   C (21,21): todas C: 3613 vs 2780 (razón 1.30); 3 de 4: 19178 vs 18940 (razón 1.01).
+   C (45,87): todas C: 853 vs 642 (razón 1.33); 3 de 4: 9339 vs 8640 (razón 1.08).
+   G (3,3): todas G: 5732 vs 3920 (razón 1.46); 3 de 4: 23836 vs 22324 (razón 1.07).
+   G (9,9): todas G: 5180 vs 3887 (razón 1.33); 3 de 4: 22766 vs 22329 (razón 1.02).
+   G (3,12): todas G: 1928 vs 1013 (razón 1.90); 3 de 4: 13290 vs 11406 (razón 1.17).
+   G (6,6): todas G: 5233 vs 3864 (razón 1.35); 3 de 4: 23416 vs 22521 (razón 1.04).
+   G (30,30): todas G: 4579 vs 3836 (razón 1.19); 3 de 4: 22396 vs 22474 (razón 1.00).
+   G (3,42): todas G: 1603 vs 1020 (razón 1.57); 3 de 4: 13038 vs 11416 (razón 1.14).
+
+CAUSA POR ZONA, 88 especies, cerca(25). % del exceso sobre M2 (criterio: borrar <= 25, bloque >= 75, implantar >= 50).
+   C fuera de Rep y Cap   (88 especies): borrar deja    32 %, bloque conserva    91 %, implantar recupera    51 %.  no cumple
+   C inicio de Cap        (88 especies): borrar deja    54 %, bloque conserva    93 %, implantar recupera     3 %.  no cumple
+   C las dos juntas       (88 especies): borrar deja   -15 %, bloque conserva    92 %, implantar recupera    58 %.  CAUSA
+   G fuera de Rep y Cap   (88 especies): borrar deja    17 %, bloque conserva    98 %, implantar recupera    59 %.  CAUSA
+   G inicio de Cap        (88 especies): borrar deja    85 %, bloque conserva    92 %, implantar recupera     1 %.  no cumple
+   G las dos juntas       (88 especies): borrar deja     8 %, bloque conserva    92 %, implantar recupera    44 %.  no cumple
+
+LECTURA DIRECTA (descriptivo): tramo de 51 letras con más aporte a cerca(25) en las especies con mayor exceso, y distancia al motivo de origen.
+   Señal C: 76 especies con motivo de origen hallado; a menos de 60 letras de él está 21 % del exceso (7 % del genoma).
+      C Cy. namu           pos     7 fuera de Rep y Cap   ACCCGCGACTTCGTCCCACTACTTCGTCCCACTTCTCTCTACAGCCACCAC
+      C Cy. ibimonyo       pos  1566 fuera de Rep y Cap   CGGCTGCGCCTCGGATCAATACGTAGCGCAGCCGCCCTTACCCCCCCCCCC
+      C chauvesouris       pos  1732 Cap 0-10 %           CGCCCCGCGCCACTCTGCGTCTGCGCGTGTTTCGGCGCCATCTTCTCCTTC
+      C Cy. adie           pos  1588 fuera de Rep y Cap   CTCCCCCAGCTCGCCCCCCCGCCCCCCCCCCCTCCGGTACGCTCCGGGGGG
+      C Cy. kiroptero      pos  1469 Cap 0-10 %           CGCCTTCGAAATATACGACGTCTCCTCCTTAGCAACAGAGGCCTCCGCCGC
+      C Cy. bastao         pos  1714 fuera de Rep y Cap   ACGCACGCTCTGTCTCAATATATAGCGCGCCGCGCCCCCTCCCCCCCCCGG
+      C vleermuis          pos  1709 Cap 0-10 %           CTCCGCCCTCTGCCACGCCTTCTGCGGTACACCATCTAAAAAAGTGAGCCC
+      C mink               pos  1742 fuera de Rep y Cap   CCCGGCACTTCGGCACACCTCGGCACACCTCGGCACATCAGCGCTAATGAT
+      C dever              pos   560 Rep 50-60 %          AGTCTTCATTCTGATTGGCCCTCCTGGATGCGGAAAGAGCCGCTACGCGTT
+      C naaleeli           pos  1694 fuera de Rep y Cap   CCTATAAAGTGGGAGCCGAAGTTGCCGTATATTATTACCGGCAACTTCGGC
+   Señal G: 76 especies con motivo de origen hallado; a menos de 60 letras de él está 6 % del exceso (7 % del genoma).
+      G Cy. namu           pos    72 fuera de Rep y Cap   GGGGGCCACCGGCCTCGGCCGGCGGGGGGGGGGGGGGGGCCGGCCGGGGTT
+      G Cy. libelula       pos   146 fuera de Rep y Cap   GGGGGGGGGGGTGGGCGCGGGGGGCGGGTGTGAGGGCCGGTAGGCCCGTTC
+      G Cy. ibimonyo       pos  1625 fuera de Rep y Cap   GCGGGGGGGGAAGGGGGGGGGGGGTCGCGGCTGTGAGCGAGGGAACATCTA
+      G Cy. moosa          pos  1638 fuera de Rep y Cap   GCGGGGGGGGAGGGGTGGGGGTGGCAGCTGTGAGCGAGGGAACATGGAGGG
+      G Cy. doi            pos  1651 fuera de Rep y Cap   CGAGCCCCGCCCCGCGAAGCGGGGGGGGGCGGGGGGAAGTCGGGAGCGCGA
+      G Cy. prilep         pos  1673 fuera de Rep y Cap   GCGAGCGGAGCGAGCGCAGGGCTGGGGGGAGGGTGCAGGAGAGGGGGGGCG
+      G Cy. mier           pos  1659 fuera de Rep y Cap   GCGGGGGGGGGGGGGTGGGGGTGGCAGCTGGAGCGAGGATACATGCAAGGA
+      G Cy. rotte          pos    85 fuera de Rep y Cap   CGGAGCGAAGCGAACGGGGGGGGGAAGGGGGGGGGACAGCCGCTGCGTCTA
+      G Cy. bastao         pos  1740 fuera de Rep y Cap   GCGCCGCGCCCCCTCCCCCCCCCGGAGCGAAGCGGAGGGGGGGGGGATGGG
+      G Cy. sawya          pos   111 fuera de Rep y Cap   GCGGGGGGGGGGCGGTGGGGCAGGCGGGAGCGCGAGGGCTCAAGGTCTTTT
+
+[00:34:39] listo en 26.4 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 0.4 GB

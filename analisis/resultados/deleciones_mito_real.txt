@@ -1,0 +1,8 @@
+deleciones_mito, etapa real, 2026-12-01 22:04
+deleciones en el arco (MitoBreak) 1128; con los dos cortes en 5800-16099: 1043; estudios 237, el mayor 198; casillas distintas 750
+  dA: +0.0364 nats por deleción, IC 95 % por estudios [+0.0108, +0.0669]
+  dR: +0.0137 nats por deleción, IC 95 % por estudios [-0.0034, +0.0404]
+  dR|A: +0.0005 nats por deleción, IC 95 % por estudios [-0.0078, +0.0114]
+  variantes elegidas por grupo (A en base+A; R en base+R; R en base+A+R): g0: A(1), R(8,12), R(16,30); g1: A(1), R(4,8), R(4,8); g2: A(1), R(8,12), R(16,30); g3: A(1), R(4,8), R(16,30); g4: A(1), R(8,12), R(16,30)
+C1 (humano): NO PASA -> C3: inconcluso con límite; se descarta un aporte de U3 sobre el rival mayor que ~0.01 nats por deleción
+tiempo total 9 s

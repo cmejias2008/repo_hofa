@@ -1,0 +1,29 @@
+=== u3_espejo origen · 2026-12-14 12:32 ===
+letras entre genes que quedan (sin elementos conocidos ±20): convergente 48750, divergente 124016, tandem 227716
+  orden 5: primer fabricado 52 s
+  orden 7: primer fabricado 542 s
+fabricados medidos: 1160 s
+
+V1 orden 5: celdas con |z| > 3: 1 de 150
+REAL contra orden 5 (z; exceso en horquillas de 10 pares = 40 unidades de R):
+  d                    convergente              divergente                  tandem        total
+   1- 5      +0.96 (    +25)         +0.62 (    +41)         -1.22 (    -92)         -0.30
+   6-10      +1.50 (    +43)         +4.12 (   +197)         +5.80 (   +366)         +6.84
+  11-20      +6.46 (   +225)         +8.36 (   +450)        +11.93 (   +815)        +16.65
+  21-35      +3.78 (   +159)         +7.25 (   +551)        +10.41 (   +945)        +18.89
+  36-50      +3.08 (   +153)         +7.47 (   +349)         +6.27 (   +633)         +9.44
+  todas d    +6.71                  +10.32                  +16.59                  +28.33
+  exceso por cada 1.000 letras (horquillas de 10): convergente +12.4, divergente +12.8, tandem +11.7
+
+V1 orden 7: celdas con |z| > 3: 1 de 150
+REAL contra orden 7 (z; exceso en horquillas de 10 pares = 40 unidades de R):
+  d                    convergente              divergente                  tandem        total
+   1- 5      +1.05 (    +30)         +1.67 (    +76)         -0.06 (     -4)         +1.12
+   6-10      +1.57 (    +36)         +3.22 (   +143)         +6.98 (   +317)         +8.29
+  11-20      +6.55 (   +230)         +8.34 (   +416)        +10.72 (   +850)        +15.19
+  21-35      +2.46 (   +153)         +6.51 (   +555)         +7.47 (   +994)         +9.51
+  36-50      +4.56 (   +168)         +4.20 (   +361)         +7.58 (   +658)         +8.22
+  todas d    +6.42                   +9.37                  +12.82                  +15.22
+  exceso por cada 1.000 letras (horquillas de 10): convergente +12.7, divergente +12.5, tandem +12.4
+
+Tiempo 1179 s

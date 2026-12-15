@@ -1,0 +1,14 @@
+=== u3_espejo v0 · 2026-12-14 10:41 ===
+V0a rápida vs directa (20 ventanas de 140): dif. relativa máx 1.0e-14 -> OK
+V0b tallo k=10: exceso medio 276.6 (sd del fondo por ventana 2352.1); predicción 240; razón 1.153 -> FUERA; señal/ruido de UNA horquilla 0.12
+V0b tallo k=15: exceso medio 898.3 (sd del fondo por ventana 2576.1); predicción 840; razón 1.069 -> OK; señal/ruido de UNA horquilla 0.35
+V0c otra hebra: dif. relativa máx 5.8e-15 -> OK
+tiempo: 23 s por genoma (extrapolado de 1.000 ventanas). Total 5 s
+=== u3_espejo v0 · 2026-12-14 10:42 ===
+V0a rápida vs directa (20 ventanas de 140): dif. relativa máx 1.7e-14 -> OK
+V0b' k=10 con vecinos que no se aparean: razón 1.901; PERFIL: Pmax con horquilla 536 vs sin horquilla 519 (sd 129) -> señal/ruido 0.1; fracción sobre el percentil 99 del fondo: 2%
+V0b tallo k=10: exceso medio 276.6 (sd del fondo por ventana 2352.1); predicción 240; razón 1.153 -> FUERA; señal/ruido de UNA horquilla 0.12
+V0b' k=15 con vecinos que no se aparean: razón 1.107; PERFIL: Pmax con horquilla 922 vs sin horquilla 515 (sd 125) -> señal/ruido 3.2; fracción sobre el percentil 99 del fondo: 38%
+V0b tallo k=15: exceso medio 744.0 (sd del fondo por ventana 2635.9); predicción 840; razón 0.886 -> OK; señal/ruido de UNA horquilla 0.28
+V0c otra hebra: dif. relativa máx 1.4e-15 -> OK
+tiempo: 22 s por genoma (extrapolado de 1.000 ventanas). Total 8 s

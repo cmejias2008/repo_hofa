@@ -1,0 +1,30 @@
+=== atlas_resto validar · 2026-12-13 19:42 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (3 s)
+fabricadas 0-4: 315 s
+fabricadas 5-9: 320 s
+fabricadas 10-14: 319 s
+fabricadas 15-19: 315 s
+
+V1 (seudo-real = fabricada i contra las otras 19):
+  0: z0 sin rep [-1.29 -0.76  0.63], con todas [-1.   -0.84  0.98]; ventanas calientes 8
+  1: z0 sin rep [-1.09 -0.86 -0.51], con todas [-0.99 -0.75 -0.36]; ventanas calientes 4
+  2: z0 sin rep [-1.09  0.76  0.43], con todas [-1.16  0.4   0.87]; ventanas calientes 8
+  3: z0 sin rep [ 2.91 -0.21 -2.19], con todas [ 2.99 -0.47 -2.14]; ventanas calientes 5
+  4: z0 sin rep [-0.08  2.25 -0.11], con todas [-0.45  2.7  -0.49]; ventanas calientes 2
+  5: z0 sin rep [0.5  1.77 0.72], con todas [0.07 1.39 0.33]; ventanas calientes 10
+  6: z0 sin rep [ 0.42 -0.43 -1.11], con todas [ 0.93 -0.26 -0.27]; ventanas calientes 13
+  7: z0 sin rep [ 1.44 -0.21 -0.7 ], con todas [ 1.24 -0.31 -1.28]; ventanas calientes 8
+  8: z0 sin rep [0.24 1.44 0.28], con todas [0.29 1.73 1.06]; ventanas calientes 3
+  9: z0 sin rep [-1.08 -0.45 -0.94], con todas [-0.8  -0.16 -1.28]; ventanas calientes 8
+V1: 10/10 con |z0| <= 3 en las 3 señales; calientes en promedio 6.9 -> FALLA
+
+V2 (potencia; seudo-real = fabricada 0, plantada en 30 ventanas):
+  (a) ventanas con >= 4 huecos de 25 letras fuera de genes: 1513; se plantan 30
+  (a) 1 horquilla(s) por ventana: detectadas 0/30 (0%); calientes fuera de las plantadas 8; z0 sin rep [-1.3 -0.8  0.7]; z medio en plantadas [ 0.2 -0.2  0.3]
+  (a) 2 horquilla(s) por ventana: detectadas 0/30 (0%); calientes fuera de las plantadas 8; z0 sin rep [-1.4 -0.7  0.7]; z medio en plantadas [0.  0.  0.4]
+  (a) 4 horquilla(s) por ventana: detectadas 0/30 (0%); calientes fuera de las plantadas 8; z0 sin rep [-1.4 -0.7  0.8]; z medio en plantadas [-0.  -0.1  0.4]
+  (b) eps 0.5 (2709 codones cambiados): detectadas 0/30 (0%); calientes fuera de las plantadas 8; z0 sin rep [-1.3 -0.6  0.6]; z medio en plantadas [-0.   0.4 -0. ]
+  (b) eps 1.0 (5432 codones cambiados): detectadas 0/30 (0%); calientes fuera de las plantadas 8; z0 sin rep [-1.2 -0.9  0.7]; z medio en plantadas [ 0.1 -0.   0. ]
+V2: mejor fracción detectada 0% -> NO LLEGA: se para antes del real
+
+VEREDICTO validación: V1 FALLA, V2 no llega. Tiempo total 1281 s

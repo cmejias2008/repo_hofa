@@ -1,0 +1,22 @@
+[21:57:35] 143 especies; largos 1680-2379
+[22:02:22] 10/143
+[22:05:51] 20/143
+[22:08:40] 30/143
+[22:12:29] 40/143
+[22:15:45] 50/143
+[22:19:21] 60/143
+[22:22:08] 70/143
+[22:25:18] 80/143
+[22:27:59] 90/143
+[22:31:09] 100/143
+[22:35:32] 110/143
+[22:41:22] 120/143
+[22:46:16] 130/143
+[22:49:43] 140/143
+[22:51:47] medición por especie lista (54.2 min)
+[22:51:57] 13 combinaciones pasan; 1716 escaleras y 293 especies con 199 controles
+[22:56:45] escaleras 50/1716
+[23:01:05] escaleras 100/1716
+[23:05:07] escaleras 150/1716
+/opt/anaconda3/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-abb72d2d', '/mp-t3dvpo46', '/mp-5pwil_dn', '/mp-i15uw6fv', '/mp-c4_2p26h'}
+  warnings.warn(

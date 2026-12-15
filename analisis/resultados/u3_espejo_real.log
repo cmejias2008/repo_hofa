@@ -1,0 +1,83 @@
+=== u3_espejo real · 2026-12-14 11:25 ===
+genoma 4641652 letras; 4292 genes en el modelo (85.5% del genoma); fuera de CDS 13.7%; 2320 ventanas de 2000; con > 10 % de repeticiones de 20 letras: 126 (2 s)
+ventanas de 500: 9283; con > 10 % de repeticiones: 434; categorías: baja_complejidad 1017, fin_gen_100 3183, inicio_gen_150 4845, intergenico_100 2788, misc_otro 79, mobile_element 146, ncRNA 139, profago 347, rRNA 78, rep_origin 1, repeticion_20 661, solape_CDS 773, tRNA 68
+real medido: 23 s
+Por categoría (z sumado contra las 20; descriptivo):
+  baja_complejidad    1017 ventanas  z +13.15
+  fin_gen_100         3183 ventanas  z +13.97
+  inicio_gen_150      4845 ventanas  z +9.71
+  intergenico_100     2788 ventanas  z +17.22
+  misc_otro             79 ventanas  z +2.44
+  mobile_element       146 ventanas  z +2.68
+  ncRNA                139 ventanas  z +5.41
+  profago              347 ventanas  z +6.83
+  rRNA                  78 ventanas  z -0.76
+  repeticion_20        661 ventanas  z +10.45
+  solape_CDS           773 ventanas  z +2.98
+  tRNA                  68 ventanas  z +0.97
+  sin categoría       3095 ventanas  z +0.38  (casi todo interior de genes)
+
+=== zonas normales ===
+  C0 nada            exceso   +923.9  z sumado +14.66  (fin_gen +13.97, intergénico +17.22, fuera +1.32)
+  C1a RegulonDB      exceso   +818.4  z sumado +12.99  (fin_gen +12.20, intergénico +15.64, fuera +1.29)
+  C1b + regla (B)    exceso   +573.6  z sumado +9.10  (fin_gen +8.22, intergénico +11.89, fuera +1.01)
+  C2 + REP = C3      exceso   +490.9  z sumado +7.79  (fin_gen +6.97, intergénico +10.21, fuera +1.01)
+  fracción explicada por C1a RegulonDB      +0.11 [+0.08, +0.15]
+  fracción explicada por C1b + regla (B)    +0.27 [+0.21, +0.32]
+  fracción explicada por C2 + REP = C3      +0.09 [+0.06, +0.12]
+
+=== zonas agrandadas ±20 ===
+  C0 nada            exceso   +923.9  z sumado +14.66  (fin_gen +13.97, intergénico +17.22, fuera +1.32)
+  C1a RegulonDB      exceso   +801.8  z sumado +12.73  (fin_gen +12.12, intergénico +15.13, fuera +1.32)
+  C1b + regla (B)    exceso   +538.9  z sumado +8.55  (fin_gen +7.79, intergénico +11.06, fuera +0.80)
+  C2 + REP = C3      exceso   +445.8  z sumado +7.08  (fin_gen +6.26, intergénico +9.14, fuera +0.80)
+  fracción explicada por C1a RegulonDB      +0.13 [+0.09, +0.18]
+  fracción explicada por C1b + regla (B)    +0.28 [+0.23, +0.35]
+  fracción explicada por C2 + REP = C3      +0.10 [+0.07, +0.14]
+  descriptivo: C3 sin ventanas de ARN anotado: +7.97 (normales), +7.29 (±20)
+
+CRITERIO: C3 +7.79 (normales), +7.08 (±20) -> QUEDA ORDEN DE ESPEJOS SIN NOMBRE  [tallo: C0 +7,95, C3 +4,22]
+
+LAS 20 VENTANAS DE C3 CON MÁS ESPEJOS (centro del mejor espejo y 30 letras a cada lado, en la secuencia borrada):
+  v5530 z +19.9 centro 2765434; borrado 0%; genes abpA(-), yfjM(-)
+      GCCAACCGCACTATGGCACTATGGCACTATGGCACTATGGCACTATGGCACTATGGCACCG
+  v3729 z +9.4 centro 1864762; borrado 0%; genes yeaD(+), yeaE(-)
+      AATTTACGTTAATGTTGTGTGCCGGGTGCAATGCATCCGGCACACAACATCACACCATATC
+  v759 z +9.0 centro 379931; borrado 0%; genes frmA(-), frmR(-), yaiO(-)
+      TGCAATATACTATAGGGGGGTATTCTATATGTCAATGCATACCCCCCTATAGTATATAACA
+  v7335 z +8.7 centro 3667712; borrado 0%; genes gadA(-), ccp(-)
+      GAAAAACGACTTTTTATAATATAAACATTTAACATGATAATATTAAAAACAGACTTTATTA
+  v4610 z +8.2 centro 2305085; borrado 0%; genes mqo(-)
+      GTCTTATCAGCATACGCCACATCCGGCATACCATGCCGGATGTGGCGTATCATTACAACGC
+  v9211 z +8.0 centro 4605763; borrado 0%; genes fhuF(-), yjjZ(+)
+      TATCTGGCTTGCAAATGATAAAAATTATCATATGATATTGGTTATCATTATCAATGAAAGA
+  v4136 z +8.0 centro 2068408; borrado 0%; genes -
+      AACTCCGTTTTCCACGGACCGCACTCTTATGTCAAGAGTGCGGTCCGTGGATACAACCAGA
+  v2434 z +7.8 centro 1217116; borrado 0%; genes ymgC(+), pdeG(+)
+      CGCAATATCAGGTGTCAAGAATGGAGAGTTCTCGCTCTCCATTCTTGACGCCTGATATCCC
+  v8626 z +7.1 centro 4313082; borrado 0%; genes alsR(-), rpiB(+)
+      TGCTGGCGACTTCACAAAAAAATAAAATTTATAAAGTTTATTTTATTGTGAACAATGGCGA
+  v7515 z +6.5 centro 3757942; borrado 0%; genes yiaY(-), selB(-)
+      AATTAATCTAATAAAAAGCACATTGTATTCATTAAACAATGTGCTTTTTTTAAATTCATAA
+  v2892 z +6.5 centro 1446359; borrado 0%; genes ynbE(+), ydbL(+), feaR(-)
+      ATATCTGTTTTAACTAATTGGCGTTGCAGTACATGCAACGCCAATTAGTTAGCGGAATTTA
+  v8828 z +6.3 centro 4414240; borrado 0%; genes yjfC(+), aidB(+)
+      TTCTGTCATGAATCCATGGCAGTGACCATACTAATGGTGACTGCCATTGATGGAGGGAGAC
+  v2428 z +6.2 centro 1214126; borrado 0%; genes bluR(-), bluF(-)
+      CACGACCCAATAATACTTTGTACAATATACGCTAAAATTGTACAAAGTATAAATAAGATTT
+  v3134 z +6.0 centro 1567468; borrado 0%; genes dosC(-), yddY(-), digH(-)
+      ATAGTTTAAGAGGGTAACAAGCCGGTGGGTAAAGCACCGGCTTGTTACAAAGTAAGAATGG
+  v5732 z +6.0 centro 2866486; borrado 0%; genes ygbN(+), rpoS(-)
+      GTAATTTGACCTTAATAAAAAGGTCCGATGGGCATCGGACCTTTTATTGTGCACAGAAAAG
+  v8875 z +5.9 centro 4437517; borrado 0%; genes cysQ(+), ytfI(+)
+      TTTACTAAATTCAGATGGCAGAAACAGTGTATTTCCTGATTCTGCCATCCTGATTTCTCCC
+  v2703 z +5.9 centro 1351778; borrado 0%; genes ycjD(-), sapF(-)
+      TTTATCTATCACCTCATTCTGACAAGATTTAATCTTTTGTCAGAATGAGGTGAATAATCTG
+  v3440 z +5.6 centro 1720364; borrado 0%; genes slyB(+), slyA(-)
+      CCGCGCTAAATAAGTTTGCGTGTGGTCAGGTTACTGACCACACGCCCCCTTCATTTCACCC
+  v5514 z +5.6 centro 2757327; borrado 8%; genes intA(+), yfjH(-)
+      GCAACGTCGTCCGATGATGCAATGGTGGGCTGATCTCGTAAAAGCAGCAGATAGTGGTAGC
+  v3300 z +5.5 centro 1650031; borrado 6%; genes dicB(+), ydfD(+)
+      ATATCCGGTTTCATTCTTATATGCCAGCAATGGCAGGGATTTGTTCATCCTTAAATCTGTC
+
+Tiempo 143 s

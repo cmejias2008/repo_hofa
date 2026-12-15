@@ -1,0 +1,74 @@
+GENES SUPERPUESTOS Y EL TENSOR DE U^3 (256 combinaciones, casillas h1 < h2 <= 15). Unidad: genoma. '*' = min(p) <= 0,005.
+
+RefSeq 8 familias: 217 pares (superpuesta, control) en 110 genomas; tipos {'desfase 1': 140, 'desfase 2': 74, 'antisentido': 3}; familias {'Anelloviridae': 51, 'Smacoviridae': 1, 'Geminiviridae': 72, 'Eubullaviridae': 20, 'Betagokushoviridae': 9, 'Polyomaviridae': 25, 'Parvoviridae': 14, 'Papillomaviridae': 25}
+
+P1  superpuesta - control
+   capa                 R    p(Q)  p(máx)   mayores |z|
+   composición      39.34  0.0002  0.0005*  T -8.2; C +7.0; G +4.8; A -2.2
+   pares             4.69  0.0002  0.0005*  TG h=1 -7.0; TC h=1 +6.8; GA h=1 +5.9; CG h=1 +5.7
+   4 pos. (M)        1.64  0.0002  0.0005*  CGCC (3,11) -5.3; GCTA (1,9) +5.1; AGAG (1,2) -5.0; GTTA (6,12) +4.8
+   cumulante         1.58  0.0002  0.0025*  GTTA (6,12) +5.0; AGAG (1,2) -4.9; CGCC (3,11) -4.9; GCTA (1,9) +4.8
+     constante       3.19  0.0002  0.0005*  TTTT +4.3; TATT -4.0; GGGC +3.7; GGGG -3.7
+     ritmo 3         1.82  0.0002  0.0005*  GTGT clase (1,0) +5.1; TATC clase (1,2) +4.9; GCGC clase (1,0) +4.7; GTAT clase (1,0) -4.2
+     resto           1.54  0.0002  0.0010*  AGAG (1,2) -5.0; GTTA (6,12) +4.7; GGCT (1,9) -4.6; AGGG (3,11) +4.6
+
+P2  diferencia en diferencias (menos lo mismo con codones barajados)
+   capa                 R    p(Q)  p(máx)   mayores |z|
+   composición       0.64  0.6688  1.0000   A -1.0; G +1.0; C -0.8; T -0.6
+   pares             1.97  0.0002  0.0005*  TC h=1 +5.7; TG h=1 -4.9; AG h=30 -4.5; CG h=1 +4.5
+   4 pos. (M)        1.47  0.0002  0.0090*  GGCT (1,9) -4.8; GTTA (6,12) +4.7; CGCC (3,11) -4.7; TTGG (12,14) +4.6
+   cumulante         1.44  0.0002  0.0110*  GTTA (6,12) +4.8; GGCT (1,9) -4.7; TTGG (12,14) +4.5; GCAG (3,10) -4.5
+     constante       1.37  0.0194  0.1260   TGGG +3.3; TTGG -3.3; CTGA +2.8; ATGG +2.8
+     ritmo 3         1.59  0.0002  0.0680*  GTGT clase (1,0) +4.0; TGGG clase (2,2) -4.0; GCGC clase (1,0) +3.8; CTGG clase (0,2) -3.7
+     resto           1.43  0.0002  0.0150*  TTGG (12,14) +4.7; GTTA (6,12) +4.6; GGCT (1,9) -4.5; TTAG (12,15) -4.4
+
+NULO semilla 1, P1 (217 pares): composición p=0.3724; pares p=0.2666; 4 pos. (M) p=0.3310; cumulante p=0.1750; constante p=0.2440; ritmo 3 p=0.6362; resto p=0.5515
+NULO semilla 1, P2 (217 pares): composición p=1.0000; pares p=0.2470; 4 pos. (M) p=0.0700; cumulante p=0.1045; constante p=0.4335; ritmo 3 p=0.5145; resto p=0.3595
+NULO semilla 2, P1 (216 pares): composición p=0.9035; pares p=0.6218; 4 pos. (M) p=0.0124; cumulante p=0.0188; constante p=0.0265; ritmo 3 p=0.0794; resto p=0.0334
+NULO semilla 2, P2 (216 pares): composición p=1.0000; pares p=0.0060; 4 pos. (M) p=0.0112; cumulante p=0.0212; constante p=0.0242; ritmo 3 p=0.0506; resto p=0.0324
+
+   tipo desfase 1      P1 (90 genomas): composición R=31.24 p=0.0002; pares R=4.84 p=0.0002; cumulante R=1.59 p=0.0002; ritmo 3 R=1.94 p=0.0002; resto R=1.54 p=0.0002
+   tipo desfase 1      P2 (90 genomas): composición R=0.75 p=0.4980; pares R=2.04 p=0.0002; cumulante R=1.45 p=0.0002; ritmo 3 R=1.57 p=0.0002; resto R=1.44 p=0.0002
+   tipo desfase 2      P1 (55 genomas): composición R=22.98 p=0.0002; pares R=3.81 p=0.0002; cumulante R=1.99 p=0.0002; ritmo 3 R=2.23 p=0.0002; resto R=1.97 p=0.0002
+   tipo desfase 2      P2 (55 genomas): composición R=1.67 p=0.4950; pares R=2.71 p=0.0002; cumulante R=1.84 p=0.0002; ritmo 3 R=2.12 p=0.0002; resto R=1.82 p=0.0002
+   familia Anelloviridae  P1 (29 genomas): composición R=15.48 p=0.0002; pares R=5.00 p=0.0002; cumulante R=1.25 p=0.0002; ritmo 3 R=1.76 p=0.0002; resto R=1.17 p=0.0002
+   familia Anelloviridae  P2 (29 genomas): composición R=1.00 p=1.0000; pares R=1.66 p=0.0002; cumulante R=1.11 p=0.0002; ritmo 3 R=1.17 p=0.0068; resto R=1.10 p=0.0006
+   familia Eubullaviridae P1 (9 genomas): composición R=5.71 p=0.0070; pares R=4.23 p=0.0048; cumulante R=3.55 p=0.0030; ritmo 3 R=3.25 p=0.0020; resto R=3.57 p=0.0002
+   familia Eubullaviridae P2 (9 genomas): composición R=nan p=1.0000; pares R=3.67 p=0.0042; cumulante R=3.15 p=0.0030; ritmo 3 R=2.96 p=0.0038; resto R=3.16 p=0.0002
+   familia Geminiviridae  P1 (22 genomas): composición R=12.57 p=0.0002; pares R=4.04 p=0.0002; cumulante R=2.14 p=0.0002; ritmo 3 R=2.37 p=0.0002; resto R=2.12 p=0.0002
+   familia Geminiviridae  P2 (22 genomas): composición R=1.00 p=1.0000; pares R=3.30 p=0.0002; cumulante R=1.96 p=0.0002; ritmo 3 R=2.10 p=0.0002; resto R=1.95 p=0.0002
+   familia Papillomaviridae P1 (21 genomas): composición R=14.62 p=0.0002; pares R=2.25 p=0.0002; cumulante R=1.11 p=0.0002; ritmo 3 R=1.23 p=0.0004; resto R=1.09 p=0.0002
+   familia Papillomaviridae P2 (21 genomas): composición R=0.67 p=0.7544; pares R=1.66 p=0.0002; cumulante R=1.08 p=0.0002; ritmo 3 R=1.16 p=0.0056; resto R=1.07 p=0.0002
+   familia Parvoviridae   P1 (11 genomas): composición R=5.19 p=0.0010; pares R=1.22 p=0.0304; cumulante R=1.09 p=0.0412; ritmo 3 R=1.10 p=0.1316; resto R=1.08 p=0.0220
+   familia Parvoviridae   P2 (11 genomas): composición R=nan p=1.0000; pares R=1.15 p=0.0702; cumulante R=1.06 p=0.1432; ritmo 3 R=1.03 p=0.3112; resto R=1.06 p=0.0490
+   familia Polyomaviridae P1 (13 genomas): composición R=9.54 p=0.0002; pares R=3.17 p=0.0002; cumulante R=1.79 p=0.0004; ritmo 3 R=1.67 p=0.0002; resto R=1.80 p=0.0006
+   familia Polyomaviridae P2 (13 genomas): composición R=1.00 p=0.5108; pares R=2.45 p=0.0002; cumulante R=1.69 p=0.0008; ritmo 3 R=1.65 p=0.0002; resto R=1.70 p=0.0006
+
+RÉPLICA circovirus: 13 pares en 10 especies; tipos {'antisentido': 10, 'desfase 1': 3}
+   P1
+   capa                 R    p(Q)  p(máx)   mayores |z|
+   composición       0.25  0.8978  0.8690   C -0.8; T +0.6; G +0.3; A -0.2
+   pares             1.12  0.2222  0.9300   GC h=30 +2.4; CT h=18 +2.4; AG h=23 -2.3; AG h=14 +2.3
+   4 pos. (M)        1.05  0.2004  0.0925   GCGC (2,6) -3.0; CCCC (4,5) -2.9; CTAT (5,8) +2.9; TCCG (1,14) +2.9
+   cumulante         1.05  0.2050  0.0835   GCGC (2,6) -3.0; CCCC (4,5) -2.9; CATT (7,9) +2.9; CTAT (5,8) +2.9
+     constante       0.96  0.5664  0.5120   CACT -2.5; TGAC +2.3; GTTT +2.2; CCTT -2.1
+     ritmo 3         1.03  0.3562  0.7135   AAAG clase (1,0) -2.7; CGAA clase (2,1) -2.6; AAAG clase (1,2) +2.6; GGTA clase (1,1) -2.5
+     resto           1.06  0.2024  0.2215   CAAT (2,8) -3.0; CGAC (7,8) +2.9; TTTA (6,13) +2.9; CGAC (11,15) -2.9
+   correlación de la firma media 'ritmo 3' RefSeq vs circovirus (P1): +0.04
+   P2
+   capa                 R    p(Q)  p(máx)   mayores |z|
+   composición        nan  1.0000  1.0000   A +0.0; C +0.0; G +0.0; T +0.0
+   pares             1.12  0.1790  0.3970   CT h=18 +2.6; GA h=21 +2.6; AG h=23 -2.5; GC h=30 +2.3
+   4 pos. (M)        1.06  0.1540  0.5990   GATA (1,11) -2.9; TACA (12,13) -2.9; GAAC (6,11) -2.9; TGCC (8,10) -2.8
+   cumulante         1.06  0.1634  0.6780   TACA (12,13) -2.9; TGCC (8,10) -2.9; TGCA (2,9) +2.9; CCGC (3,8) -2.9
+     constante       0.87  0.7934  0.5960   CACT -2.5; GCTA +2.1; ACCA +2.1; TACT +2.0
+     ritmo 3         1.07  0.1708  0.3495   CGAA clase (2,1) -2.8; CCCA clase (0,0) -2.7; CGCC clase (2,2) +2.7; AAAG clase (1,2) +2.6
+     resto           1.06  0.1526  0.1980   CCGC (3,8) -3.0; TGTG (3,13) -2.9; TGCA (2,9) +2.9; ACAC (2,9) -2.9
+   correlación de la firma media 'ritmo 3' RefSeq vs circovirus (P2): +0.07
+
+CRITERIOS
+   P1 (cumulante, superpuesta - control): p = 0.0002 -> SE CUMPLE
+   P2 (cumulante, menos codones barajados): p = 0.0002 -> SE CUMPLE
+   Conclusión: la superposición deja una firma propia de 4 posiciones que depende del segundo marco
+[20:43:52] listo en 1.8 min
+[vigilar] terminó (código 0); memoria máxima del comando y sus hijos: 1.6 GB

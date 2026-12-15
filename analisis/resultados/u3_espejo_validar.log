@@ -1,0 +1,35 @@
+=== u3_espejo validar · 2026-12-14 10:43 ===
+U3-espejo en las 20 fabricadas: 480 s
+
+V1 (seudo-real = fabricada i contra las otras 19):
+  0: z sumado +0.81; ventanas con z > 3,5: 0.0022; Pmax: falsas alarmas 0.0145
+  1: z sumado -2.65; ventanas con z > 3,5: 0.0013; Pmax: falsas alarmas 0.0152
+  2: z sumado -0.28; ventanas con z > 3,5: 0.0020; Pmax: falsas alarmas 0.0145
+  3: z sumado +0.52; ventanas con z > 3,5: 0.0015; Pmax: falsas alarmas 0.0154
+  4: z sumado +0.19; ventanas con z > 3,5: 0.0016; Pmax: falsas alarmas 0.0154
+  5: z sumado -0.13; ventanas con z > 3,5: 0.0023; Pmax: falsas alarmas 0.0148
+  6: z sumado -0.63; ventanas con z > 3,5: 0.0020; Pmax: falsas alarmas 0.0128
+  7: z sumado -0.72; ventanas con z > 3,5: 0.0019; Pmax: falsas alarmas 0.0152
+  8: z sumado +1.04; ventanas con z > 3,5: 0.0024; Pmax: falsas alarmas 0.0167
+  9: z sumado -0.49; ventanas con z > 3,5: 0.0019; Pmax: falsas alarmas 0.0148
+V1: 10/10 con |z| <= 3 -> PASA; ventanas con z > 3,5 en promedio 0.0019 (t con 18 gl daría 0.0013)
+V1 Pmax: 10/10 con |z sumado| <= 3; falsas alarmas 0.0149 -> FALLA
+
+V1 copias directas (200 ventanas, tramo de 10): U3-espejo z sumado -0.06 (pide |z| <= 2 -> PASA); contraste U^3 cerca (fuerte/débil): cambio medio por ventana +0.00686 vs 0.0706 de dispersión entre ventanas (descriptivo)
+
+V2 (horquillas plantadas en fab_00, contra las otras 19):
+  (a) 1 horquilla k=10 en 200 ventanas: z sumado U3-espejo -0.71; U^3-tallo +2.31; control fuerte/débil +0.49
+      detección por ventana (z > 3,5): espejo 0%, perfil Pmax 2%, tallo 0%; z sumado Pmax +3.78
+  (b) ventanas sueltas, 1 horquilla por ventana en 60 ventanas (falsas alarmas en ventanas sin plantar entre paréntesis):
+      k= 8: PERFIL Pmax   2% (falsas alarmas 1.46%; z medio +0.2)
+      k= 8: espejo   0% (z medio -0.0); tallo   2% (z medio +0.1)  (0.22%)
+      k=10: PERFIL Pmax   2% (falsas alarmas 1.46%; z medio +0.0)
+      k=10: espejo   0% (z medio -0.2); tallo   2% (z medio +0.1)  (0.22%)
+      k=12: PERFIL Pmax   5% (falsas alarmas 1.46%; z medio +0.6)
+      k=12: espejo   0% (z medio +0.3); tallo   0% (z medio +0.2)  (0.22%)
+      k=15: PERFIL Pmax  37% (falsas alarmas 1.46%; z medio +2.9)
+      k=15: espejo   2% (z medio +0.4); tallo   0% (z medio +0.3)  (0.22%)
+  (c) control fuerte/débil |z| <= 2: PASA
+CRITERIO perfil: V1 Pmax falla; k=10 detectadas >= 50 % con falsas alarmas <= 1 %: no se cumple
+
+CRITERIO: U3-espejo -0.71 vs 2 x tallo +4.62 -> no se muestra que sea mejor. Tiempo 1019 s

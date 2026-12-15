@@ -1,0 +1,20 @@
+deleciones_mito, etapa validar, 2026-11-29 22:59
+  mapa A(1) 2 s
+  mapa A(2) 2 s
+  mapa A(3) 2 s
+  mapa A(1e+06) 2 s
+  mapa R(4,8) 6 s
+  mapa R(8,12) 6 s
+  mapa R(12,20) 6 s
+  mapa R(16,30) 6 s
+casillas 21321; Spearman entre rasgos (A(2) contra R): R4,8 0.57, R8,12 0.37, R12,20 0.22, R16,30 0.16
+Spearman A(2) contra A(inf): 0.84
+estudios 252, deleciones 1128, el mayor 215
+(N) beta=0.0, 20 réplicas:  dA: mediana -0.0013 nats, detecta 0/20  dR: mediana -0.0017 nats, detecta 0/20  dR|A: mediana -0.0012 nats, detecta 0/20  (93 s)
+(T) beta=0.1, 10 réplicas:  dA: mediana +0.0034 nats, detecta 2/10  dR: mediana +0.0000 nats, detecta 0/10  dR|A: mediana -0.0014 nats, detecta 0/10  (58 s)
+(T) beta=0.2, 10 réplicas:  dA: mediana +0.0207 nats, detecta 10/10  dR: mediana +0.0085 nats, detecta 6/10  dR|A: mediana -0.0013 nats, detecta 0/10  (75 s)
+(T) beta=0.4, 10 réplicas:  dA: mediana +0.0917 nats, detecta 10/10  dR: mediana +0.0315 nats, detecta 10/10  dR|A: mediana -0.0017 nats, detecta 0/10  (88 s)
+(U) beta=0.1, 10 réplicas:  dA: mediana -0.0008 nats, detecta 0/10  dR: mediana +0.0052 nats, detecta 3/10  dR|A: mediana +0.0035 nats, detecta 4/10  (71 s)
+(U) beta=0.2, 10 réplicas:  dA: mediana +0.0077 nats, detecta 6/10  dR: mediana +0.0210 nats, detecta 10/10  dR|A: mediana +0.0142 nats, detecta 9/10  (86 s)
+(U) beta=0.4, 10 réplicas:  dA: mediana +0.0500 nats, detecta 10/10  dR: mediana +0.1362 nats, detecta 10/10  dR|A: mediana +0.0911 nats, detecta 10/10  (119 s)
+tiempo total 620 s
