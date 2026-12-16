@@ -1,0 +1,986 @@
+% =============================================================================
+% Informe final · Proyecto HoFa (MA5500)
+% Plantilla: los comentarios con  % >>  dicen qué escribir en cada parte.
+% Compilar: pdflatex informe && bibtex informe && pdflatex informe && pdflatex informe
+% (o subir la carpeta completa a Overleaf).
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage[spanish,nameinlink]{cleveref}
+
+% Tipos propios (teoremas): tienen que ir en el preámbulo, FUERA de \AtBeginDocument. cleveref arma los formatos de los
+% tipos nuevos al empezar el documento; si se declaran después, \cref imprime «?? 2.9».
+\crefname{definicion}{definición}{definiciones}%
+\Crefname{definicion}{Definición}{Definiciones}%
+\crefname{proposicion}{proposición}{proposiciones}%
+\Crefname{proposicion}{Proposición}{Proposiciones}%
+\crefname{lema}{lema}{lemas}%
+\Crefname{lema}{Lema}{Lemas}%
+\crefname{observacion}{observación}{observaciones}%
+\Crefname{observacion}{Observación}{Observaciones}%
+
+% Nombres de cleveref en español. Van dentro de \AtBeginDocument para que
+% pisen los que fija la opción [spanish] (que dice «apartado» y «cuadro»).
+\AtBeginDocument{%
+  \crefname{section}{sección}{secciones}%
+  \Crefname{section}{Sección}{Secciones}%
+  \crefname{subsection}{sección}{secciones}%
+  \Crefname{subsection}{Sección}{Secciones}%
+  \crefname{subsubsection}{sección}{secciones}%
+  \Crefname{subsubsection}{Sección}{Secciones}%
+  \crefname{table}{tabla}{tablas}%          % igual que los pies de tabla (es-tabla)
+  \Crefname{table}{Tabla}{Tablas}%
+  \crefname{figure}{figura}{figuras}%
+  \Crefname{figure}{Figura}{Figuras}%
+  \crefname{appendix}{apéndice}{apéndices}%
+  \Crefname{appendix}{Apéndice}{Apéndices}%
+}
+
+\graphicspath{{figuras/}}
+
+% ---------------------------------------------------------------------------
+% Notación
+% ---------------------------------------------------------------------------
+\newcommand{\ZN}{\mathbb{Z}_N}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Utwo}[1]{\lVert #1 \rVert_{U^2}}
+\newcommand{\Uthree}[1]{\lVert #1 \rVert_{U^3}}
+\newcommand{\uno}{\mathbf{1}}
+\DeclareMathOperator{\ARI}{ARI}
+
+\theoremstyle{definition}
+\newtheorem{definicion}{Definición}[section]
+\theoremstyle{plain}
+\newtheorem{proposicion}[definicion]{Proposición}
+\newtheorem{lema}[definicion]{Lema}
+\theoremstyle{remark}
+\newtheorem{observacion}[definicion]{Observación}
+
+% Marcas para lo que falta (se ven en rojo; buscar "\pendiente" antes de entregar)
+\newcommand{\pendiente}[1]{\textcolor{BrickRed}{[\textbf{Pendiente:} #1]}}
+
+% Figura que no se cae si falta el archivo
+\newcommand{\figura}[3][0.85\textwidth]{%
+  \IfFileExists{figuras/#2}{\includegraphics[width=#1]{#2}}%
+  {\fbox{\parbox[c][4cm][c]{#1}{\centering Falta \texttt{figuras/#2}\\ #3}}}}
+
+% ---------------------------------------------------------------------------
+\title{%
+  \textbf{Aplicaciones de normas de regularidad de Gowers\\ para la detección de patrones en series temporales}\\[4pt]
+  \large Composición y orden en genomas de \emph{Circoviridae}\\ y simetría de espejo en \emph{Escherichia coli}\\[10pt]
+  \normalsize Informe final · MA5500}
+\author{Carlos Mejías \qquad\qquad Christian Pulgar\\[6pt]
+  \small Supervisor: Alejandro Maass (CMM)\\
+  \small Universidad de Chile}
+\date{15 de diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Las normas de Gowers $U^2$ y $U^3$ miden cuánta estructura tiene una señal. Preguntamos si sirven para estudiar el orden de las bases en un genoma, y respondemos en dos partes.
+
+Primero, en 300 genomas de diez especies de virus de la familia \textit{Circoviridae}, mostramos que $U^3$ mide casi exclusivamente el largo y la composición del genoma, es decir, cuántas A, C, G y T tiene. La norma se separa de forma exacta en dos sumandos, y el que depende sobre todo de largo y composición es unas mil veces mayor que el que depende del orden. Ese segundo sumando, la \emph{parte de orden}, contiene de todos modos información: por sí solo reconoce la especie (acierto $0{,}58$; el azar da $0{,}10$) y se parece entre genomas emparentados (correlación $+0{,}68$). Su tamaño, en cambio, no es mayor que en secuencias artificiales con la misma composición.
+
+Segundo, mostramos que $U^3$ en la práctica no registra los \emph{espejos}, tramos que se leen igual en las dos hebras del ADN y que forman, por ejemplo, las señales donde termina la copia de un gen. La razón es que $U^3$ compara tramos trasladados, y un espejo es una reflexión. Definimos una variante, la \emph{$U^3$-espejo}, que compara posiciones reflejadas, la validamos con espejos plantados y la aplicamos al genoma de la bacteria \textit{Escherichia coli}. Sin indicarle dónde buscar, encuentra un exceso de espejos al final de los genes. Las señales de término y las repeticiones conocidas explican cerca de la mitad; el resto sigue siendo claro ($4{,}4$ desviaciones típicas sobre el mejor control) y su origen queda abierto. Dentro de los genes también hay más espejos de los que exigen las proteínas, en acuerdo con \citet{katzburge2003}.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+% =============================================================================
+\section{Introducción}\label{sec:intro}
+% =============================================================================
+
+\subsection{Contexto y motivación}
+
+Al escribir un genoma circular hay que elegir una primera base. Podemos
+cambiar ese origen sin alterar las distancias entre las bases.
+Por eso representamos un genoma de longitud $N$ como una función
+$s\colon \ZN\to\{\mathrm{A},\mathrm{C},\mathrm{G},\mathrm{T}\}$ sobre el grupo
+cíclico $\ZN=\mathbb{Z}/N\mathbb{Z}$. La base $s(n+h)$ es la que encontramos
+al avanzar $h$ posiciones desde $n$, incluso si cruzamos el origen. A cada
+base le asociamos una señal numérica que indica dónde aparece, centrada para que
+su media sea cero (\cref{sec:senales}). La composición del genoma, es decir, la
+proporción $p_b$ de cada base $b$, sigue influyendo en la amplitud de esa señal
+después de centrarla.
+
+Una forma de comparar genomas sin alinear sus posiciones consiste en contar
+palabras de $k$ bases consecutivas. Por ejemplo, la frecuencia de la palabra
+\texttt{ACG} indica qué proporción de posiciones inicia ese triplete. Las
+normas de Gowers permiten considerar también posiciones alejadas entre sí.
+Para ello promedian productos de valores de la señal en posiciones
+determinadas por varios saltos. Como el promedio recorre todos los puntos de
+partida, las normas se conservan al cambiar el origen del genoma. Podemos
+así comparar secuencias de distinta longitud sin establecer una
+correspondencia entre sus bases.
+
+Estas normas provienen de la combinatoria aditiva, donde se introdujeron
+para estudiar configuraciones como las progresiones aritméticas
+\citep{gowers2001,taovu2006}. Usaremos dos: $U^2$, que es grande cuando la señal
+se parece a una onda periódica, y $U^3$, que además detecta fases cuadráticas. Las
+definimos en la \cref{sec:normas}.
+
+\subsection{Etapa anterior del proyecto}
+
+Antes de estudiar genomas completos, probamos las normas en señales de
+estructura conocida, entre ellas las fases polinómicas y las sucesiones de
+Thue--Morse y Rudin--Shapiro. Una rotación irracional nos permitió estudiar
+el efecto de reordenar una señal aperiódica. Consideramos
+$T(x)=x+\rho\pmod{1}$, con $\rho=(\sqrt{5}-1)/2$. A partir de
+$\beta=0{,}137$, para $n=0,\dots,508$ escribimos un uno cuando $T^n(\beta)$
+pertenecía al intervalo $[1-\rho,1)$ y un cero en caso contrario.
+
+Esos $509$ símbolos contenían $314$ unos y $195$ ceros. Al centrar
+ese segmento y tratar sus índices módulo $509$, obtuvimos
+$\Utwo{f}=0{,}2802$. En $199$ permutaciones aleatorias de las mismas
+posiciones, la norma fue $0{,}1216$ en promedio. Como todos los
+reordenamientos conservaban los $314$ unos, la caída de la norma se podía
+atribuir al orden de los símbolos. Los genomas circulares ofrecían una manera de
+poner a prueba esa sensibilidad en secuencias de origen conocido. Podíamos
+comparar distintas especies y, a la vez, contrastar cada genoma con sus
+propias permutaciones, que conservan la longitud y los cuatro conteos de
+bases.
+
+\subsection{Pregunta de este trabajo}
+
+En el piloto con tres especies de la familia \textit{Circoviridae}, las ocho
+normas de cada genoma, una $U^2$ y una $U^3$ por base, permitieron
+clasificar correctamente los nueve genomas reservados para evaluación.
+La longitud por sí sola dio los mismos nueve aciertos, y lo mismo ocurrió
+con las proporciones de las cuatro bases. Lo primero no sorprende: en los 33
+genomas del piloto, los rangos de longitud de las tres especies no se
+superponen. Van de $1\,999$ a $2\,000$ bases en \textit{Circovirus porcine3},
+de $2\,032$ a $2\,040$ en \textit{Circovirus pigeon} y de $2\,055$ a $2\,064$
+en \textit{Circovirus canine}.
+
+\emph{¿Cuánto de la separación
+entre especies se explica por la longitud y la composición de sus genomas,
+y cuánto depende del orden de las bases?}
+
+Si el orden aporta información, interesa saber a qué distancias aparece y
+qué rasgos del genoma la explican. Estudiamos las frecuencias de los
+tripletes, contados desde cualquier posición, y las diferencias de
+composición entre zonas del genoma. En las regiones codificantes
+preguntamos además si las frecuencias de las bases, y de los pares y
+tripletes que forman, cambian según la posición del codón en que empiezan.
+A esa regularidad la llamamos \emph{ritmo de los codones}. La
+\cref{sec:biologia} explica los términos de biología que usa el informe.
+
+La respuesta a esas preguntas, como veremos, es que buena parte del orden que $U^3$ registra en estos genomas se explica con rasgos simples. Eso planteó una segunda pregunta: \emph{¿hay clases de orden que $U^3$ no puede registrar, y se puede modificar la norma para que las registre?} Encontramos una clase con importancia biológica directa. El ADN tiene dos hebras complementarias (A frente a T, C frente a G), y muchos tramos funcionales son \emph{espejos}: leídos al revés en la otra hebra, son la misma secuencia. Los espejos forman las horquillas del ARN, entre ellas las señales de término de los genes bacterianos, y son también la forma típica de los sitios donde se unen las proteínas que regulan los genes. Mostramos que $U^3$ en la práctica no los ve, definimos una variante que sí los ve y la usamos en el genoma de \textit{Escherichia coli}, unas 2\,300 veces más largo que un circovirus.
+
+\subsection{Contribuciones}
+
+\begin{itemize}[leftmargin=*]
+  \item Separamos de forma exacta $\Uthree{f}^{8}=D+R$, donde $D$ depende casi por
+  completo del largo y la composición y $R$ es la parte de orden
+  (\cref{sec:corte,sec:res-composicion}).
+
+  \item Mostramos que $R$ distingue especies y genotipos y se parece entre genomas
+  emparentados, aunque su magnitud no supera la de secuencias artificiales
+  (\cref{sec:res-agrupacion,sec:res-ruido,sec:res-termometro}), y medimos qué rasgos
+  de la secuencia la explican a distancias cortas (\cref{sec:res-capas}).
+
+  \item Definimos la \emph{$U^3$-espejo}, que compara posiciones reflejadas en vez de
+  trasladadas, y la validamos con espejos plantados
+  (\cref{sec:espejo,sec:res-espejo-validacion}).
+
+  \item Con ella medimos los espejos del genoma de \textit{E. coli}, entre los genes y
+  dentro de ellos, y cuánto del exceso explican los elementos conocidos
+  (\cref{sec:res-ecoli,sec:res-donde,sec:res-genes}).
+\end{itemize}
+
+El código de todos los experimentos está descrito en el \cref{app:codigo}.
+
+% =============================================================================
+\section{Técnicas}\label{sec:tecnicas}
+% =============================================================================
+% Los profesores piden que "las técnicas usadas se entiendan bien, no sea una simple cita".
+% Cada subsección: definición, intuición y cómo se calcula en la práctica.
+
+\subsection{Nociones de biología}\label{sec:biologia}
+Reunimos aquí los términos de biología que aparecen en el resto del informe.
+
+\paragraph{ADN, pares de bases y hebras.} El ADN es una molécula de dos hebras enfrentadas. Cada hebra es una sucesión de las bases A, C, G y T, y frente a cada A hay una T y frente a cada C, una G. Estos emparejamientos se llaman \emph{pares de Watson--Crick}. El par G--C está unido por tres puentes de hidrógeno y el A--T por dos, de modo que un tramo rico en G y C es más difícil de separar. Cada hebra tiene un sentido de lectura, que va del extremo llamado 5$'$ al llamado 3$'$, y las dos hebras se leen en sentidos opuestos. Por eso basta guardar una: la otra se obtiene leyendo al revés y cambiando cada base por su complementaria.
+
+\paragraph{Genes, codones y ARN.} Un \emph{gen} es un tramo que contiene las instrucciones para fabricar una proteína. Se lee en grupos de tres bases, los \emph{codones}. Hay $64$ codones: $61$ indican uno de los $20$ aminoácidos, las piezas de las proteínas, y tres marcan el término. Como hay más codones que aminoácidos, casi todos los aminoácidos tienen varios codones posibles, llamados \emph{sinónimos}. La manera de agrupar las bases de a tres es el \emph{marco de lectura}. Para usar un gen, la célula primero lo copia a una molécula de \emph{ARN mensajero} (la \emph{transcripción}), y luego el \emph{ribosoma} lee ese ARN codón por codón y arma la proteína. El ARN tiene una sola hebra y usa la base U en lugar de T. Que un gen esté \emph{muy expresado} significa que se fabrica mucho de su producto.
+
+\paragraph{Dónde empieza y dónde termina la copia.} Los genes están separados por tramos que no codifican proteínas, la \emph{zona entre genes}. En bacterias, la transcripción empieza en un \emph{promotor}, antes del gen, y acaba en un \emph{terminador}, después de él. Cuando hablamos del inicio y del final de un gen nos referimos a su parte codificante, del primer al último codón; el terminador queda, entonces, \emph{después} del final del gen. La mayoría de los terminadores que usamos son \emph{intrínsecos}: el propio ARN recién copiado se pliega en una horquilla (\cref{sec:espejo}) seguida de varias U, y eso basta para detener la copia. Otros necesitan una proteína llamada Rho. Los \emph{factores de transcripción}, o reguladores, son proteínas que se unen a sitios específicos del ADN y activan o frenan la copia de los genes vecinos.
+
+\paragraph{Repeticiones.} Llamamos de \emph{baja complejidad} a los tramos hechos de una o pocas letras repetidas, como \texttt{AAAAAAAA} o \texttt{ATATATAT}; en la práctica, las posiciones cubiertas por una palabra de $6$ bases que reaparece a distancia de a lo más $5$. Los \emph{iterones} son motivos cortos repetidos cerca del origen de replicación, el punto donde empieza la copia del genoma completo. Las repeticiones \emph{REP} son secuencias de unas decenas de bases que aparecen cientos de veces entre los genes de \textit{E. coli}.
+
+\paragraph{Los circovirus.} Los virus de la familia \textit{Circoviridae} tienen un genoma circular de unas $2\,000$ bases con dos genes principales: \emph{Rep}, que participa en la copia del genoma, y \emph{Cap}, que forma la cubierta del virus. En la zona entre genes está el origen de replicación, marcado por una horquilla llamada \emph{tallo-bucle}. Un \emph{genotipo} es un grupo de variantes cercanas dentro de una misma especie.
+
+\subsection{Genomas como señales en \texorpdfstring{$\ZN$}{Z\_N}}\label{sec:senales}
+Como en la \cref{sec:intro}, un genoma circular de longitud $N$ es una función $s\colon\ZN\to\{\mathrm{A},\mathrm{C},\mathrm{G},\mathrm{T}\}$. Usamos dos familias de señales.
+
+\paragraph{Señales de una base.} Para cada base $b$, $f_b(n)=\uno_{\{s(n)=b\}}-p_b$, donde $p_b$ es la proporción de $b$ en el genoma. Son cuatro señales reales, de media cero, con $\frac1N\sum_n f_b(n)^2=p_b(1-p_b)$.
+
+\paragraph{Señales complejas.} Las cuatro bases se pueden separar de tres maneras en dos clases de dos bases: débiles (A, T) y fuertes (C, G), según el número de puentes de hidrógeno de su par; purinas (A, G) y pirimidinas (C, T), según su estructura química; y amino (A, C) y ceto (G, T), según su grupo funcional. Cada esquema asigna $\pm1$ a las dos bases de una clase y $\pm i$ a las de la otra (\cref{tab:esquemas}). Así, $|f|=1$, y $f(n)^2$ vale $+1$ o $-1$ según la clase de la base en la posición $n$.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+Esquema & A & C & G & T \\
+\midrule
+fuerte/débil & $1$ & $i$ & $-i$ & $-1$ \\
+purina/pirimidina & $1$ & $i$ & $-1$ & $-i$ \\
+amino/ceto & $1$ & $-1$ & $i$ & $-i$ \\
+\bottomrule
+\end{tabular}
+\caption{Valores que asigna a cada base cada una de las tres señales complejas.}
+\label{tab:esquemas}
+\end{table}
+
+\paragraph{La otra hebra.} Leer el genoma en la hebra complementaria cambia $s(n)$ por $c(s(-1-n))$, donde $c$ intercambia A con T y C con G. Con los valores de la \cref{tab:esquemas}, $f\circ c=-f$ en el esquema fuerte/débil y $f\circ c=-i\,\overline{f}$ en los otros dos. Las normas $U^k$, y también $D$ y $R$ (\cref{sec:corte}), no cambian al multiplicar $f$ por una constante de módulo $1$, al conjugarla ni al cambiar $n$ por $-1-n$. Por lo tanto, las señales complejas dan los mismos valores en las dos hebras. En cambio, la hebra complementaria intercambia las señales de una base: la de A pasa a ser la de T, y la de C la de G.
+
+\subsection{Normas \texorpdfstring{$U^2$}{U2} y \texorpdfstring{$U^3$}{U3}}\label{sec:normas}
+\begin{definicion}
+Para $f\colon\ZN\to\mathbb{C}$, con $\widehat f(\xi)=\frac1N\sum_{n\in\ZN}f(n)e^{-2\pi i \xi n/N}$ y $\Delta_h f(x)=f(x+h)\overline{f(x)}$,
+\[
+\Utwo{f}^4=\sum_{\xi\in\ZN}|\widehat f(\xi)|^4,\qquad
+\Uthree{f}^8=\frac1N\sum_{h\in\ZN}\Utwo{\Delta_h f}^4
+=\frac{1}{N^4}\sum_{x,h_1,h_2,h_3}\prod_{\omega\in\{0,1\}^3}\mathcal{C}^{|\omega|}f(x+\omega\cdot h),
+\]
+donde $\mathcal{C}$ es la conjugación compleja.
+\end{definicion}
+Cada coeficiente de Fourier mide la correlación de $f$ con una fase lineal $n\mapsto e^{2\pi i\xi n/N}$, de modo que, a igual energía, $U^2$ es mayor cuando esa energía se concentra en pocas frecuencias. Para entender el paso a $U^3$, consideremos la fase cuadrática $q(n)=e^{2\pi i n^2/N}$. Como $(n+h)^2-n^2=2hn+h^2$, para cada salto fijo $h$ la señal $\Delta_h q$ tiene una sola frecuencia, y la definición da $\Uthree{q}=1$. Si una señal correlaciona con una fase cuadrática, su norma $U^3$ es al menos esa correlación. El recíproco, que una norma $U^3$ grande obliga a correlacionar con una estructura cuadrática (generalizada), es el teorema inverso de Green y Tao \citep{greentao2008}.
+
+Hay otra forma, más concreta, de ver qué agrega $U^3$. Sea $r_f(h)=\frac1N\sum_{x\in\ZN} f(x+h)\overline{f(x)}$ la autocorrelación de $f$. Como $|\widehat f(\xi)|^2=\widehat{r_f}(\xi)$, la identidad de Parseval da
+\[
+\Utwo{f}^4=\frac1N\sum_{h\in\ZN}|r_f(h)|^2 .
+\]
+Así, $U^2$ depende sólo de la autocorrelación, es decir, de cómo se relacionan los pares de posiciones. Con $U^3$ no ocurre lo mismo, como muestra el siguiente ejemplo, cuyo cálculo está en el notebook de cierre de la etapa anterior (\cref{app:codigo}).
+
+\begin{observacion}[Un ejemplo exacto]\label{obs:z12}
+En $\mathbb{Z}/12\mathbb{Z}$, sean $A=\{0,1,2,4,7\}$, $B=\{0,1,3,5,6\}$, $f_A=\uno_A-\tfrac{5}{12}$ y $f_B=\uno_B-\tfrac{5}{12}$. Para cada salto $h$, el número de pares $\{x,x+h\}$ contenidos en el conjunto es el mismo en $A$ que en $B$. Por eso las dos señales tienen la misma autocorrelación y $\Utwo{f_A}=\Utwo{f_B}=0{,}2819$. En cambio, con fracciones exactas,
+\[
+\Uthree{f_A}^8=\frac{489\,001}{12^8},
+\qquad
+\Uthree{f_B}^8=\frac{611\,881}{12^8},
+\]
+es decir, $\Uthree{f_A}=0{,}4285$ y $\Uthree{f_B}=0{,}4407$. Entre las $792$ señales de largo $12$ con cinco unos hay $35$ autocorrelaciones distintas, y ésta es la única que admite dos valores de $U^3$.
+\end{observacion}
+
+\paragraph{Cálculo.} $\Utwo{f}$ se obtiene con una transformada rápida de Fourier (FFT), en $O(N\log N)$ operaciones. Para $\Uthree{f}$ usamos la segunda expresión de la definición: para cada salto $h$ formamos $\Delta_h f$ y calculamos $\Utwo{\Delta_h f}^4$ con una FFT. Como $\Delta_{-h}f(x)=\overline{\Delta_h f(x-h)}$, basta recorrer $h=0,\dots,\lfloor N/2\rfloor$ y contar dos veces cada $h$ con $0<h<N/2$. El costo total es $O(N^2\log N)$. Con $N\approx2\,000$ son unas mil transformadas de largo $2\,000$, y cada $U^3$ toma centésimas de segundo en un computador personal. La suma directa sobre los $N^4$ cubos sólo se usó para comprobar el código en señales cortas.
+
+\subsection{Corte exacto: composición y orden}\label{sec:corte}
+Los cubos $(x,h_1,h_2,h_3)$ con algún $h_i=0$ son una fracción mínima del total ($\approx 3/N$) pero cada uno aporta un producto de módulos $\geq 0$ así que se acumulan. El resto, que es casi la totalidad, aporta productos de signos variados que se cancelan entre sí.
+\begin{proposicion}\label{prop:corte}
+Sea $g=|f|^2$. Si $D$ es el aporte a $\Uthree{f}^8$ de los términos con algún salto nulo y $R=\Uthree{f}^8-D$, entonces
+\[
+D=\frac{1}{N^4}\Big(3N^3\Utwo{g}^4-3\Big(\sum_x g(x)^2\Big)^2+\sum_x g(x)^4\Big).
+\]
+Llamamos a $R$ la \emph{parte de orden}: es el aporte de los cubos con $h_1,h_2,h_3\neq0$.
+\end{proposicion}
+\begin{proof}
+Basta calcular $N^4D$, la suma de los productos sobre los cubos con algún $h_i=0$, por inclusión-exclusión sobre los eventos $\{h_i=0\}$. Si $h_1=0$, $\Delta_0 f=g$ y el cubo se reduce a $\sum_{x,h_2,h_3}g(x)g(x+h_2)g(x+h_3)g(x+h_2+h_3)=N^3\Utwo{g}^4$; hay tres elecciones de índice. Si $h_1=h_2=0$, queda $\sum_{x,h_3}g(x)^2g(x+h_3)^2=(\sum g^2)^2$; hay tres pares. Si los tres son cero, queda $\sum g^4$.
+\end{proof}
+\begin{observacion}\label{obs:corte}
+Si $|f|=1$ (señales complejas), $g\equiv1$ y $D=3/N-3/N^2+1/N^3$ depende sólo de $N$. Si $f=\uno_S-p$, entonces $g=p^2+(1-2p)\uno_S$ y, con $q=1-p$,
+\begin{align*}
+D &= C(p,N) + \frac{3(1-2p)^4\,\Utwo{f}^4}{N},\\
+C(p,N) &= \frac{3(pq)^4}{N}-\frac{3\,(pq(p^3+q^3))^2}{N^2}+\frac{pq(p^7+q^7)}{N^3}.
+\end{align*}
+$C(p,N)$ sólo depende de $p$ y $N$; el último término depende del orden. Es pequeño frente a $D$ (del orden de $0{,}1$\,\%), pero típicamente mide unas 2 veces $|R|$. Por eso, con señales de una base, el corte no aísla exactamente la composición.
+\end{observacion}
+El término $D$ sólo requiere $\Utwo{g}$ y dos sumas, así que separar $D$ y $R$ no agrega costo al cálculo de $\Uthree{f}$. Como $D$ es unas mil veces mayor que $|R|$, la resta $R=\Uthree{f}^8-D$ pierde unas tres cifras significativas; con aritmética de doble precisión, de unas dieciséis cifras, quedan de sobra.
+
+Para comparar señales de distinta amplitud, en los resultados reportamos $R/E^4$, donde $E=\frac1N\sum_x|f(x)|^2$ es la energía de la señal: $E=p_b(1-p_b)$ para la señal de una base y $E=1$ para las complejas. El cociente $D/|R|$ no depende de esta normalización.
+
+\subsection{Orden cercano}\label{sec:cercano}
+La parte de orden $R$ suma sobre todos los cubos sin saltos nulos, cualquiera sea el tamaño de sus saltos. Para ver a qué distancias se concentra, fijamos dos de los saltos. Para $h_1,h_2\neq0$ sea
+\[
+V(h_1,h_2)=\frac{1}{N^4E^4}\sum_{h_3\neq0}\ \sum_{x\in\ZN}\ \prod_{\omega\in\{0,1\}^3}\mathcal{C}^{|\omega|}f(x+\omega\cdot h),
+\]
+de modo que $\sum_{h_1,h_2\neq0}V(h_1,h_2)=R/E^4$.
+
+\begin{proposicion}\label{prop:mapa}
+Sean $h_1,h_2\neq0$, $g=\Delta_{h_1}f$ y $G=\Delta_{h_2}g$. Entonces
+\[
+V(h_1,h_2)=\frac{1}{N^4E^4}\Big(\Big|\sum_{x}G(x)\Big|^2-\sum_{x}|G(x)|^2\Big),
+\qquad\text{donde}\qquad \sum_x G(x)=\sum_x g(x+h_2)\overline{g(x)}.
+\]
+\end{proposicion}
+\begin{proof}
+Con $h_1$ y $h_2$ fijos, el producto sobre los ocho vértices del cubo es $\Delta_{h_3}G(x)=G(x+h_3)\overline{G(x)}$ o su conjugado. Al sumar sobre $x$ y sobre todos los $h_3$ se obtiene $\sum_y G(y)\,\overline{\sum_x G(x)}=\big|\sum_x G(x)\big|^2$. Este número es real, así que la conjugación no importa. El término con $h_3=0$ es $\sum_x|G(x)|^2$, y se resta.
+\end{proof}
+
+La suma $\sum_x G(x)$ recorre los paralelogramos de vértices $x$, $x+h_1$, $x+h_2$ y $x+h_1+h_2$, y multiplica los valores de $f$ en sus vértices, conjugando dos de ellos. Si los $G(x)$ fueran sumandos independientes de media cero, $\big|\sum_x G(x)\big|^2$ valdría en promedio $\sum_x|G(x)|^2$. Por eso $V(h_1,h_2)>0$ indica que ese producto tiene una fase preferida: hay una regularidad en los paralelogramos de lados $h_1$ y $h_2$. Además, con $h_1$ fijo, una FFT de $g$ da su autocorrelación en todos los $h_2$ a la vez, de modo que todos los saltos $1\le h_1,h_2\le H$ cuestan $O(HN\log N)$.
+
+La suma sobre $x$ y $h_3$ no cambia al reemplazar $h_1$ por $-h_1$, ni $h_2$ por $-h_2$: basta trasladar $x$, y el producto queda conjugado. Por eso, para $1\le h_1,h_2<N/2$, juntamos los cuatro signos en el \emph{mapa}
+\[
+M(h_1,h_2)=V(h_1,h_2)+V(-h_1,h_2)+V(h_1,-h_2)+V(-h_1,-h_2)=4\,V(h_1,h_2).
+\]
+El \emph{orden cercano} con saltos de hasta $H$ es
+\[
+\operatorname{cerca}(H)=\sum_{h_1=1}^{H}\sum_{h_2=1}^{H}M(h_1,h_2),
+\]
+es decir, el aporte a $R/E^4$ de los cubos con $|h_1|,|h_2|\le H$ y cualquier $h_3\neq0$. Como el cubo es simétrico en sus tres saltos, da lo mismo cuáles dos se piden cortos. La medida principal es $\operatorname{cerca}(25)$, y $\operatorname{cerca}(100)$ sirve de control. Para buscar huellas de los codones, sobre el mapa con $1\le h_1,h_2\le 100$ sumamos también los saltos múltiplos de $3$, la fila $h_1=3$, la diagonal $M(3,3)+M(6,6)+M(9,9)$ y la casilla $M(3,7)$.
+
+\subsection{Secuencias artificiales (modelos nulos)}\label{sec:nulos}
+Para juzgar si un valor de $R$ o de $\operatorname{cerca}(25)$ es grande, lo comparamos con el de secuencias fabricadas a partir del mismo genoma. Cada versión conserva una parte de la estructura del genoma y sortea el resto. Si el genoma real no se distingue de sus versiones, lo que éstas conservan basta para explicar la medida. Usamos una escalera de versiones, cada una más fiel que la anterior (\cref{tab:nulos}). Cada versión se genera $9$ veces por genoma ($19$ para M2 en el cálculo de las capas), con semillas fijas.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lp{8cm}l}
+\toprule
+Versión & Qué conserva del genoma real & Secciones \\
+\midrule
+B & la composición, exacta & \ref{sec:res-agrupacion}--\ref{sec:res-termometro} \\
+M1 & la composición y los pares & \ref{sec:res-ruido} \\
+M2 & la composición, los pares y los tripletes & \ref{sec:res-ruido}, \ref{sec:res-capas} \\
+R & los tripletes de cada zona & \ref{sec:res-capas} \\
+Marco & en Rep y Cap, los tripletes según la posición del codón; afuera, los tripletes & \ref{sec:res-capas} \\
+Marco + trozo & lo mismo que Marco, y además las posiciones copiadas del genoma real & \ref{sec:res-capas} \\
+\bottomrule
+\end{tabular}
+\caption{Escalera de secuencias artificiales. Salvo la composición en B, lo conservado se mantiene sólo en promedio.}
+\label{tab:nulos}
+\end{table}
+
+\paragraph{Letras desordenadas (B).} Es una permutación uniforme de las $N$ letras. Conserva la composición exacta y destruye todo el orden. En las señales complejas conserva también $D$, que sólo depende de $N$; en las de una base, $D$ cambia sólo por el término pequeño de la \cref{obs:corte}.
+
+\paragraph{Markov de orden $k$ (M1 y M2).} Una \emph{cadena de Markov de orden $k$} es un mecanismo que escribe una secuencia letra por letra, y en el que las probabilidades de la letra siguiente dependen sólo de las $k$ letras anteriores, el \emph{contexto}. Las probabilidades se estiman contando en el genoma: si $w$ es un contexto de $k$ letras y $b$ una base,
+\[
+\widehat P(b\mid w)=\frac{\#\{\text{veces que aparece } w \text{ seguida de } b\}}{\#\{\text{veces que aparece } w\}} .
+\]
+Por ejemplo, con $k=2$, si \texttt{AC} aparece $100$ veces y en $30$ de ellas sigue una \texttt{G}, cada vez que la secuencia nueva termine en \texttt{AC} la letra siguiente será \texttt{G} con probabilidad $0{,}30$. La secuencia nueva tiene largo $N$ y parte de un contexto observado elegido al azar. Conserva aproximadamente, y sólo en promedio, las frecuencias de las palabras de $k+1$ letras: los pares con $k=1$ y los tripletes con $k=2$. En cambio, como la cadena no recuerda nada anterior a esas $k$ letras, no reproduce relaciones entre posiciones más lejanas. Por eso sirve de comparación: lo que el genoma real tenga de más respecto de ella no se explica por sus palabras cortas.
+
+El orden que se puede usar depende del largo de la secuencia, porque hay $4^k$ contextos y cada uno debe aparecer suficientes veces para estimar sus probabilidades. En un genoma de $2\,000$ bases, $k=2$ da $16$ contextos con unas $125$ apariciones cada uno, mientras que $k=5$ daría $1\,024$ contextos con unas $2$. Por eso en los virus usamos orden $2$, y en \textit{E. coli}, que es mucho más largo, orden $5$ (\cref{sec:nulos-ecoli}). Hay barajados que conservan los pares de manera exacta \citep{altschul1985}. Aquí usamos cadenas de Markov, más simples de ajustar por zonas.
+
+\paragraph{Markov de orden 2 por zona (R).} Cada posición recibe una etiqueta según la anotación: gen Rep, gen Cap, otro gen, dos genes superpuestos o entre genes. En cada zona con al menos $12$ posiciones, las letras se reemplazan por una cadena de orden 2 ajustada sólo a esa zona. Además de los tripletes, conserva las diferencias de composición entre zonas.
+
+\paragraph{Marco (posición del codón).} Cada gen Rep o Cap cuyo largo es múltiplo de $3$ se lee en su sentido de lectura, que puede ir por la hebra complementaria. El gen se reemplaza por una cadena de orden 2 con una tabla de transiciones distinta para cada posición del codón. Sus dos primeras letras se conservan, y si un contexto no aparece en el gen, la letra se sortea con la composición de esa posición del codón. Fuera de esos genes se usa una sola cadena de orden 2, ajustada a todas las posiciones de afuera. Dentro de Rep y Cap, Marco conserva así el ritmo de los codones (\cref{sec:intro}): los tripletes según la posición del codón en que empiezan. Fuera de ellos es menos fino que R, porque trata todo lo de afuera como una sola zona.
+
+\paragraph{Capas.} Sea $m$ una medida, como $\operatorname{cerca}(25)$, y $\bar m_V$ su promedio sobre los genomas y sobre las secuencias de la versión $V$. Cada peldaño de la escalera recupera una parte de la diferencia total $T=\bar m_{\mathrm{real}}-\bar m_{\mathrm B}$:
+\begin{align*}
+\text{tripletes}&=\frac{\bar m_{\mathrm{M2}}-\bar m_{\mathrm B}}{T}, &
+\text{zonas}&=\frac{\bar m_{\mathrm R}-\bar m_{\mathrm{M2}}}{T},\\
+\text{ritmo de los codones}&=\frac{\bar m_{\mathrm{Marco}}-\bar m_{\mathrm R}}{T}, &
+\text{lo que queda}&=\frac{\bar m_{\mathrm{real}}-\bar m_{\mathrm{Marco}}}{T}.
+\end{align*}
+Las cuatro fracciones suman $1$, y una puede ser negativa si un peldaño queda, en promedio, por debajo del anterior. Promediamos sobre los genomas antes de dividir, para que los genomas con $T$ cercano a cero no dominen los cocientes.
+
+\paragraph{Versiones con trozos reales.} Para localizar lo que queda, partimos de Marco y copiamos del genoma real sólo algunas posiciones. Los trozos son toda la zona entre genes, el tallo-bucle del origen de replicación, la zona entre genes sin el tallo-bucle y las \emph{repeticiones directas cortas}. Éstas son las posiciones de la zona cubiertas por una palabra de $6$ letras que reaparece a distancia $\le30$ dentro de ella. El tallo-bucle es la horquilla más larga fuera de Rep y Cap: un tallo de al menos $6$ pares, con a lo más un desapareamiento, y un lazo de $3$ a $14$ bases. Preferimos las horquillas cuyo lazo contiene el núcleo conservado \texttt{ATTAC}. Como controles, copiamos una ventana del mismo largo que el tallo-bucle ubicada dentro de un gen, y el patrón de posiciones de las repeticiones, desplazado dentro de la zona. La fracción de lo que queda que \emph{devuelve} un trozo es
+\[
+\frac{\bar m_{\text{Marco+trozo}}-\bar m_{\mathrm{Marco}}}{\bar m_{\mathrm{real}}-\bar m_{\mathrm{Marco}}}.
+\]
+Para las repeticiones, en vez de lo que queda usamos como denominador el aporte de toda la zona, $\bar m_{\text{Marco+zona}}-\bar m_{\mathrm{Marco}}$.
+
+\subsection{Espejos y la norma \texorpdfstring{$U^3$}{U3}-espejo}\label{sec:espejo}
+
+\paragraph{Espejos.} Sea $c$ la complementación de bases, que intercambia A con T y C con G. Decimos que un tramo del genoma es un \emph{espejo} de índice $\sigma$ si, para todas las posiciones $n$ del tramo,
+\[
+s(\sigma-n)=c\big(s(n)\big).
+\]
+Las posiciones $n$ y $\sigma-n$ son simétricas respecto del punto $\sigma/2$, el centro del espejo, que puede caer en una base o entre dos. Es decir, el tramo leído de derecha a izquierda y complementado coincide consigo mismo. Por ejemplo, \texttt{GAATTC} es un espejo: al revés es \texttt{CTTAAG}, y al complementarlo vuelve a ser \texttt{GAATTC}. En biología se los llama \emph{palíndromos} o \emph{repeticiones invertidas}. Admitimos que un espejo tenga un segmento central que no se aparea. Esto importa por dos motivos biológicos. El ARN tiene una sola hebra: si en él hay dos segmentos complementarios separados por unas pocas bases, la molécula se dobla y los segmentos se aparean, formando una \emph{horquilla} (un \emph{tallo} de pares y un \emph{lazo} sin aparear). En bacterias, una horquilla rica en G y C seguida de una serie de T es la señal que termina la copia de un gen a ARN (un \emph{terminador}). Además, muchas proteínas reguladoras se unen al ADN como pares de subunidades idénticas, cada una frente a la otra, y la secuencia que reconocen es entonces un espejo (o casi). Llamamos $k$ al número de pares del tallo.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.85\textwidth]{adn_hebras.pdf}{dos hebras y un espejo}
+\caption{Las dos hebras del ADN. Cada base se aparea con su complementaria (A con T, C con G), y las hebras se leen en sentidos opuestos. El tramo marcado, \texttt{GAATTC}, es un espejo: se lee igual en las dos hebras.}
+\label{fig:hebras}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\figura[0.9\textwidth]{horquilla.pdf}{horquilla de ARN}
+\caption{Un espejo en una sola hebra. El ARN es de una hebra, y si contiene un espejo, sus dos brazos se aparean entre sí y forman una horquilla: un tallo de pares y un lazo. El ejemplo tiene la forma de un terminador de la transcripción, con un tallo rico en G--C seguido de una cola de U.}
+\label{fig:horquilla}
+\end{figure}
+
+Las \cref{fig:hebras,fig:horquilla} muestran los dos casos. Además de terminar la transcripción, las horquillas pueden regular la lectura de los genes y proteger al ARN de la degradación.
+
+\paragraph{Por qué $U^3$ no ve los espejos.} La \cref{sec:cercano} mostró que $U^3$ suma sobre paralelogramos $x$, $x+h_1$, $x+h_2$, $x+h_1+h_2$: con $h_1$ fijo, compara la \emph{derivada} $\Delta_{h_1}f$ en $x$ con la misma derivada en la posición \emph{trasladada} $x+h_2$. Un tramo que se repite más adelante, idéntico, produce muchos términos con la misma fase, y $U^3$ crece. Un espejo no es una traslación sino una reflexión, así que $U^3$ no compara entre sí las posiciones que se corresponden (\cref{fig:copia-espejo}): para un espejo dado y cada par de saltos $(h_1,h_2)$, a lo más un paralelogramo tiene sus lados en posiciones simétricas, uno entre los $N$ que se suman. Su aporte se pierde. Para registrar espejos hay que cambiar la suma, y comparar posiciones reflejadas. El lema siguiente dice qué señales sirven para eso.
+
+\begin{lema}\label{lema:espejo}
+Supongamos que la codificación $f$ cumple $f(c(b))=\lambda\,\overline{f(b)}$ para toda base $b$, con $|\lambda|=1$. Si un tramo es un espejo de índice $\sigma$, entonces, para todo $n$ tal que $n$ y $n+h$ estén en el tramo,
+\[
+\Delta_h f(\sigma-h-n)=\Delta_h f(n).
+\]
+\end{lema}
+\begin{proof}
+Por definición, $\Delta_h f(\sigma-h-n)=f(\sigma-n)\,\overline{f(\sigma-n-h)}$. En el espejo, $f(\sigma-n)=\lambda\overline{f(n)}$ y $f(\sigma-n-h)=\lambda\overline{f(n+h)}$. Reemplazando, el producto es $|\lambda|^2\,\overline{f(n)}\,f(n+h)=\Delta_h f(n)$.
+\end{proof}
+
+Así, con una señal en que la complementación sea (salvo una constante) la conjugación, la derivada de un espejo toma el mismo valor en posiciones simétricas respecto del centro. Si además $|f|=1$, el producto $\Delta_h f(n)\,\overline{\Delta_h f(\sigma-h-n)}=|\Delta_h f(n)|^2$ vale exactamente $1$, y al sumar por reflexiones los aportes de un espejo se acumulan.
+
+\paragraph{Qué señales sirven.} De las señales de la \cref{sec:senales}, purina/pirimidina y amino/ceto cumplen la hipótesis del lema, con $\lambda=-i$. La señal fuerte/débil no: en ella $f\circ c=-f$, el mismo cálculo da $\Delta_h f(\sigma-h-n)=\overline{\Delta_h f(n)}$, y el producto es $\Delta_h f(n)^2$, que vale $+1$ o $-1$ según las bases, de modo que los aportes de un espejo tienden a cancelarse. Las señales de una base tampoco sirven, porque un espejo enfrenta cada C con una G y cada A con una T, y la señal de una base no relaciona dos bases distintas. En particular, no sirven las señales de C y G con que se miden las capas de la \cref{sec:res-capas}.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.9\textwidth]{copia_espejo.pdf}{copia frente a espejo}
+\caption{Lo que compara cada medida. $U^3$ compara la señal en $x$ con la señal en $x+h$, una traslación: detecta copias. La $U^3$-espejo compara $x$ con $\sigma-x$, una reflexión, con una señal en que la complementación corresponde a la conjugación: detecta espejos.}
+\label{fig:copia-espejo}
+\end{figure}
+
+\paragraph{La codificación de espejo.} Para trabajar con $\lambda=1$, es decir, $f\circ c=\overline f$, usamos
+\[
+f(\mathrm A)=e^{i\pi/4},\quad f(\mathrm T)=e^{-i\pi/4},\quad f(\mathrm C)=e^{3i\pi/4},\quad f(\mathrm G)=e^{-3i\pi/4}.
+\]
+Cada base y su complemento son conjugados. Esta codificación no es una señal nueva: es la señal purina/pirimidina de la \cref{tab:esquemas} multiplicada por la constante $e^{i\pi/4}$. Como las derivadas $\Delta_h f$ no cambian al multiplicar $f$ por una constante de módulo $1$, las dos dan exactamente los mismos valores en todo lo que sigue. Lo que cambia respecto de la primera parte no es, entonces, la señal, sino la manera de sumar.
+
+\begin{definicion}\label{def:espejo}
+Para $f\colon\ZN\to\mathbb{C}$, la \emph{$U^3$-espejo} es
+\[
+\lVert f\rVert_{E}^{8}=\E_{h\in\ZN}\ \E_{\sigma\in\ZN}\ \Big|\E_{x\in\ZN}\ \Delta_h f(x)\,\overline{\Delta_h f(\sigma-x)}\Big|^2 .
+\]
+\end{definicion}
+La comparación con $U^3$ es directa. Por la definición de la \cref{sec:normas}, $\Uthree{f}^8=\E_h\,\E_{t}\,\big|\E_x\,\Delta_h f(x+t)\overline{\Delta_h f(x)}\big|^2$: la suma interior recorre pares de posiciones \emph{trasladadas} en $t$. En la $U^3$-espejo recorre pares de posiciones \emph{reflejadas} respecto de $\sigma/2$. En Fourier, con $g=\Delta_h f$, la identidad de Parseval da
+\[
+\Uthree{f}^8=\E_h\sum_\xi|\widehat g(\xi)|^4,\qquad
+\lVert f\rVert_E^8=\E_h\sum_\xi|\widehat g(\xi)|^2\,|\widehat g(-\xi)|^2 ,
+\]
+de modo que la diferencia está en que la versión de espejo cruza cada frecuencia con su opuesta. De ahí salen tres consecuencias. Primero, por la desigualdad de Cauchy--Schwarz, $\lVert f\rVert_E\le\Uthree{f}$. Segundo, si $f$ es real, $|\widehat g(-\xi)|=|\widehat g(\xi)|$ y las dos coinciden. Tercero, pueden ser muy distintas: para la fase cuadrática $q(n)=e^{2\pi i n^2/N}$ con $N$ impar, $\Uthree{q}=1$ y $\lVert q\rVert_E^8=1/N$. El valor global de la $U^3$-espejo, entonces, no da más señal que $U^3$. Su utilidad es que reparte la suma por centros de reflexión, y eso permite preguntar en qué lugar del genoma hay un espejo; es lo que aprovecha la versión local que sigue. No hemos demostrado que $\lVert\cdot\rVert_E$ cumpla la desigualdad triangular, así que la llamamos norma sólo por analogía con $U^3$.
+
+\paragraph{La versión local, con fase.} Para buscar espejos en un genoma largo usamos una versión local de la \cref{def:espejo}, con dos cambios. Primero, sólo se comparan posiciones cercanas: saltos $1\le h\le 8$ y pares $x<y$ con $y-x\le50$, que es el tamaño de una horquilla típica. Segundo, se suma la \emph{parte real} de cada producto en lugar de elevar la suma al cuadrado. Para cada índice $\sigma$, que corresponde al centro $\sigma/2$, definimos
+\[
+R(\sigma)=\sum_{h=1}^{8}\ \sum_{\substack{x<y,\ x+y=\sigma-h\\ 1\le y-x\le 50}}\operatorname{Re}\Big(\Delta_h f(x)\,\overline{\Delta_h f(y)}\Big),
+\qquad
+Z(\sigma)=\frac{R(\sigma)}{\sqrt{n(\sigma)/2}},
+\]
+donde $n(\sigma)$ es el número de sumandos. Esta $R(\sigma)$, que siempre escribimos con su argumento, no es la parte de orden $R$ de la \cref{sec:corte}. El motivo del segundo cambio es el siguiente. Por el \cref{lema:espejo}, en un tallo perfecto cada sumando vale exactamente $1$: conocemos su fase. Con letras al azar, cada sumando es uno de los valores $1,i,-1,-i$, con parte real de media $0$ y varianza $1/2$, y $Z(\sigma)$ es aproximadamente normal estándar. Al sumar partes reales, los sumandos de un tallo se acumulan en forma lineal y los demás se compensan. Si en cambio se eleva al cuadrado la suma sobre toda una ventana, como en la \cref{def:espejo}, el aporte de un tallo, que ocupa unas pocas casillas, queda diluido entre los cuadrados de miles de sumandos al azar. Dividimos el genoma en ventanas de $500$ bases y usamos dos resúmenes: el máximo de $Z(\sigma)$ en cada ventana, que indica si en ella hay un espejo destacado, y la suma de $R(\sigma)$ sobre todos los centros de una zona, que mide cuántos espejos hay en total en esa zona.
+
+\paragraph{Una extensión previa: el $U^3$-tallo.} Antes de la $U^3$-espejo usamos una extensión más directa, el \emph{$U^3$-tallo}. Toma las mismas cuatro esquinas del paralelogramo de $U^3$, pero en vez de multiplicar los valores de la señal cuenta si las esquinas se aparean de forma anidada (la primera con la cuarta y la segunda con la tercera, admitiendo el par G--T del ARN), y resta lo que se espera de los pares sueltos. Sirve como término de comparación en la \cref{sec:res-espejos}.
+
+\subsection{Genomas fabricados de \textit{E. coli} y borrado por capas}\label{sec:nulos-ecoli}
+
+\paragraph{Genomas fabricados.} Para \textit{E. coli} usamos $20$ genomas fabricados, más finos que los de la \cref{tab:nulos}. Cada uno conserva exactamente las proteínas de todos los genes. En cada gen, los codones se sortean entre los sinónimos (los codones que dan el mismo aminoácido), con probabilidades que dependen del contexto: el aminoácido, la base anterior, el aminoácido siguiente, el contenido de G y C en la tercera posición de los codones del gen (en tres niveles) y la hebra de replicación del gen. Fuera de los genes, las bases se generan con una cadena de Markov de orden $5$ (\cref{sec:nulos}): cada base se sortea según las cinco anteriores, con lo que se reproducen en promedio las frecuencias de las palabras de seis bases. Una cadena así no sabe que dos tramos separados deben ser complementarios, de modo que sólo produce los espejos que aparecen por azar. Los tramos de baja complejidad y los tramos donde se solapan dos genes se copian sin cambios del genoma real. Lo que el genoma real tenga de más respecto de estos fabricados no puede deberse a la composición, a las palabras cortas, a las proteínas ni al uso de codones en su contexto.
+
+\paragraph{Fabricados con composición local.} La zona entre genes no tiene la misma composición en todas partes, y la cadena de Markov única de los fabricados la reproduce sólo en promedio. En una segunda versión, las bases de esa zona se generan con una cadena de orden $5$ distinta para cada tipo de lugar: siete posiciones respecto del gen más cercano ($0$--$60$, $60$--$150$ o $150$--$400$ bases antes de un inicio o después de un final, o más lejos) combinadas con cuatro niveles del contenido de G y C en las $101$ bases alrededor, medido en el genoma real. Para no ajustar de más, las probabilidades de orden $5$ se combinan con las de orden $2$ del mismo tipo de lugar, que pesan más cuanto menos veces aparece el contexto. Como el contenido de G y C se mide en el genoma real, que incluye las propias horquillas, este control es conservador: puede absorber parte del exceso que buscamos, pero no inventarlo.
+
+\paragraph{Sinónimos barajados dentro de cada gen.} Los fabricados conservan el uso de codones del conjunto de genes con un contenido de G y C parecido, pero no el de cada gen. Como segundo control usamos $20$ versiones en que, dentro de cada gen, se permutan al azar las posiciones de los codones de un mismo aminoácido. Esto conserva la proteína y el uso de codones de cada gen de forma exacta, pero no el contexto local. Fuera de los genes no se cambia nada.
+
+\paragraph{Comparación.} Para una zona formada por varias ventanas, sumamos la medida de esas ventanas en el genoma real, $S$, y en cada fabricado, $S_1,\dots,S_{20}$. El valor
+\[
+z=\frac{S-\overline{S}}{\operatorname{sd}(S_1,\dots,S_{20})\sqrt{1+1/20}}
+\]
+indica a cuántas desviaciones típicas está el real de lo que producen los fabricados: $z$ cercano a $0$ significa que el genoma real no se distingue de ellos, y $z>3$, que tiene más de lo que casi siempre da el azar. El numerador, $S-\overline S$, es el \emph{exceso}. Para una sola ventana se usa la misma fórmula. El factor $\sqrt{1+1/20}$ tiene en cuenta que la media de los fabricados también se estima. Antes de mirar el genoma real comprobamos el procedimiento con cada fabricado en el papel de real, comparado con los otros $19$: en esos casos $z$ debe quedar casi siempre entre $-3$ y $3$.
+
+\paragraph{Borrado por capas.} Para saber qué parte de un exceso explica un tipo de elemento conocido, reemplazamos las bases de esos elementos en el genoma real por las de un genoma fabricado nuevo, volvemos a medir y vemos cuánto baja el exceso. Repitiendo con varias listas de elementos, en un orden fijo, se obtiene la \emph{fracción explicada} por cada una: lo que baja el exceso al borrarla, dividido por el exceso inicial. A esta serie de borrados la llamamos \emph{cascada}. Su incertidumbre se estima con un bootstrap por bloques de $40$ ventanas ($20\,000$ bases), que respeta la correlación entre ventanas vecinas. Como control, se borra el mismo número de tramos, con los mismos largos, en posiciones al azar de la zona entre genes (\emph{placebo}): una lista de elementos explica algo sólo si su borrado baja el exceso más que el placebo.
+
+\paragraph{Conteo de tallos cortos.} La $U^3$-espejo dice cuántos espejos hay en una zona, pero no de qué bases están hechos. Para eso usamos un conteo directo. Un \emph{tallo de $4$ pares} son dos tramos de $4$ bases en que la primera base de uno es complementaria de la última del otro, la segunda de la penúltima, y así sucesivamente; por ejemplo, \texttt{GCGA} y, más adelante, \texttt{TCGC}. Los cuatro pares son de Watson--Crick (A--T o C--G) y están \emph{apilados}, es decir, son consecutivos, sin bases sueltas entre ellos. Formalmente, es una posición $x$ y una separación $d$ tales que
+\[
+s(x+d+j)=c\big(s(x-j)\big)\qquad\text{para } j=0,1,2,3 .
+\]
+Contamos todos los pares $(x,d)$ con $6\le d\le50$, es decir, con $5$ a $49$ bases entre los dos brazos. Clasificamos cada tallo por la posición de su centro respecto del gen más cercano y por cuántos de sus $4$ pares son G--C: llamamos \emph{ricos en G--C} a los que tienen $3$ o $4$. Dos advertencias para leer estos conteos. Tallos tan cortos aparecen mucho por azar (con las cuatro bases igual de frecuentes, uno de cada $4^4=256$ pares de tramos lo es), así que lo que importa no es el número sino el exceso sobre los fabricados. Y una horquilla más larga contiene varios: una de $10$ pares contiene $7$ tallos de $4$, por lo que un exceso de tallos no es un número de horquillas.
+
+\paragraph{Finales de ARN medidos (Term-seq).} Term-seq es un experimento que secuencia los extremos 3$'$ de las moléculas de ARN de una célula, y entrega las posiciones del genoma donde terminan. Permite comparar lo que predice la secuencia con finales observados en el laboratorio, pero sólo de los genes que la célula estaba copiando en las condiciones del experimento.
+
+\subsection{Herramientas estadísticas}\label{sec:estadistica}
+
+\paragraph{Grupos de semejanza.} Las bases de datos contienen genomas casi idénticos. Si un genoma se usa para construir un clasificador y su casi copia para evaluarlo, el acierto mide la memoria del clasificador y no su capacidad de reconocer la especie. Para evitarlo, asociamos a cada genoma el conjunto de sus palabras de $15$ letras, leídas en el genoma circular y en las dos hebras. Dos genomas quedan unidos cuando el índice de Jaccard de sus conjuntos, $J=|A\cap B|/|A\cup B|$, es al menos $0{,}85$. Los \emph{grupos de semejanza} son las componentes conexas que resultan.
+
+\paragraph{Clasificación por grupos.} En cada especie se eligen al azar grupos completos para construir el clasificador. Se agregan grupos hasta reunir la mitad de los genomas de la especie, pero siempre queda al menos un grupo para evaluar. Cada coordenada se estandariza con la media y la desviación de los genomas de construcción. Cada especie se representa por su centroide, y cada genoma de evaluación se asigna al centroide más cercano. El acierto es el promedio, sobre las especies, de la fracción de sus genomas bien asignados, y lo promediamos sobre $20$ particiones al azar. Con diez especies, el azar da $0{,}10$.
+
+\paragraph{$k$-medias y Rand ajustado.} Para saber si una representación separa las clases sin usar las etiquetas, agrupamos los genomas con $k$-medias, que los reparte en $k$ grupos de modo que cada uno quede lo más cerca posible del promedio de su grupo. Usamos $k$ igual al número de clases, $50$ inicializaciones y las coordenadas estandarizadas. Luego comparamos la partición obtenida con la verdadera mediante el índice de Rand ajustado \citep{hubert1985}. Si $n_{ij}$ es el número de genomas de la clase $i$ asignados al grupo $j$, con $a_i=\sum_j n_{ij}$, $b_j=\sum_i n_{ij}$ y $n$ el total, el índice es
+\[
+\ARI=\frac{\sum_{ij}\binom{n_{ij}}{2}-\Big[\sum_i\binom{a_i}{2}\sum_j\binom{b_j}{2}\Big]\Big/\binom{n}{2}}
+{\frac12\Big[\sum_i\binom{a_i}{2}+\sum_j\binom{b_j}{2}\Big]-\Big[\sum_i\binom{a_i}{2}\sum_j\binom{b_j}{2}\Big]\Big/\binom{n}{2}}.
+\]
+Vale $1$ si las particiones coinciden y $0$ en promedio si son independientes; también puede ser negativo.
+
+\paragraph{t-SNE.} Para visualizar, proyectamos al plano las representaciones estandarizadas con t-SNE \citep{vandermaaten2008}, con perplejidad $30$ e inicialización por componentes principales. t-SNE conserva sobre todo qué puntos son vecinos. En cambio, las distancias entre grupos lejanos y los tamaños de los grupos en el mapa no tienen un significado preciso, así que lo usamos sólo como ilustración.
+
+\paragraph{Distancia genética.} Para cada par de genomas calculamos el índice de Jaccard $J$ de sus conjuntos de palabras de $k=15$ letras, circulares y de ambas hebras como arriba, y la distancia de Mash \citep{ondov2016}
+\[
+d_{\mathrm{Mash}}=-\frac1k\ln\frac{2J}{1+J}.
+\]
+Bajo un modelo simple de mutaciones puntuales e independientes, esta distancia estima la fracción de sitios en que difieren los dos genomas. Mash estima $J$ con una muestra de las palabras; nosotros lo calculamos de forma exacta, porque los genomas son cortos. Como se usan el genoma circular y sus dos hebras, la distancia no depende del origen ni de la hebra en que está guardado el genoma.
+
+\paragraph{Prueba de Mantel.} Para saber si dos matrices de distancias entre los mismos genomas están relacionadas, por ejemplo la distancia genética y la distancia entre partes de orden, calculamos la correlación de Spearman $r$ (la correlación entre los rangos, que mide si una crece cuando crece la otra) entre sus entradas sobre la diagonal \citep{mantel1967}. Un mismo genoma aparece en muchos pares, así que los pares no son independientes y el $p$-valor no puede obtenerse de la teoría usual. Lo obtenemos permutando al azar las etiquetas de los genomas en una de las matrices. Con $999$ permutaciones, $p=\big(1+\#\{\pi: r_\pi\ge r\}\big)/1\,000$, cuyo mínimo posible es $0{,}001$. En la versión por bloques sólo usamos los pares dentro de un mismo grupo, por ejemplo una especie, y permutamos dentro de cada grupo. Así, las diferencias entre grupos no inflan la correlación.
+
+La \emph{distancia entre partes de orden} es la distancia euclidiana entre los vectores de $R/E^4$ de las señales elegidas. Cada coordenada se estandariza con la media y la desviación de los genomas reales. Para las señales de una base, si un genoma está guardado en la hebra contraria a la de un genoma central de su grupo, lo reorientamos intercambiando A con T y C con G (\cref{sec:senales}).
+
+\paragraph{Intervalos bootstrap.} Las fracciones de la \cref{sec:nulos} son cocientes de promedios sobre genomas. Para medir su incertidumbre remuestreamos los genomas con reposición y recalculamos el cociente \citep{efron1979}. El intervalo al $90$\,\% va del percentil $5$ al $95$ de las remuestras: $2\,000$ para lo que devuelve cada trozo de la zona entre genes, y $1\,000$ para las capas y las repeticiones. Cada genoma entra con el promedio de sus versiones artificiales, así que el intervalo refleja sobre todo la variación entre genomas.
+
+\paragraph{Intervalos de Clopper--Pearson.} Supongamos que $k$ de $n$ genomas cumplen una condición, por ejemplo superar a sus $9$ versiones artificiales. El intervalo exacto al $90$\,\% para la proporción es $[\beta_{0{,}05}(k,\,n-k+1),\ \beta_{0{,}95}(k+1,\,n-k)]$, donde $\beta_q(a,b)$ es el cuantil $q$ de la distribución beta de parámetros $a$ y $b$ \citep{clopper1934}. Si $k=0$, el extremo inferior es $0$; si $k=n$, el superior es $1$. Con $9$ versiones, un genoma cuyo orden no se distingue del de sus versiones queda primero con probabilidad $1/10$.
+
+% =============================================================================
+\section{Datos}\label{sec:datos}
+% =============================================================================
+Los genomas virales vienen de NCBI Virus (familia \textit{Circoviridae}), son completos y no tienen letras ambiguas. Usamos tres conjuntos de virus y un genoma bacteriano (\cref{tab:datos}).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lp{6cm}cl}
+\toprule
+Conjunto & Contenido & Largo (bases) & Secciones \\
+\midrule
+10 especies & 300 genomas, 30 por especie & $1\,757$--$2\,065$ & \ref{sec:res-composicion}--\ref{sec:res-ruido} \\
+PCV2 & 466 genomas: 218 del genotipo b, 194 del d y 54 del a & $1\,766$--$1\,769$ & \ref{sec:res-ruido}, \ref{sec:res-termometro} \\
+88 especies & un genoma de referencia por especie, con Rep y Cap anotados & $1\,680$--$2\,342$ & \ref{sec:res-ruido}, \ref{sec:res-capas} \\
+\textit{E. coli} & un genoma bacteriano, con terminadores y sitios de reguladores de RegulonDB & $4\,641\,652$ & \ref{sec:res-espejos} \\
+\bottomrule
+\end{tabular}
+\caption{Conjuntos de datos.}
+\label{tab:datos}
+\end{table}
+
+\paragraph{Diez especies.} Son las especies reconocidas por el ICTV, el comité internacional que clasifica los virus, que tienen al menos 20 genomas distintos, es decir, sin contar las copias exactas, y sin letras ambiguas; exactamente diez especies cumplen ese umbral. De cada especie se sortean, con semilla fija, hasta 30 genomas distintos. Como las diez tienen al menos 30, todas aportan 30. El umbral de 20 decide qué especies entran, y el tope de 30 cuántos genomas se toman de cada una. Como en PCV2, las copias se buscaron sin rotar, así que una rotación del mismo genoma circular cuenta aquí como un genoma distinto. Nueve especies son del género \textit{Circovirus}: los circovirus porcinos 1 a 4 (PCV1 a PCV4) y los de perro, pato, ganso, loro y paloma. La décima es \textit{Cyclovirus foca}. Dentro de cada especie hay muchos genomas casi idénticos: los 300 forman $193$ grupos de semejanza (\cref{sec:estadistica}), y los mayores tienen $16$ genomas.
+
+\paragraph{PCV2.} Son los genomas de PCV2 cuyo registro de GenBank declara un solo genotipo; la etiqueta se leyó del texto del registro (definición, aislado, cepa, genotipo o nota). Se quitaron las copias exactas y los genotipos con menos de 15 genomas. Las etiquetas tienen al menos un error: KY940534.1 y KP867050.1 son la misma secuencia con distinto origen, porque una es una rotación de la otra, pero la primera está etiquetada como genotipo d y la segunda como b. Las copias se buscaron sin rotar, y por eso este par no se detectó.
+
+\paragraph{88 especies.} Hay un genoma por especie, el de referencia del ICTV, en las 88 especies sin tramos repetidos largos y con los genes Rep y Cap anotados en su marco de lectura. Son $47$ especies de \textit{Cyclovirus}, $38$ de \textit{Circovirus} y $3$ sin género asignado en la tabla de datos. Además de Rep y Cap, siete genomas tienen otro gen anotado.
+
+\paragraph{\textit{Escherichia coli}.} Para los espejos usamos el genoma de \textit{E. coli} K-12 MG1655 (NCBI, NC\_000913.3; $4\,641\,652$ bases, $9\,283$ ventanas de $500$) con su anotación de genes. De los genes codificantes anotados usamos los $4\,292$ que tienen un solo tramo, largo múltiplo de $3$ y ningún codón de término interno. De RegulonDB \citep{regulondb2024} usamos dos listas, ambas con coordenadas sobre el mismo genoma: los $366$ terminadores conocidos (\texttt{TerminatorSet.gff3}; $346$ que no dependen de la proteína Rho y $20$ que sí) y las interacciones reguladoras (\texttt{RISet.gff3}), de las que tomamos los $4\,616$ sitios de unión de factores de transcripción, que son $3\,412$ tramos distintos con $50\,951$ bases. Los finales de ARN vienen del estudio de Term-seq de \citet{adams2021}, en tres condiciones de cultivo; al juntarlas y contar una sola vez los que están a $10$ bases o menos, quedan $1\,794$. Comprobamos que las secuencias de los terminadores calzan con el genoma.
+
+El piloto de la \cref{sec:intro} usó otros 33 genomas de tres especies, descritos en los notebooks de la etapa anterior (\cref{app:codigo}).
+
+% =============================================================================
+\section{Resultados}\label{sec:resultados}
+% =============================================================================
+
+\subsection{La norma \texorpdfstring{$U^3$}{U3} mide sobre todo largo y composición}\label{sec:res-composicion}
+Al desordenar las letras de un genoma, $\Uthree{f_b}$ casi no cambia. En los $1\,200$ pares genoma--base de los 300 genomas, la correlación entre el valor del genoma real y el del mismo genoma desordenado es $1{,}000$ para $U^3$ y $0{,}955$ para $U^2$. La \cref{prop:corte} explica por qué. En las señales de una base, $D/E^4\approx 3/N$, de modo que
+\[
+\Uthree{f_b}\approx\Big(\frac3N\Big)^{1/8}\sqrt{p_b(1-p_b)}.
+\]
+Esta fórmula sólo usa el largo y la composición, y reproduce el valor calculado con un error mediano de $0{,}012$\,\% (\cref{fig:formula}).
+
+\begin{figure}[htbp]
+\centering
+\figura[0.55\textwidth]{formula_u3.pdf}{$\Uthree{f_b}$ calculada vs.\ fórmula con sólo $p_b$ y $N$}
+\caption{$\Uthree{f_b}$ calculada frente a la fórmula que usa sólo $p_b$ y $N$ (300 genomas, 4 bases).}
+\label{fig:formula}
+\end{figure}
+
+La parte de orden es diminuta. La mediana de $D/|R|$ es $1\,041{,}7$ en las señales de una base (cuartiles $631$ y $2\,142$) y $1\,383{,}6$ en las complejas (cuartiles $883$ y $2\,865$). Por ejemplo, en el genoma MW757319.1 (PCV3), con la señal purina/pirimidina, $\Uthree{f}^8=0{,}0015011$; de eso, $D=0{,}0014993$ y $R=1{,}84\times10^{-6}$.
+
+Una consecuencia es que $U^2$ y $U^3$ reconocen la especie, pero por el largo y la composición. En la clasificación por grupos, la composición sola acierta $0{,}987$ y las ocho normas $0{,}976$. Las ocho normas de los genomas desordenados aciertan $0{,}983$, lo mismo que las reales (\cref{tab:acierto}).
+
+En las señales de una base, además, el corte no es perfecto (\cref{obs:corte}). El término de $D$ que depende del orden, $3(1-2p)^4\Utwo{f}^4/N$, mide en mediana $2{,}04$ veces $|R|$ (cuartiles $1{,}11$ y $4{,}71$). Las señales complejas no tienen ese problema, porque en ellas $D$ sólo depende de $N$.
+
+\subsection{Clasificación y agrupación de especies}\label{sec:res-agrupacion}
+¿Reconoce la especie la parte de orden por sí sola, sin el largo ni la composición? Con las siete partes de orden, el acierto por grupos es $0{,}584$, frente a $0{,}10$ del azar, y $k$-medias da un Rand ajustado de $0{,}43$ (\cref{tab:acierto}). En el mapa t-SNE las especies aparecen bastante separadas (\cref{fig:tsne}, derecha).
+
+Esto no viene del largo ni de la composición. Los mismos genomas con las letras desordenadas tienen el mismo largo y la misma composición, y su parte de orden acierta $0{,}105$, con Rand $0{,}01$. Tampoco viene de los tripletes: la parte de orden de sus versiones Markov-2 acierta $0{,}155$, con Rand $0{,}00$. Las cuatro señales de una base y las tres complejas aportan por igual: cada grupo, por separado, acierta $0{,}47$.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Representación & Acierto por grupos & Rand ajustado \\
+\midrule
+Longitud & $0{,}798$ & $0{,}70$ \\
+Composición & $0{,}987$ & $0{,}86$ \\
+Longitud y composición & $0{,}990$ & -- \\
+Frecuencias de los 16 pares de bases & $0{,}998$ & -- \\
+$U^2$ de las 4 bases & $0{,}958$ & -- \\
+$U^3$ de las 4 bases & $0{,}982$ & -- \\
+Ocho normas & $0{,}976$ & -- \\
+Ocho normas, letras desordenadas & $0{,}983$ & -- \\
+\midrule
+Parte de orden, 7 señales & $0{,}584$ & $0{,}43$ \\
+\quad sólo las 4 señales de una base & $0{,}472$ & $0{,}30$ \\
+\quad sólo las 3 señales complejas & $0{,}471$ & $0{,}36$ \\
+Parte de orden, letras desordenadas & $0{,}105$ & $0{,}01$ \\
+Parte de orden, versiones Markov-2 & $0{,}155$ & $0{,}00$ \\
+\bottomrule
+\end{tabular}
+\caption{Reconocimiento de la especie en los 300 genomas. Acierto: clasificación por centroides con grupos de semejanza (azar $0{,}10$). Rand ajustado: $k$-medias con $k=10$. La parte de orden es $R/E^4$, sin largo ni composición.}
+\label{tab:acierto}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\figura[0.9\textwidth]{tsne.pdf}{t-SNE: ocho normas y parte de orden}
+\caption{Mapas t-SNE de los 300 genomas. Las especies se colorean después de calcular el mapa. Izquierda: las ocho normas. Derecha: sólo las siete partes de orden.}
+\label{fig:tsne}
+\end{figure}
+
+La parte de orden contiene, entonces, información sobre la especie. Pero los genomas de una especie son parientes, y su parte de orden podría parecerse sólo porque descienden de ancestros comunes. La sección siguiente examina esa posibilidad.
+
+\subsection{¿El orden es ruido? No: se hereda}\label{sec:res-ruido}
+Examinamos dos preguntas distintas: si un genoma tiene más orden, medido por $R$, que una secuencia artificial parecida, y si el orden de dos genomas emparentados se parece. Para la primera, si la parte de orden reflejara una estructura propia de cada genoma, el genoma real debería superar con frecuencia a sus versiones artificiales. Con un genoma por especie y 9 versiones por nivel, un genoma sin orden propio queda primero con probabilidad $1/10$. En las 88 especies, el genoma real queda primero en 5 a 16 de los 88 casos, según la señal y el nivel, es decir, en una fracción de $0{,}06$ a $0{,}18$ (\cref{fig:ruido}). De los 21 intervalos de Clopper--Pearson, 19 contienen $0{,}10$. Los dos que no la contienen, purina/pirimidina frente a pares (16 de 88) y amino/ceto frente a tripletes (15 de 88), son los esperables por azar entre 21 comparaciones: con la corrección de Bonferroni, que divide el nivel de significación por el número de comparaciones, ninguno es significativo. Genoma por genoma, entonces, $R$ no se distingue del de secuencias con la misma composición, los mismos pares o los mismos tripletes. Este resultado reemplaza las comparaciones por especie de nuestros avances preliminares, que sugerían lo contrario en algunas especies: ahí se contaban como casos separados genomas emparentados, que no son observaciones independientes.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.8\textwidth]{ruido_resumen.pdf}{fracción de genomas que quedan primeros}
+\caption{En 88 especies (un genoma cada una), fracción de genomas cuya parte de orden supera a las 9 versiones artificiales de cada nivel. Barras: intervalos de Clopper--Pearson al 90\,\%. Línea discontinua: el azar, $0{,}10$.}
+\label{fig:ruido}
+\end{figure}
+
+Con varios genomas por especie, la fracción parece mayor. En los 300 genomas, frente a 4 versiones Markov-2 (azar $0{,}20$), las señales purina/pirimidina, amino/ceto y T quedan primeras en el $0{,}33$, el $0{,}30$ y el $0{,}26$ de los casos. Pero ahí las casi copias repiten el mismo resultado, y un mismo genoma se cuenta varias veces.
+
+La segunda pregunta tiene otra respuesta. Que $R$ no supere al azar no significa que sea ruido: si lo fuera, la distancia entre las partes de orden de dos genomas no dependería de cuán emparentados están. La prueba de Mantel muestra lo contrario (\cref{tab:mantel}). Con las tres señales complejas, la correlación entre la distancia de orden y la distancia genética es $+0{,}68$ en los 466 genomas de PCV2 y $+0{,}61$ dentro de cada genotipo. Dentro de cada especie de los 300 genomas es $+0{,}63$. Las tres tienen $p=0{,}001$, el mínimo posible con 999 permutaciones. Especie por especie, la mediana es $+0{,}35$, y 7 de las 10 especies tienen $p<0{,}05$.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Conjunto (3 señales complejas) & Genoma real & Markov-2 & Letras desordenadas \\
+\midrule
+PCV2, todos los pares & $+0{,}68$ ($p=0{,}001$) & $-0{,}01$ & $+0{,}00$ \\
+PCV2, dentro de genotipo & $+0{,}61$ ($p=0{,}001$) & $-0{,}02$ & $-0{,}00$ \\
+300, dentro de especie & $+0{,}63$ ($p=0{,}001$) & $-0{,}16$ & $-0{,}10$ \\
+\bottomrule
+\end{tabular}
+\caption{Prueba de Mantel entre la distancia de orden y la distancia genética (correlación de Spearman, 999 permutaciones). Ningún control tiene $p<0{,}18$.}
+\label{tab:mantel}
+\end{table}
+
+En los controles la correlación desaparece. Con letras desordenadas o versiones Markov-2, $r$ va de $-0{,}16$ a $+0{,}00$ y ningún $p$ baja de $0{,}18$. Especie por especie, sólo 1 y 0 de las 10 especies tienen $p<0{,}05$, respectivamente. Con las siete señales el resultado es el mismo: $+0{,}67$ en PCV2 y $+0{,}70$ dentro de cada especie.
+
+La \cref{fig:herencia} muestra la forma de la relación. Entre genomas casi idénticos, la distancia de orden es casi nula. Crece con la divergencia y, pasado alrededor de un $5$\,\% de sitios distintos, alcanza el nivel de los controles. La parte de orden es, entonces, una huella de la disposición concreta de las letras, compartida entre parientes: no es mayor que la del azar, pero tampoco es ruido.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.95\textwidth]{herencia_3complejas.pdf}{distancia de orden vs.\ distancia genética}
+\caption{Distancia entre partes de orden (3 señales complejas, estandarizadas) según la distancia genética de Mash, en escala logarítmica. Líneas: mediana por tramo de distancia genética; bandas: cuartiles. Izquierda: PCV2. Derecha: pares dentro de cada especie de los 300 genomas.}
+\label{fig:herencia}
+\end{figure}
+
+\subsection{Capas del orden cercano}\label{sec:res-capas}
+La parte de orden se hereda, pero ¿qué rasgo de la secuencia la produce? Para responderlo miramos el orden cercano, $\operatorname{cerca}(25)$, en las 88 especies, y subimos por la escalera de versiones de la \cref{sec:nulos}. Usamos las señales de C y G (\cref{tab:capas}); la \cref{sec:discusion} explica esa elección y sus límites.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Capa & C & G \\
+\midrule
+Tripletes (M2 $-$ B) & $19$ [$11$, $30$] & $7$ [$3$, $14$] \\
+Diferencias entre zonas (R $-$ M2) & $25$ [$14$, $41$] & $24$ [$16$, $37$] \\
+Ritmo de los codones (Marco $-$ R) & $-1$ [$-14$, $14$] & $1$ [$-7$, $8$] \\
+Lo que queda (real $-$ Marco) & $56$ [$36$, $69$] & $68$ [$52$, $78$] \\
+\midrule
+Lo que queda con la zona entre genes real & $6$ [$-21$, $26$] & $15$ [$-2$, $29$] \\
+\bottomrule
+\end{tabular}
+\caption{Reparto de $\operatorname{cerca}(25)$ por capas, en porcentaje de real $-$ B, promediando las 88 especies. Entre corchetes, intervalos bootstrap al 90\,\%.}
+\label{tab:capas}
+\end{table}
+
+Los tripletes explican entre el 7 y el 19\,\%, y las diferencias de composición entre zonas, alrededor de un cuarto. Una vez descontadas las zonas, el ritmo de los codones no agrega nada ($-1$ y $+1$\,\%). En la presentación de avance de noviembre, la capa llamada ritmo de codones era Marco $-$ M2, es decir, la suma de las dos últimas, y por eso daba 25\,\%. Más de la mitad queda sin explicar: 56\,\% en C y 68\,\% en G. Si además se conserva real la zona entre genes, lo que queda baja a 6 y 15\,\%.
+
+Este reparto hay que leerlo con cautela. Los intervalos son anchos, y el reparto cambia con la medida: con $\operatorname{cerca}(100)$ los tripletes explican cerca del 40\,\% en C, y en la medida de saltos múltiplos de 3 el ritmo de los codones llega al 34 y al 54\,\%. Además, unas pocas especies pesan mucho: en G, el 94\,\% de real $-$ B viene de los Cyclovirus.
+
+\paragraph{Dos componentes.} Con los mapas promedio $M(h_1,h_2)$ separamos lo que queda en dos partes (\cref{fig:componentes}): el aporte de la zona entre genes, Marco+zona $-$ Marco, y lo que sigue quedando en los genes, real $-$ Marco+zona. La zona entre genes aporta el 76\,\% de lo que queda, en saltos cortos, y sólo el 20\,\% de su aporte está en casillas de saltos múltiplos de 3. Los genes aportan el 24\,\% restante, concentrado en esas casillas: suman el 160\,\% de su aporte, y el resto de las casillas da un total negativo. Dentro de los genes hay, entonces, orden a nivel de codones que va más allá de los tripletes por posición que conserva Marco.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.85\textwidth]{dos_componentes.pdf}{dos componentes de lo que queda}
+\caption{Mapas promedio de $M(h_1,h_2)$ para $1\le h_1,h_2\le 25$ (señales C y G, 88 especies). Izquierda: aporte de la zona entre genes (Marco+zona $-$ Marco). Derecha: lo que sigue quedando en los genes (real $-$ Marco+zona). En los títulos de la figura, Marco+fuera es Marco+zona.}
+\label{fig:componentes}
+\end{figure}
+
+\paragraph{No es el tallo-bucle.} La sospecha natural era el tallo-bucle del origen de replicación. El detector de la \cref{sec:nulos} lo encuentra con el núcleo conservado en 83 de los 88 genomas: 47 de 47 Cyclovirus, 33 de 38 Circovirus y 3 de 3 sin género. Sus tallos tienen en su mayoría de 11 a 15 pares, y el lazo más común es \texttt{TATAGTATTAC}. En esos 83 genomas, copiar real sólo el tallo-bucle devuelve $-5$\,\% de lo que queda, lo mismo que copiar una ventana del mismo largo dentro de un gen (\cref{tab:devuelve}). En cambio, toda la zona entre genes devuelve el 76\,\%, y la zona sin el tallo-bucle, el 78\,\%. Este cero tiene una explicación que no depende de los datos: el tallo-bucle es un espejo, y la \cref{sec:espejo} muestra que con las señales usadas aquí $U^3$ no puede registrar espejos. El resultado dice, entonces, que $\operatorname{cerca}(25)$ no ve el tallo-bucle, no que el tallo-bucle carezca de orden. La \cref{sec:res-espejos} retoma esta pregunta con una medida que sí ve espejos.
+
+Tampoco hay secuencia codificante sin anotar. El marco de lectura abierto más largo de la zona no es más largo que en la misma zona barajada o en su versión Markov-2: en Cyclovirus, la mediana es de 76 codones frente a 74, y ningún genoma tiene $p<0{,}05$. Además, casi todos los genes Rep y Cap empiezan con ATG y terminan en un codón de término.
+
+\paragraph{Las repeticiones directas cortas.} Junto al origen de replicación suele haber repeticiones directas cortas: iterones, sitios de unión de Rep y tramos de baja complejidad. En la zona entre genes, el genoma real tiene alrededor del doble de pares de palabras de 6 letras repetidas a distancia $\le30$ que sus versiones Markov-2: 820 frente a 391 en Cyclovirus y 423 frente a 231 en Circovirus, sumando los genomas de cada género. Esas repeticiones cubren en mediana el 21\,\% de la zona y concentran su aporte (\cref{tab:devuelve}). Copiar reales sólo las repeticiones devuelve el 185\,\% del aporte de la zona; la zona sin ellas devuelve $-30$\,\%, y el mismo patrón de posiciones desplazado, el 2\,\%. Que pase de 100\,\% indica que los aportes no se suman: unas repeticiones reales sobre un fondo artificial resaltan más que en su contexto real.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lc}
+\toprule
+Trozo copiado del genoma real & Devuelve \\
+\midrule
+\multicolumn{2}{l}{\emph{De lo que queda (83 genomas con el núcleo conservado)}} \\
+Zona entre genes completa & $76$ [$57$, $94$] \\
+Zona entre genes sin el tallo-bucle & $78$ [$60$, $98$] \\
+Sólo el tallo-bucle & $-5$ [$-20$, $7$] \\
+Control: ventana del mismo largo dentro de un gen & $1$ [$-11$, $13$] \\
+\midrule
+\multicolumn{2}{l}{\emph{Del aporte de la zona entre genes (88 genomas)}} \\
+Sólo las repeticiones directas cortas & $185$ [$141$, $264$] \\
+Zona entre genes sin las repeticiones & $-30$ [$-62$, $-9$] \\
+Control: el patrón de las repeticiones, desplazado & $2$ [$-31$, $30$] \\
+\bottomrule
+\end{tabular}
+\caption{Fracción (en \%) que devuelve cada trozo real copiado sobre Marco, con $\operatorname{cerca}(25)$ y las señales C y G. Entre corchetes, intervalos bootstrap al 90\,\%.}
+\label{tab:devuelve}
+\end{table}
+
+El efecto lo llevan los Cyclovirus, con 185\,\% [141, 278]. En Circovirus, el aporte de la zona es pequeño y los intervalos no informan: 169\,\% [$-301$, 625]. Con $\operatorname{cerca}(100)$ la dirección es la misma.
+
+\paragraph{Cuál de las dos clases.} Las repeticiones así definidas mezclan dos cosas. Un tramo de baja complejidad, como \texttt{AAAAAAAA} o \texttt{ATATATAT}, produce pares a distancia $d\le5$; un motivo de 6 o más letras repetido cerca, como los iterones del origen de replicación, los produce a distancias mayores. Para separarlas asignamos a cada posición marcada la \emph{menor} distancia $d$ de un par que la cubre, lo que parte las posiciones en dos clases disjuntas cuya unión es la máscara anterior. La separación hace lo que debe: en la clase de $d\le5$, el $55$\,\% de las posiciones tienen a lo más dos letras distintas entre las seis que empiezan ahí, frente al $13$\,\% en la de $d\ge6$. La clase corta cubre en mediana el $4$\,\% de la zona y la larga, el $17$\,\%.
+
+Repetimos con cada clase el experimento anterior (\cref{tab:clases}). Sobre las 88 especies, copiar reales sólo las posiciones de baja complejidad devuelve el $120$\,\% del aporte de la zona, y sólo las de tipo iterón, el $32$\,\%; por posición copiada, la diferencia es de un factor $17$. Quitar de la zona la clase corta la deja en $13$\,\%, indistinguible de cero, y quitar la larga la deja en $69$\,\%. Los dos controles desplazados quedan en $11$\,\%, así que no se trata de cuántas posiciones se copian. En los Cyclovirus, que son los que llevan el efecto, el contraste es más nítido: $126$\,\% frente a $20$\,\%, y la zona sin la clase corta cae a $3$\,\%. En los Circovirus la dirección se invierte, con intervalos mucho más anchos. Esto concuerda con el reparto de distancias de los pares repetidos: en los Cyclovirus el $32$\,\% del exceso sobre Markov-2 está a $d=1$--$2$, mientras que en los Circovirus el $88$\,\% está a $d=6$--$15$. Con las dos clases juntas esta corrida devuelve $172$\,\% [$133$, $236$], compatible con el $185$\,\% de más arriba: es la misma cantidad medida con otras realizaciones al azar de Marco.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Trozo copiado del genoma real & 88 especies & \textit{Cyclovirus} & \textit{Circovirus} \\
+ & $n=88$ & $n=47$ & $n=38$ \\
+\midrule
+Las dos clases juntas & $172$ [$133$, $236$] & $168$ [$127$, $242$] & $191$ [$106$, $464$] \\
+Sólo baja complejidad ($d\le5$) & $120$ [$86$, $172$] & $126$ [$88$, $187$] & $64$ [$13$, $191$] \\
+Sólo tipo iterón ($d\ge6$) & $32$ [$14$, $60$] & $20$ [$4$, $48$] & $129$ [$74$, $287$] \\
+\midrule
+La zona sin la baja complejidad & $13$ [$-8$, $34$] & $3$ [$-21$, $24$] & $96$ [$31$, $177$] \\
+La zona sin los tipo iterón & $69$ [$50$, $93$] & $69$ [$50$, $94$] & $51$ [$-24$, $152$] \\
+\midrule
+Control: baja complejidad desplazada & $11$ [$-3$, $29$] & $10$ [$-2$, $33$] & $27$ [$-43$, $116$] \\
+Control: tipo iterón desplazada & $11$ [$-5$, $32$] & $14$ [$-4$, $41$] & $-9$ [$-114$, $52$] \\
+\bottomrule
+\end{tabular}
+\caption{Fracción (en \%) del aporte de la zona entre genes que devuelve cada clase de repetición, con $\operatorname{cerca}(25)$ y las señales C y G. Entre corchetes, intervalos bootstrap al 90\,\%.}
+\label{tab:clases}
+\end{table}
+
+\subsection{Un termómetro para variantes cercanas}\label{sec:res-termometro}
+Dentro de una especie, ¿distingue la parte de orden variantes cercanas? En los 466 genomas de PCV2 agrupamos cada representación con $k$-medias en tres grupos, y medimos con el Rand ajustado cuánto coinciden esos grupos con los genotipos a, b y d (\cref{fig:termometro}). La composición ($0{,}013$) y las ocho normas ($0{,}045$) casi no ven los genotipos. El largo, que sólo varía entre $1\,766$ y $1\,769$ bases, llega a $0{,}269$.
+
+La parte de orden de las tres señales complejas, con sólo tres números, llega a $0{,}484$. Es más que el largo y casi lo mismo que las frecuencias de las 64 palabras de tres bases ($0{,}466$). Queda por debajo de las palabras de 3 a 5 bases resumidas en tres componentes principales ($0{,}569$ a $0{,}602$). El resultado no depende de la semilla de $k$-medias (de $0{,}481$ a $0{,}484$ con cinco semillas) y desaparece en los controles: $0{,}001$ con las letras desordenadas y $-0{,}003$ con versiones Markov-2. Depende, en cambio, de las señales: la parte de orden de las cuatro señales de una base da sólo $0{,}101$, y la de las siete, $0{,}546$.
+
+\begin{figure}[htbp]
+\centering
+\figura[0.72\textwidth]{genotipos_v2.pdf}{termómetro de genotipos}
+\caption{Rand ajustado entre $k$-medias ($k=3$) y los genotipos de PCV2 para cada representación. El círculo vacío es el control con las letras desordenadas.}
+\label{fig:termometro}
+\end{figure}
+
+Por la \cref{sec:res-ruido}, la lectura natural es el parentesco: los genomas de un mismo genotipo descienden de ancestros comunes y comparten una huella de orden. Además, las etiquetas tienen al menos un error (\cref{sec:datos}).
+
+\subsection{Otras pruebas}\label{sec:res-otras}
+Además de las secciones anteriores, probamos la parte de orden en problemas biológicos concretos, y el resultado fue siempre el mismo: lo que $U^3$ registraba lo explicaba un método más simple. Dos ejemplos bastan. En $259$ genomas de nueve familias de virus con genes superpuestos (dos genes escritos sobre las mismas bases), agregar $U^3$ a un clasificador subió el área bajo la curva ROC ($0{,}5$ es el azar y $1$, el acierto perfecto) de $0{,}703$ a $0{,}718$, lo mismo que un placebo con los codones barajados ($0{,}717$). En las deleciones (pérdidas de un tramo) del ADN mitocondrial humano, las repeticiones imperfectas que flanquean cada corte predicen dónde ocurre, y $U^3$ no agrega nada detectable sobre ellas. En algunas especies, como PCV2, quedó un exceso de orden en la elección de los codones sinónimos que ningún control simple reprodujo, pero no se generaliza a otras especies y no lo desarrollamos aquí.
+
+% =============================================================================
+\section{Espejos: el orden que \texorpdfstring{$U^3$}{U3} no ve}\label{sec:res-espejos}
+% =============================================================================
+Esta sección aplica la \cref{sec:espejo}. Primero comprobamos con espejos plantados que la $U^3$-espejo los detecta, y luego la usamos en el genoma de \textit{E. coli}.
+
+\subsection{Validación con horquillas plantadas}\label{sec:res-espejo-validacion}
+Plantamos horquillas perfectas, de $k$ pares con un lazo de $5$ bases, en zonas entre genes de un genoma fabricado de \textit{E. coli}, y medimos contra los otros $19$ fabricados. Los criterios se fijaron antes de cada corrida. Probamos primero la versión sin fase, que no detectó las horquillas; la versión con fase se definió después, a partir de ese resultado, y se validó con horquillas nuevas. La \cref{tab:validacion} resume los resultados.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lc}
+\toprule
+Prueba & Resultado \\
+\midrule
+Cada fabricado contra los otros $19$ (debe dar $|z|\le3$) & $10$ de $10$ \\
+\quad ventanas con $Z_{\max}$ sobre el umbral $z>3{,}5$ (falsas alarmas) & $0{,}98$\,\% \\
+$200$ copias directas ($10$ bases, $5$ al medio y las mismas $10$; debe dar $|z|\le2$) & $+0{,}69$ \\
+\midrule
+$200$ ventanas con una horquilla de $10$ pares: $U^3$-espejo con fase & $\mathbf{+10{,}3}$ \\
+\quad las mismas ventanas: $U^3$-tallo & $+1{,}4$ \\
+\quad las mismas ventanas: señal fuerte/débil (debe dar $|z|\le2$) & $-0{,}15$ \\
+\quad otras $200$ ventanas: $U^3$-espejo sin fase (\cref{def:espejo}, suma por ventana) & $-0{,}7$ \\
+\midrule
+Horquilla suelta detectada en su ventana ($z>3{,}5$): $k=8$, $10$, $12$, $15$ & $0$, $2$, $15$, $62$\,\% \\
+\bottomrule
+\end{tabular}
+\caption{Validación de la $U^3$-espejo local con fase. Salvo la última fila, los valores son $z$ sumados sobre las ventanas indicadas.}
+\label{tab:validacion}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\figura[0.9\textwidth]{validacion_espejo.pdf}{validación}
+\caption{Izquierda: $z$ sumado de $200$ horquillas plantadas de $10$ pares (y de $200$ copias trasladadas, como control) con cada medida; línea discontinua, $z=3$. Derecha: fracción de horquillas aisladas detectadas en su ventana de $500$ bases, según su número de pares.}
+\label{fig:validacion}
+\end{figure}
+
+La medida hace lo que predice el \cref{lema:espejo} (\cref{fig:validacion}). No inventa espejos en genomas sin ellos, es ciega a las copias trasladadas, y con la señal fuerte/débil, que no cumple la hipótesis del lema, no ve las horquillas. Con la codificación de espejo y la suma con fase, $200$ horquillas de $10$ pares dan $z=+10{,}3$, unas siete veces lo que da el $U^3$-tallo en las mismas ventanas. La versión que eleva al cuadrado la suma de toda la ventana no las ve, por la dilución descrita en la \cref{sec:espejo}. La última fila marca el límite: una horquilla aislada de $10$ pares no destaca en su ventana de $500$ bases, porque el máximo de $Z$ entre unos mil centros posibles ya es alto por azar; se detecta desde unos $12$ a $15$ pares. La medida sirve, entonces, para contar espejos en conjunto, por zonas, y no para localizar uno por uno los espejos cortos.
+
+\subsection{Espejos al final de los genes de \textit{E. coli}}\label{sec:res-ecoli}
+Medimos $Z_{\max}$ en las $9\,283$ ventanas del genoma real y lo comparamos con los $20$ fabricados. Sin indicarle dónde buscar, la medida encuentra un exceso grande de espejos en las ventanas que contienen las $100$ bases siguientes al final de un gen ($z=+14{,}0$) y en las zonas entre genes de más de $100$ bases ($z=+17{,}2$). En las ventanas que no tienen ninguna anotación, que son casi todas interiores de genes, no hay exceso ($z=+0{,}38$), y tampoco en las de ARN ribosomal ($-0{,}76$) y de transferencia ($+0{,}97$). El final de los genes es precisamente donde están los terminadores (\cref{fig:genes-esquema,fig:categorias}).
+
+\begin{figure}[htbp]
+\centering
+\figura[0.85\textwidth]{genes_esquema.pdf}{esquema de genes}
+\caption{Organización de un genoma bacteriano. Los genes ocupan la mayor parte; entre ellos hay zonas cortas con los promotores, donde empieza la copia a ARN, y los terminadores, horquillas donde termina.}
+\label{fig:genes-esquema}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\figura[0.7\textwidth]{ecoli_categorias.pdf}{exceso por categoría}
+\caption{Exceso de espejos en \textit{E. coli} por tipo de ventana ($z$ sumado contra $20$ fabricados). Línea discontinua: $z=3$.}
+\label{fig:categorias}
+\end{figure}
+
+
+¿Cuánto de ese exceso explican los elementos conocidos? Lo medimos con el borrado por capas de la \cref{sec:nulos-ecoli}, sobre las ventanas de final de gen y zona entre genes ($5\,971$ ventanas), en este orden: (C1a) los terminadores de RegulonDB; (C1b) además, los terminadores que reconoce una regla simple, un tallo de al menos $6$ pares con al menos $5$ pares G--C seguido de al menos $4$ T en las $8$ bases siguientes, porque las listas no están completas; (C2) además, las repeticiones REP, palíndromos de unas decenas de bases repetidos en la zona entre genes, que definimos como repeticiones de $20$ bases fuera de los genes que forman un espejo, excluyendo las de ARN y elementos móviles ($320$ zonas, $22\,032$ bases); y (C4) además, los sitios de unión de factores de transcripción. Para comprobar que el resultado no depende de los bordes exactos de cada elemento, repetimos todo con los tramos agrandados en $20$ bases por lado.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Lo que se borró & $U^3$-tallo & $U^3$-espejo & Fracción explicada \\
+\midrule
+Nada (C0) & $+7{,}95$ & $+14{,}66$ & -- \\
+Terminadores de RegulonDB (C1a) & $+6{,}99$ & $+12{,}99$ & $0{,}11$ [$0{,}08$, $0{,}15$] \\
+\quad y terminadores de la regla (C1b) & $+4{,}97$ & $+9{,}10$ & $0{,}27$ [$0{,}21$, $0{,}32$] \\
+\quad y repeticiones REP (C2) & $+4{,}22$ & $+7{,}79$ & $0{,}09$ [$0{,}06$, $0{,}12$] \\
+\quad y sitios de reguladores (C4) & -- & $+6{,}63$ & $0{,}08$ [$0{,}04$, $0{,}12$] \\
+\midrule
+Placebo en lugar de C4 (tramos al azar, $5$ repeticiones) & -- & -- & $0{,}11$ (sd $0{,}02$) \\
+Tramos agrandados en $\pm20$: C2 y C4 & -- & $+7{,}08$, $+5{,}47$ & -- \\
+\bottomrule
+\end{tabular}
+\caption{Exceso de espejos en las ventanas de final de gen y de zona entre genes de \textit{E. coli} ($z$ sumado contra $20$ fabricados) después de borrar cada capa. La fracción explicada es la caída del exceso en esa capa dividida por el exceso inicial de la $U^3$-espejo, con intervalo bootstrap al $90$\,\%.}
+\label{tab:cascada}
+\end{table}
+
+La \cref{tab:cascada} muestra cuatro cosas. Primero, la $U^3$-espejo ve el mismo fenómeno que el $U^3$-tallo con el doble de $z$, y las fracciones explicadas por cada capa son casi iguales con las dos medidas, lo que indica que la descomposición no depende del instrumento. Segundo, los terminadores explican cerca del $38$\,\% del exceso y las repeticiones REP otro $9$\,\%. Tercero, después de borrar terminadores y REP queda el $53$\,\% del exceso, con $z=+7{,}8$, y con los tramos agrandados $+7{,}1$: el criterio fijado de antemano ($z>3$ en las dos versiones) se cumple con holgura. Cuarto, los sitios de reguladores quitan el $8$\,\% del exceso, pero borrar el mismo número de tramos, del mismo largo, en posiciones al azar de la zona entre genes quita el $11$\,\%; con los tramos agrandados, $11$ frente a $12$\,\%. Los sitios de reguladores no explican más que el placebo, y después de borrarlos sigue quedando un exceso de $z=+6{,}6$.
+
+Entre las $20$ ventanas con más espejos después de borrar terminadores y REP, $6$ contienen un sitio de regulador. Dos de ellos están en RegulonDB con el regulador identificado: junto al gen \textit{fhuF} hay varios sitios de Fur, la proteína que regula la captación de hierro, cuyo sitio de consenso (la secuencia más frecuente entre sus sitios) \texttt{GATAATGATAATCATTATC} \citep{delorenzo1987} es un espejo de $19$ bases, y junto a \textit{frmR} hay un sitio de FrmR. Los casos extremos incluyen, entonces, sitios de reguladores. Pero el grueso del exceso no está en los elementos que conocemos; la \cref{sec:res-donde} examina dónde está. Una de las $20$ ventanas, junto a \textit{abpA}, es una repetición en serie de $8$ bases y no una horquilla; no sabemos aún por qué la medida la registra.
+
+\subsection{¿Dónde está el exceso que queda?}\label{sec:res-donde}
+\paragraph{La composición local explica una parte.} Los fabricados reproducen la composición de la zona entre genes sólo en promedio. En el genoma real, el contenido de G y C de esa zona va de $0{,}41$ antes del inicio de los genes a $0{,}49$ lejos de ellos, mientras que los fabricados dan $0{,}44$ en todas partes. La composición cambia por sí sola cuántos tallos se forman al azar, así que parte del exceso podía venir de ahí. Repetimos entonces la cascada frente a los fabricados con composición local (\cref{sec:nulos-ecoli}). Estos reproducen el contenido de G y C de cada tipo de lugar con un error menor a $0{,}002$ y pasan la misma validación ($10$ de $10$ con $|z|\le3$, $0{,}96$\,\% de falsas alarmas). El exceso baja en todas las capas (\cref{tab:local}), pero el criterio fijado de antemano se sigue cumpliendo: después de borrar terminadores y REP queda $z=+5{,}0$, y $+4{,}7$ con los tramos agrandados. Frente a este control, los terminadores y las REP explican el $56$\,\% del exceso, y los sitios de reguladores siguen sin superar al placebo ($0{,}06$ frente a $0{,}10$). Una parte de la baja de $z$ se debe a que estos fabricados varían más entre sí: el exceso que queda después de borrar terminadores y REP, sin dividir por la desviación, baja un $26$\,\%.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Lo que se borró & Fabricados & Fabricados con composición local \\
+\midrule
+Nada (C0) & $+14{,}66$ & $+11{,}33$ \\
+Terminadores de RegulonDB (C1a) & $+12{,}99$ & $+9{,}90$ \\
+\quad y terminadores de la regla (C1b) & $+9{,}10$ & $+6{,}18$ \\
+\quad y repeticiones REP (C2) & $+7{,}79$ & $+5{,}01$ \\
+\quad y sitios de reguladores (C4) & $+6{,}63$ & $+4{,}43$ \\
+\midrule
+Tramos agrandados en $\pm20$: C2 y C4 & $+7{,}08$, $+5{,}47$ & $+4{,}70$, $+3{,}69$ \\
+\bottomrule
+\end{tabular}
+\caption{La cascada de la \cref{tab:cascada} frente a los dos tipos de fabricados ($z$ sumado de la $U^3$-espejo en las ventanas de final de gen y de zona entre genes).}
+\label{tab:local}
+\end{table}
+
+\paragraph{Se concentra después del final de los genes.} Para ver dónde está lo que queda, y de qué bases está hecho, usamos el conteo de tallos cortos de la \cref{sec:nulos-ecoli}: dos tramos de $4$ bases que se aparean por completo, con $5$ a $49$ bases entre ellos. Los contamos en la zona entre genes fuera de todo elemento conocido (con los tramos agrandados en $20$ bases) y los comparamos con los fabricados con composición local, según la posición del centro del tallo. En total hay un $5$\,\% más de tallos que en los fabricados ($z=+8{,}2$). El exceso está sobre todo en las primeras $60$ bases después del final de un gen, con un $14$\,\% más ($z=+15{,}2$), y ahí los tallos ricos en G--C, con $3$ o $4$ pares G--C, tienen un $28$\,\% más ($z=+10{,}0$). Más allá decae: $8$\,\% entre $60$ y $150$ bases y $7$\,\% entre $150$ y $400$. Antes del inicio de los genes es menor (a lo más $5$\,\%), y lejos de los genes no hay exceso ($z=+1{,}1$). Además, la separación entre los brazos no tiene preferencia por los múltiplos de $10{,}5$ bases, una vuelta de la doble hélice, que es lo esperable si fueran sitios de proteínas que se unen de a dos a la misma cara del ADN. Tallos ricos en G--C justo después del final de un gen son la forma de un terminador (\cref{fig:donde}, izquierda).
+
+\begin{figure}[htbp]
+\centering
+\figura[0.95\textwidth]{donde_espejos.pdf}{dónde está el exceso}
+\caption{Izquierda: porcentaje de tallos de $4$ pares de más respecto de los fabricados con composición local, según la posición respecto del gen más cercano, en la zona entre genes sin elementos conocidos. Derecha: tallos de más dentro y fuera de las ventanas de los finales de ARN medidos por Term-seq.}
+\label{fig:donde}
+\end{figure}
+
+\paragraph{Pero no está, en su mayor parte, en finales de ARN medidos.} Comparamos con los $1\,794$ finales de ARN medidos por secuenciación de extremos 3$'$ (Term-seq) en \textit{E. coli} K-12, en tres condiciones de cultivo \citep{adams2021}. La horquilla de un terminador queda justo antes del final del ARN, así que tomamos una ventana desde $60$ bases antes de cada final hasta $10$ después. En esas ventanas, en las primeras $60$ bases después del final de un gen, hay un $28$\,\% más de tallos que en los fabricados, y un $67$\,\% más de tallos ricos en G--C: los finales medidos tienen la forma esperada. Pero contienen sólo una parte pequeña del exceso: $477$ tallos de más, frente a $4\,514$ fuera de ellas (\cref{fig:donde}, derecha). Las ventanas ocupan el $7$\,\% de las bases analizadas y reúnen el $10$\,\% del exceso, es decir, el exceso por base es dentro de ellas $1{,}4$ veces el de afuera. Aun en las primeras $60$ bases después de un gen, donde la coincidencia es mayor, tres cuartos del exceso quedan fuera de las ventanas. Borrar las ventanas de Term-seq en la cascada explica el $6{,}5$\,\% del exceso [$1{,}5$; $11{,}5$], menos que el placebo ($9{,}1$\,\%), y después sigue quedando $z=+4{,}3$ ($+3{,}8$ con los tramos agrandados). El exceso que queda tiene, entonces, la forma y la ubicación de los terminadores, pero en su mayoría no coincide con finales de ARN medidos en esas condiciones. Hay dos lecturas posibles que no podemos distinguir todavía: terminadores de genes que no se transcriben en esas tres condiciones, y que Term-seq no puede ver, u horquillas en el extremo del ARN mensajero que no terminan la transcripción y cumplen otra función, como proteger el ARN de la degradación.
+
+\subsection{Los genes favorecen los espejos}\label{sec:res-genes}
+Una proteína se puede escribir de muchas maneras, porque casi todos los aminoácidos tienen varios codones sinónimos. La elección entre sinónimos cambia las bases del gen sin cambiar la proteína, y con ellas cambia cuántas horquillas puede formar su ARN mensajero. Si el ARN mensajero estuviera plegado, el ribosoma tendría que deshacer los pliegues para leerlo, y por eso se esperaba que los genes evitaran las horquillas; \citet{katzburge2003} encontraron lo contrario en $10$ de $14$ bacterias, con un método basado en la energía de plegado del ARN. La $U^3$-espejo permite hacer la misma pregunta de forma independiente: ¿tienen los genes más o menos espejos de lo que exigen su proteína y su uso de codones?
+
+Para responder sumamos $R(\sigma)$ sobre los centros de cada zona de los genes, orientados en su sentido de lectura y excluyendo las bases donde se solapan dos genes: las primeras $150$ bases, las últimas $50$, y el resto, el \emph{cuerpo}. El cuerpo lo separamos en tres grupos de genes según su expresión estimada, medida con el índice de adaptación de codones. Este índice va de $0$ a $1$ y dice cuánto se parecen los codones de un gen a los que prefieren los genes más expresados; como referencia usamos los $54$ genes de proteínas ribosomales, que están entre ellos. Comparamos con los dos controles de la \cref{sec:nulos-ecoli}. Para dar una escala, una horquilla perfecta de $10$ pares aporta en promedio $40$ a la suma de $R$. Con cada fabricado en el papel de real, $59$ de las $60$ comparaciones quedaron con $|z|\le3$ en cada control.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Zona de los genes & Contra los fabricados & Contra sinónimos barajados en el gen \\
+\midrule
+Primeras $150$ bases & $+0{,}66$ & $+4{,}41$ \\
+Cuerpo, expresión baja & $+5{,}21$ & $+12{,}54$ \\
+Cuerpo, expresión media & $+5{,}56$ & $+11{,}71$ \\
+Cuerpo, expresión alta & $+10{,}86$ & $+12{,}82$ \\
+Últimas $50$ bases & $+2{,}51$ & $+2{,}18$ \\
+\midrule
+Cuerpo completo & $\mathbf{+15{,}36}$ & $\mathbf{+22{,}06}$ \\
+\quad exceso, en horquillas de $10$ pares & $\approx 8\,200$ & $\approx 13\,100$ \\
+\bottomrule
+\end{tabular}
+\caption{Espejos dentro de los genes de \textit{E. coli}: $z$ de la suma de $R(\sigma)$ en cada zona contra cada control. El exceso en horquillas de $10$ pares es una equivalencia, no un conteo: la misma suma puede venir de muchos tallos más cortos.}
+\label{tab:genes}
+\end{table}
+
+Con los dos controles, el cuerpo de los genes tiene más espejos de lo esperado: $z=+15{,}4$ y $+22{,}1$ (\cref{tab:genes}). Los dos controles corrigen sesgos distintos: los fabricados conservan el contexto local de cada codón pero no el uso de codones de cada gen, y los sinónimos barajados conservan el uso de cada gen pero no el contexto. Que los dos den el mismo signo indica que el exceso no se debe a ninguno de esos rasgos por separado. Esto no contradice lo visto en la \cref{sec:res-ecoli}, donde las ventanas interiores de los genes no destacaban. Allí se medía el máximo de cada ventana, que sólo crece si hay un espejo sobresaliente; aquí se suman todos los centros, y muchos espejos débiles, ninguno notable por sí solo, dan un exceso claro en el total. La elección de sinónimos en los genes de \textit{E. coli} favorece, entonces, la formación de espejos, como encontraron \citet{katzburge2003} con otro método. Dos detalles cambian entre controles. Contra los fabricados, el exceso es el doble en los genes más expresados, pero contra los sinónimos barajados esa diferencia desaparece: la explicaba el uso de codones propio de esos genes, y no la afirmamos. Y en las primeras $150$ bases no vemos el déficit de estructura que se conoce cerca del inicio de los genes \citep{kudla2009}; ese déficit ocupa unas $40$ bases, y nuestra zona de $150$ probablemente lo diluye.
+
+% =============================================================================
+\section{Discusión y limitaciones}\label{sec:discusion}
+% =============================================================================
+% >> Parentesco entre genomas; inestabilidad del reparto por capas (cambia con la medida y la señal);
+% >> elección de señales; tamaño de los genomas (patrones débiles).
+
+\paragraph{Los genomas no son observaciones independientes.} La \cref{sec:res-ruido} muestra que la parte de orden se parece entre parientes. Eso mismo limita lo que podemos concluir de las \cref{sec:res-agrupacion,sec:res-termometro}: los genomas de una especie, o de un genotipo, descienden de ancestros comunes, así que reconocerlos puede ser reconocer su parentesco y no una propiedad de la especie. Los grupos de semejanza evitan que una casi copia de un genoma de construcción se use para evaluar, pero no eliminan el parentesco más profundo, que alcanza a todos los genomas de la especie. Con estos datos no podemos separar las dos cosas. El conjunto de 88 especies no tiene ese problema, porque tiene un genoma por especie; ahí, justamente, la parte de orden de cada genoma no se distingue de la de sus versiones artificiales.
+
+\paragraph{Todo depende de la señal elegida.} Las siete señales se fijaron de antemano, pero los resultados cambian mucho entre ellas. En la \cref{sec:res-termometro}, las tres complejas dan un Rand ajustado de $0{,}484$ y las cuatro de una base, $0{,}101$. En la \cref{sec:res-capas} la diferencia es más grave: el reparto por capas y las fracciones de la \cref{tab:devuelve} son cocientes cuyo denominador es $\overline{m}_{\text{real}}-\overline{m}_{\text{Marco}}$, y ese denominador es \emph{negativo} en las señales A, T y fuerte/débil. En ellas no queda nada por explicar, el cociente no tiene sentido y sus intervalos son enormes: la zona entre genes ``devuelve'' $-9$\,\% [$-140$, $120$] en A y $-68$\,\% [$-435$, $347$] en T. Reportamos C y G porque son las señales con el denominador mayor; con las siete juntas la zona devuelve $104$\,\% [$77$, $164$], en la misma dirección. Pero elegir las señales después de ver los datos es una decisión que infla la confianza, y conviene leer los porcentajes de la \cref{sec:res-capas} como el orden de magnitud de un efecto y no como una medición.
+
+\paragraph{El reparto por capas es frágil.} Las cuatro fracciones de la \cref{tab:capas} suman $1$ por construcción, así que no son partes de un total positivo: una puede ser negativa sin que eso signifique nada. Además cambian con la medida, los intervalos son anchos y unas pocas especies pesan mucho. Hay también un problema de la escalera misma. Marco usa, fuera de los genes Rep y Cap, una sola cadena de orden 2 para todo, mientras que R ajusta una por zona; en los genomas con un tercer gen anotado, o con Rep o Cap de largo no múltiplo de 3, Marco es entonces \emph{menos} fino que R fuera de los genes. La capa que llamamos ritmo de los codones, $\text{Marco}-\text{R}$, mezcla en esos genomas lo que se gana dentro de los genes con lo que se pierde fuera, de modo que su valor cercano a cero podría ser la suma de dos efectos que se cancelan. Para afirmar que el ritmo de los codones no aporta nada haría falta una versión que refine R dentro de los genes sin tocar lo de fuera.
+
+\paragraph{Los genomas son cortos.} Con $N$ entre $1\,680$ y $2\,342$ bases, la parte de orden es unas mil veces menor que $D$, y el orden cercano usa $625$ de las $10\,000$ casillas del mapa. Eso explica buena parte de lo anterior: genoma por genoma, $R$ no se distingue del de una secuencia artificial (\cref{sec:res-ruido}), y la estructura sólo aparece al comparar genomas entre sí o al promediar muchos. Los intervalos bootstrap de la \cref{sec:res-capas} son anchos porque hay $88$ genomas, uno por especie, y no se pueden agregar más sin volver a meter parentesco. Secuencias más largas darían una medida más estable con el mismo método.
+
+\paragraph{Lo que queda del orden cercano es, en buena parte, orden simple.} La \cref{tab:clases} muestra que el aporte de la zona entre genes lo llevan sobre todo los tramos de baja complejidad, no los motivos de tipo iterón. Es un orden real, porque depende de la disposición concreta de las letras y los controles desplazados no lo recuperan, pero lo más probable es que lo absorbiera una cadena de orden mayor o un barajado que conservara esos tramos. Por eso no todo el $56$ y el $68$\,\% de la \cref{tab:capas} es estructura ligada a la replicación. En los \textit{Circovirus} la dirección se invierte, pero sus intervalos son demasiado anchos para afirmarlo. Esta conclusión vale para $\operatorname{cerca}(25)$ con las señales C y G en circovirus, y no para todo el orden de los genomas: el orden lejano, que es la mayor parte de $R$, no se descompuso, y los espejos quedan fuera de lo que $U^3$ registra (\cref{sec:espejo}).
+
+\paragraph{Límites del análisis de espejos.} Todo el análisis de espejos se hizo en un solo genoma, y falta repetirlo en otras bacterias. El exceso que queda después de borrar lo conocido puede tener dos orígenes, y no podemos distinguirlos todavía: una propiedad biológica de la zona entre genes que no está en las listas (terminadores o sitios de reguladores no anotados, o estructuras del ARN sin nombre), o un rasgo de esa zona que la cadena de Markov de orden $5$ de los fabricados no reproduce. Los fabricados con composición local descartan la explicación más simple de este segundo tipo, la composición de cada lugar, que da cuenta de cerca de un cuarto del exceso que queda, pero no descartan rasgos más finos. Del mismo modo, la comparación con Term-seq sólo puede confirmar terminadores de genes que se transcriben en las condiciones medidas. La fracción que explica cada capa depende del orden en que se borran y de qué tan completas son las listas. Por último, la $U^3$-espejo local, con su ventana de $50$ bases y sus $8$ saltos, tiene parámetros fijados por el tamaño típico de una horquilla, y la norma global de la \cref{def:espejo} no ve espejos aislados: no hemos estudiado qué versión intermedia sería la mejor.
+
+% =============================================================================
+\section{Conclusiones y trabajo futuro}\label{sec:conclusiones}
+% =============================================================================
+% >> Para quien continúe: genomas más largos (mitocondrias), cromosomas por ventanas, caracterizar el orden
+% >> por distancias, otras series temporales.
+
+Partimos preguntando cuánto de la separación entre especies explica el orden de las bases y cuánto su longitud y su composición. De la respuesta surgió una segunda pregunta: qué clases de orden no registra $U^3$ y cómo modificar la norma para que las registre.
+
+\paragraph{$U^3$ casi no mide orden, pero se puede aislar la parte que sí.} La \cref{prop:corte} separa $\Uthree{f}^8$ en una parte $D$, que depende casi por completo de $N$ y de las frecuencias de las bases, y una parte de orden $R$, unas mil veces menor. Al comparar genomas con la norma completa se compara, en los hechos, su composición, algo que se obtiene mucho más fácil contando letras. Quien quiera usar normas de Gowers para estudiar el orden de una secuencia debería trabajar con $R$.
+
+\paragraph{$R$ es una huella, no una cantidad de orden.} Que $R$ sea grande o pequeña no distingue a un genoma real de una secuencia artificial con la misma composición. Pero sus valores en las distintas señales dependen de la disposición concreta de las letras, y esa disposición se hereda: dos genomas emparentados tienen valores parecidos. Por eso $R$ reconoce especies y genotipos, y por eso deja de hacerlo cuando se desordenan las letras. A distancias cortas, lo que $R$ registra se explica en buena parte por los tripletes, las diferencias de composición entre zonas y las repeticiones directas cortas de la zona entre genes.
+
+\paragraph{Los espejos piden otra forma de comparar.} $U^3$ compara tramos trasladados, y por eso en la práctica no registra los espejos, que son una de las formas de orden más importantes del ADN. La $U^3$-espejo compara posiciones reflejadas, con una señal en que la hebra complementaria corresponde a la conjugación compleja. En \textit{E. coli}, sin indicarle qué buscar, encuentra tres cosas conocidas: los terminadores al final de los genes, algunos sitios de reguladores, como el de Fur, la proteína que regula la captación de hierro, y la preferencia de los genes por codones sinónimos que forman espejos, descrita por \citet{katzburge2003}. Que reencuentre resultados conocidos es lo que da confianza en la medida.
+
+\paragraph{Lo que queda abierto.} Después de descontar los terminadores, las repeticiones REP y los sitios de reguladores conocidos, sigue habiendo más espejos que en los genomas fabricados, aun en los que conservan la composición local ($z=+4{,}4$). Están sobre todo justo después del final de los genes y son ricos en G--C, como un terminador, pero en su mayor parte no coinciden con los finales de ARN medidos por Term-seq. No sabemos si son terminadores que no actuaban en las condiciones del experimento, horquillas con otra función, o un rasgo de la secuencia que nuestros controles no reproducen. Además, el resultado es de un solo genoma y hay que repetirlo en otros.
+
+\paragraph{La elección de la simetría.} El orden que registra una medida de este tipo depende de dos elecciones: cómo se codifican las letras y con qué movimientos se comparan las posiciones, traslaciones o reflexiones. Elegirlas según la simetría del objeto que se estudia puede revelar un orden que la norma original no registra.
+
+Para quien siga, estos caminos nos parecen los más claros:
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Secuencias más largas.} Los genomas mitocondriales ($\approx16$ kb), o un cromosoma bacteriano recorrido por ventanas, darían una medida con menos ruido y permitirían preguntar si $R$ cambia a lo largo del genoma.
+  \item \textbf{Caracterizar el orden por distancias.} El mapa $M(h_1,h_2)$ de la \cref{sec:cercano} es más informativo que cualquier número que se extraiga de él, y aquí lo resumimos en unas pocas medidas fijadas de antemano. Vale la pena estudiarlo como objeto: qué forma tiene, si distingue especies mejor que los resúmenes, y qué modelos nulos lo reproducen.
+  \item \textbf{El exceso de espejos sin nombre.} Repetir el análisis en otras bacterias (por ejemplo \textit{Bacillus subtilis} y \textit{Pseudomonas aeruginosa}), compararlo con fabricados que conserven palabras más largas en la zona entre genes, y decidir entre las dos lecturas de la \cref{sec:res-donde}: si el exceso que no está en finales medidos se concentra después de genes poco expresados, apuntaría a terminadores de genes apagados; si no, a otra función. Datos de extremos de ARN en más condiciones, o de estructura del ARN medida, servirían para decidirlo.
+  \item \textbf{Otras simetrías y otros órdenes.} La misma construcción admite variantes: la $U^3$-espejo compara cuatro posiciones, que en un tallo forman dos pares, uno dentro del otro; si se comparan pares cruzados en vez de anidados se buscarían los pseudonudos del ARN, dos tallos entrelazados. Una versión construida a partir de $U^4$ compararía ocho posiciones, es decir, cuatro pares a la vez, y debería separar mejor una horquilla aislada del azar. Una versión que sume sólo sobre codones del mismo aminoácido mediría directamente el orden en la elección de sinónimos.
+  \item \textbf{Modelos nulos más finos.} La escalera de la \cref{sec:nulos} termina en Marco, y lo que queda después es justamente lo interesante. Un modelo que conserve además las repeticiones directas cortas diría si queda algo más; y uno que refine R dentro de los genes sin tocar lo de fuera permitiría medir el ritmo de los codones sin la mezcla que señalamos en la \cref{sec:discusion}.
+\end{itemize}
+
+Fuera de la genómica, el método no supone nada biológico: pide una señal sobre $\ZN$ y un modelo nulo que conserve lo que uno quiere descontar. La parte que aquí hizo casi todo el trabajo, separar $D$ de $R$, vale para cualquier señal, y en señales con estructura aritmética clara el resto $R$ sí es grande: en la rotación irracional de la \cref{sec:intro}, $R$ es unas $11$ veces $D$, mientras que al permutar sus símbolos $|R|$ baja a menos del $1$\,\% de $D$ en mediana. Dónde está la frontera entre esas señales y una secuencia genómica es, nos parece, la pregunta más interesante que deja este trabajo.
+
+% =============================================================================
+\bibliographystyle{plainnat}
+\bibliography{referencias}
+
+\appendix
+% =============================================================================
+\section{Código y reproducibilidad}\label{app:codigo}
+% =============================================================================
+Todo el código, los datos y los resultados están en el repositorio del proyecto:
+\begin{center}
+\url{https://github.com/cmejias2008/repo_hofa}
+\end{center}
+En su raíz están los notebooks de Jupyter:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{hofa\_funciones.py}: normas, parte de orden, señales y secuencias artificiales.
+  \item \texttt{01\_herencia.ipynb}: \cref{sec:res-ruido}.
+  \item \texttt{02\_donde\_queda.ipynb}: \cref{sec:res-capas}.
+  \item \texttt{03\_figuras\_slides.ipynb}: \cref{fig:ruido,fig:termometro}.
+  \item \texttt{04\_iterones.ipynb}: separación de las repeticiones directas cortas (\cref{sec:res-capas}).
+  \item \texttt{presentacion\_hofa.ipynb}: el cálculo detrás de la presentación de noviembre.
+\end{itemize}
+Requisitos: \texttt{numpy}, \texttt{scipy}, \texttt{matplotlib}, \texttt{scikit-learn}. Las semillas son fijas, y cada notebook guarda sus resultados en \texttt{resultados/}.
+
+Los notebooks de la etapa anterior están en \texttt{etapa\_anterior/} y usan el paquete \texttt{hofa} 0.1.1:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{01}--\texttt{03}: fases polinómicas y sucesiones de Thue--Morse y Rudin--Shapiro.
+  \item \texttt{04}--\texttt{06}: gen ND1 del genoma mitocondrial humano.
+  \item \texttt{07} y \texttt{08}: rotación irracional y desorden (\cref{sec:intro}).
+  \item \texttt{semana\_1}--\texttt{semana\_3}: piloto con 33 genomas de tres especies.
+  \item \texttt{cierre/04\_orden\_y\_composicion.ipynb}: par de señales en $\mathbb{Z}/12\mathbb{Z}$ con la misma autocorrelación y distinto $U^3$.
+\end{itemize}
+Los análisis de las \cref{sec:res-otras,sec:res-espejos} están en la carpeta \texttt{analisis/} del proyecto; cada programa lleva en su encabezado la pregunta, los controles, los criterios fijados antes de correr y los resultados:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{u3\_espejo.py}: $U^3$-espejo, validación con horquillas plantadas (etapas \texttt{v0}, \texttt{validar}, \texttt{fase}), \textit{E. coli} (\texttt{real}, \texttt{c4}), genes (\texttt{plegado}, \texttt{plegado2}), composición local (\texttt{local}), conteo de tallos (\texttt{huellas}, \texttt{local}) y finales de ARN (\texttt{termseq}).
+  \item \texttt{atlas\_resto.py}: genomas fabricados de \textit{E. coli} y $U^3$-tallo; \texttt{atlas\_descomponer.py}: borrado por capas y listas de RegulonDB.
+  \item \texttt{superposicion\_compacta.py} y \texttt{deleciones\_mito.py}: \cref{sec:res-otras}.
+\end{itemize}
+
+\end{document}
