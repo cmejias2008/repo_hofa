@@ -162,11 +162,3 @@ pdflatex informe && bibtex informe && pdflatex informe && pdflatex informe
 
 Necesita el español de babel (`texlive-lang-spanish` en Debian o Ubuntu); en
 Overleaf funciona sin instalar nada.
-
-## La presentación
-
-`presentacion/presentacion_final.tex` son las láminas de la última presentación. Se compila
-con dos pasadas de pdfLaTeX. Nueve de sus doce figuras no están versionadas
-porque las dibuja `analisis/figuras_espejos.py`; el detalle está en
-`presentacion/LEEME.md`, que además explica por qué hay dos versiones de la
-figura de genotipos y cuál es la buena.
